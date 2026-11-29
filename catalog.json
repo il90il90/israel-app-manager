@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-11-29T07:59:35Z",
+ "generatedAt": "2026-11-29T16:54:25Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.672",
-     "versionCode": 742,
+     "versionName": "0.2.676",
+     "versionCode": 746,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.672.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.672/touchless-0.2.672.apk",
-     "size": 41582330,
-     "sha256": "923fbd56943672a6e34371dbf08c9a49596c34b6a20ae147c7b77ec4286e8496",
-     "assetId": 807569082,
-     "assetUpdatedAt": "2026-11-29T07:53:20Z"
+     "fileName": "touchless-0.2.676.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.676/touchless-0.2.676.apk",
+     "size": 41640354,
+     "sha256": "82bc740d2b9d22c041fce3827d9c089ffcec426f28e266a05d892a124c8435bd",
+     "assetId": 808221105,
+     "assetUpdatedAt": "2026-11-29T11:56:33Z"
     }
    ],
    "release": {
-    "tag": "v0.2.672",
-    "name": "Touchless v0.2.672",
-    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.672",
-    "publishedAt": "2026-11-29T07:55:09Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.672"
+    "tag": "v0.2.676",
+    "name": "Touchless v0.2.676",
+    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.676",
+    "publishedAt": "2026-11-29T11:58:26Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.676"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
