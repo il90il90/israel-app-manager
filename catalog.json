@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-11-29T16:54:25Z",
+ "generatedAt": "2026-11-29T23:04:36Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.676",
-     "versionCode": 746,
+     "versionName": "0.2.678",
+     "versionCode": 748,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.676.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.676/touchless-0.2.676.apk",
-     "size": 41640354,
-     "sha256": "82bc740d2b9d22c041fce3827d9c089ffcec426f28e266a05d892a124c8435bd",
-     "assetId": 808221105,
-     "assetUpdatedAt": "2026-11-29T11:56:33Z"
+     "fileName": "touchless-0.2.678.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.678/touchless-0.2.678.apk",
+     "size": 41771294,
+     "sha256": "35ceca22354799e2aabe6e2f56de437c6ff9215bb571bd480c6c34d22fe209a0",
+     "assetId": 809745499,
+     "assetUpdatedAt": "2026-11-29T20:19:06Z"
     }
    ],
    "release": {
-    "tag": "v0.2.676",
-    "name": "Touchless v0.2.676",
-    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.676",
-    "publishedAt": "2026-11-29T11:58:26Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.676"
+    "tag": "v0.2.678",
+    "name": "Touchless v0.2.678",
+    "notes": "# v0.2.678\n\nYour web desktop, as you asked on 2026-11-29 (#1174): simpler, and nothing shown in several places.\n\n- **App windows.** The shape you pick (Phone or Tablet) becomes the default for the apps you open after it. A\n  phone-shaped window keeps its title and its Close button. Pressing Back on an app's first screen no longer leaves a\n  black window: the app opens again in it (and if it keeps closing, the window says so and offers to open it again).\n- **Play a phone app's video on the computer.** \"Play here\" in an app's window lists the newest videos that app saved\n  (WhatsApp's, for one) and plays the one you pick in the desktop's own player: it buffers on the computer and seeks at\n  once, at the file's own quality.\n- **The launcher and the menus.** Drag an app from the launcher onto the desktop; take any icon off the desktop (Files,\n  Phone and Messages too). The launcher keeps the apps; the tools (Phones and devices, Security, Clipboard, Transfers,\n  Running tasks, App Manager, Cloudflare usage) are in the Touchless menu at the top left. Right-click an app for its\n  own menu, with **App info** (its page in the App Manager). The phone menu lists all your phones, and says why one\n  isn't on this desktop.\n- **App widgets from your phone, on the desktop.** Right-click the wallpaper › Add widget › App widget from <your phone>: its own\n  widgets (a clock, the weather, a music player...), drawn on the phone and refreshed on the desktop; a click on one\n  does what a tap would. Android asks once to let Touchless host widgets (or Shizuku allows it).\n- **Studio on the desktop.** Make a new app or a mod of an app on your phone, read and edit its code, build, test and\n  install it, and run it in a window, from the web desktop.\n- **Movies.** A player for the films on your computer: pick your film folders once; a library with pictures, search,\n  shows by season, subtitles found next to the film (Hebrew right to left), and it goes on where you stopped. Nothing\n  is uploaded.\n- **Security:** every permission is on by default (turn off what you don't want).\n- **Clipboard:** a small window; one click on an item copies it.\n- **Files:** search by name, or show only photos, videos, music, documents or APKs, in a folder and every folder under\n  it. Google Drive says plainly when Google needs your OK once on the phone.\n- **AI Chat:** each provider with its icon. Without an API key, your question goes to the provider's app on your phone\n  (it opens in a window on the desktop) or to its website. Ways to chat and Settings are gone.\n- **Phone:** recent calls first, by day, coloured by kind, whole names, one search; a double click calls back.\n- **Messages:** WhatsApp's and Telegram's icons, bubbles with bold and italic, Hebrew right to left, who wrote what in\n  a group, search, and send a photo, a video or a file from the computer or the phone's gallery.\n- **For AIs:** `search_files` takes `kinds` (image, video, audio, document, apk, archive) and lists the newest first;\n  `share_text` takes `package` (straight to one app, no share sheet); new widget tools (`list_widget_providers`,\n  `add_app_widget`, `render_app_widget`, `click_app_widget`, `remove_app_widget`).",
+    "publishedAt": "2026-11-29T20:20:47Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.678"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.9.1076",
-     "versionCode": 2076,
+     "versionName": "1.9.1078",
+     "versionCode": 2078,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1076/trustapk-client.apk",
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1078/trustapk-client.apk",
      "size": 7173976,
-     "sha256": "22c6a18b402d10d5553bad59456ed0df1c122e047365e07add6b24e58ae0397d",
-     "assetId": 807413420,
-     "assetUpdatedAt": "2026-11-29T06:49:59Z"
+     "sha256": "bc4c8f0635a19253a26855774df67821e7824f79edf029a8fccd17b5401d6e96",
+     "assetId": 809141456,
+     "assetUpdatedAt": "2026-11-29T16:58:53Z"
     }
    ],
    "release": {
-    "tag": "v1.9.1076",
-    "name": "TrustAPK 1.9.1076",
-    "notes": "TrustAPK 1.9.1076 (build 2076)\n\nMerge pull request #24: breakpoints open at once from the detail screen; pretty coloured JSON in the pause editor\n\nBreakpoints open at once from the detail screen; pretty coloured JSON in the pause editor",
-    "publishedAt": "2026-11-29T06:49:59Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1076"
+    "tag": "v1.9.1078",
+    "name": "TrustAPK 1.9.1078",
+    "notes": "TrustAPK 1.9.1078 (build 2078)\n\nMerge pull request #26: cURL import splits a pasted command as a POSIX shell does\n\ncURL import: split a pasted command as a POSIX shell does (a double-quoted JSON body kept its \\\" quotes broken)",
+    "publishedAt": "2026-11-29T16:58:54Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1078"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
