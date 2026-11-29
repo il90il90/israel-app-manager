@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-11-27T11:33:56Z",
+ "generatedAt": "2026-11-29T07:59:35Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.670",
-     "versionCode": 740,
+     "versionName": "0.2.672",
+     "versionCode": 742,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.670.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.670/touchless-0.2.670.apk",
-     "size": 41170018,
-     "sha256": "b4cc6ead36b3083d4b0db4bd9bc04073eb5161147c41b90af3c6da0ca69d0261",
-     "assetId": 799930883,
-     "assetUpdatedAt": "2026-11-27T10:00:41Z"
+     "fileName": "touchless-0.2.672.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.672/touchless-0.2.672.apk",
+     "size": 41582330,
+     "sha256": "923fbd56943672a6e34371dbf08c9a49596c34b6a20ae147c7b77ec4286e8496",
+     "assetId": 807569082,
+     "assetUpdatedAt": "2026-11-29T07:53:20Z"
     }
    ],
    "release": {
-    "tag": "v0.2.670",
-    "name": "Touchless v0.2.670",
-    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.670",
-    "publishedAt": "2026-11-27T10:02:12Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.670"
+    "tag": "v0.2.672",
+    "name": "Touchless v0.2.672",
+    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.672",
+    "publishedAt": "2026-11-29T07:55:09Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.672"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.8.1070",
-     "versionCode": 2070,
+     "versionName": "1.9.1076",
+     "versionCode": 2076,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.8.1070/trustapk-client.apk",
-     "size": 7063384,
-     "sha256": "559215fd20c9ed1d2eceb452c282cf537d219fc62cf9cfe609bbcdbb5412c382",
-     "assetId": 756028605,
-     "assetUpdatedAt": "2026-11-16T18:50:10Z"
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1076/trustapk-client.apk",
+     "size": 7173976,
+     "sha256": "22c6a18b402d10d5553bad59456ed0df1c122e047365e07add6b24e58ae0397d",
+     "assetId": 807413420,
+     "assetUpdatedAt": "2026-11-29T06:49:59Z"
     }
    ],
    "release": {
-    "tag": "v1.8.1070",
-    "name": "TrustAPK 1.8.1070",
-    "notes": "TrustAPK 1.8.1070 (build 2070)\n\nLive traffic: reuse built rows when scrolling back (#21)\n\nEvery getView built a whole row (a dozen views) even when scrolling back\nto a row the list had just shown. The adapter now keeps the rows built\nfor the current data and gives one back when the list hands it in as the\nrecycled view for the same position; any notifyDataSetChanged clears them,\nso a changed row is always rebuilt. A reused swipe row is snapped shut.\n\n\nClaude-Session: https://claude.ai/code/session_014oAjisV6iCWE9kK5NKqJvP\n\nCo-authored-by: Claude <noreply@anthropic.com>",
-    "publishedAt": "2026-11-16T18:50:11Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.8.1070"
+    "tag": "v1.9.1076",
+    "name": "TrustAPK 1.9.1076",
+    "notes": "TrustAPK 1.9.1076 (build 2076)\n\nMerge pull request #24: breakpoints open at once from the detail screen; pretty coloured JSON in the pause editor\n\nBreakpoints open at once from the detail screen; pretty coloured JSON in the pause editor",
+    "publishedAt": "2026-11-29T06:49:59Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1076"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.106",
-     "versionCode": 206,
+     "versionName": "3.10.107",
+     "versionCode": 207,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.106.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.106/onedial-3.10.106.apk",
+     "fileName": "onedial-3.10.107.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.107/onedial-3.10.107.apk",
      "size": 58559861,
-     "sha256": "b88da7838252d19380e3d10a3be00a01ab4d3c11483a98b1936113c96751cae4",
-     "assetId": 798122839,
-     "assetUpdatedAt": "2026-11-26T23:25:47Z"
+     "sha256": "a87ad2eb285ff8adfe1e0ad5abad37e65242ac09e692b82afa71766c5034656f",
+     "assetId": 807411567,
+     "assetUpdatedAt": "2026-11-29T06:49:05Z"
     }
    ],
    "release": {
-    "tag": "v3.10.106",
-    "name": "OneDial 3.10.106",
-    "notes": "- WhatsApp and Telegram calls: the floating caller window, and a close button after the call\n- WhatsApp and Telegram calls: the transcript window opens by itself again\n\nPatched on top of 3.10.105. Same release key as 3.10.5.\n\n<!-- source: b39aed92888dc5509d174278f2085dac9283fab1 -->",
-    "publishedAt": "2026-11-26T23:25:48Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.106"
+    "tag": "v3.10.107",
+    "name": "OneDial 3.10.107",
+    "notes": "- Recording page: the transcript follows the recording while it plays\n\nPatched on top of 3.10.106. Same release key as 3.10.5.\n\n<!-- source: 976521a642a46fe8c00683acfaf8a8ac5e8cff99 -->",
+    "publishedAt": "2026-11-29T06:49:06Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.107"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
