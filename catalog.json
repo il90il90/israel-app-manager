@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-11-30T15:54:10Z",
+ "generatedAt": "2026-12-01T06:19:14Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.9.1080",
-     "versionCode": 2080,
+     "versionName": "1.9.1082",
+     "versionCode": 2082,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1080/trustapk-client.apk",
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1082/trustapk-client.apk",
      "size": 7173976,
-     "sha256": "d1feeb804fe35e0ad21189ea8dbf88fc126febafe1e0fcc874a5ab693695e916",
-     "assetId": 812855949,
-     "assetUpdatedAt": "2026-11-30T13:43:38Z"
+     "sha256": "7d5a60cdece115f8dad908183c23d1ed509f980d413d57fadfd86cd619222338",
+     "assetId": 816055114,
+     "assetUpdatedAt": "2026-12-01T06:12:33Z"
     }
    ],
    "release": {
-    "tag": "v1.9.1080",
-    "name": "TrustAPK 1.9.1080",
-    "notes": "TrustAPK 1.9.1080 (build 2080)\n\nVPN capture: block QUIC (UDP:443) so HTTP/3-first apps fall back to decryptable TCP\n\nCronet, Chromium WebView, and other QUIC-first stacks (eBay, Collectr, etc.)\nsend HTTPS over UDP:443, which the VPN UDP relay can only forward encrypted —\nit never terminates in the TLS MITM, so those apps showed as \"quic_unreadable\"\ncoverage gaps even with VPN decrypt-HTTPS on.\n\nNow, when VPN MITM is enabled, the tun read loop drops outbound UDP:443 so the\nclient marks QUIC broken and retries the same request over TCP:443, where the\nMITM relay DOES decrypt it. Silent drop, never answered — exactly what makes a\nstack downgrade. Gated on MITM (it only helps there) and on a new \"block_quic_443\"\npref (default on), so capture-only mode is byte-for-byte unchanged.\n\n- VpnCaptureService: pref accessors + read-loop drop + a QUIC_BLOCKED counter.\n- TrafficInspectorActivity: \"Block QUIC\" checkbox under the decrypt-HTTPS toggle,\n  enabled in step with it.\n- Headless parity: vpn_block_quic get/set setting; quic_blocked in vpn status.\n- strings: vpn_quic_toggle / vpn_quic_hint.\n\nCompiles + links clean in the pinned build image (fails only at the signing step\nwith a dummy keystore). MITM off by default, so default VPN behavior is unchanged.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
-    "publishedAt": "2026-11-30T13:43:39Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1080"
+    "tag": "v1.9.1082",
+    "name": "TrustAPK 1.9.1082",
+    "notes": "TrustAPK 1.9.1082 (build 2082)\n\nTraffic capture: body-less responses (204/304/1xx) no longer hang 30s and get lost\n\nThe injected companion's readMessage() special-cased only 101: every other\nresponse fell through to Content-Length / Transfer-Encoding / else-read-to-EOF.\nBut 204 No Content, 304 Not Modified and the 1xx informational responses carry\nNO body and end at the header boundary (RFC 7230 3.3.3) with neither header set,\nso they hit the read-to-EOF branch and blocked on the keep-alive upstream until\nthe 30s socket timeout — then set close and tore the connection down under the\nsibling requests sharing it.\n\nThat 30s in-flight window is the real bug behind the \"empty response\" reports:\nan ETag-revalidating API like RevenueCat answers its GETs with 304, so the row\nsat at \"·\" (status never set), the flow was never persisted (not isDone), and if\nthe patched app was recycled during the hang it opened as \"rotated out of the\ncapture buffer\". HTTP/2 was immune because h2ToMsg takes already-framed DATA, so\na 304 over h2 completes instantly.\n\nNow readMessage returns an empty body at the header boundary for 204/304/1xx,\nmirroring the existing 101 early-return: no hang, no connection teardown, the\nflow completes at once and shows its true status. This is the correctness fix;\nthe earlier stripRevalidation (force 200 bodies) stays as the visibility default.\nOnly responses that genuinely have no body are affected — any real body still has\nContent-Length / Transfer-Encoding / Connection: close and is read as before.\n\nCompanion-only; target classes*.dex untouched. Compiles clean in the pinned image\n(fails only at the dummy-keystore signing step). Found via an independent code +\nhistory analysis of the capture engine.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+    "publishedAt": "2026-12-01T06:12:34Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1082"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.18.5",
-     "versionCode": 47,
+     "versionName": "0.19.0",
+     "versionCode": 48,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.18.5.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.18.5/touchkey-0.18.5.apk",
-     "size": 12053894,
-     "sha256": "3c20870d1edb430c8ca111a8fe383bb6dfd9b1ed8efe5afefa901c9077685bbe",
-     "assetId": 798170056,
-     "assetUpdatedAt": "2026-11-26T23:43:54Z"
+     "fileName": "touchkey-0.19.0.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.19.0/touchkey-0.19.0.apk",
+     "size": 12135814,
+     "sha256": "516fdd8090c56eaaa8880b2b30857cd1ba1f93b45779630a4ec58a4b3e940f9f",
+     "assetId": 816072432,
+     "assetUpdatedAt": "2026-12-01T06:18:31Z"
     }
    ],
    "release": {
-    "tag": "v0.18.5",
-    "name": "TouchKey 0.18.5",
-    "notes": "## TouchKey 0.18.5\n\n**Search by voice in more apps, found by themselves**\n- Next to each ready-made place, the Search tab lists the other apps on the phone that open the same search\n  (a modified YouTube, such as YouTube Morphe, for YouTube), with their own name and icon. Browsers are left out.\n  They are also in \"Search in\" when you change a search.\n\n**Scroll, the way you see it**\n- \"Scroll down\" now moves the page down, as a finger swiping down would (what is above comes into view), and\n  \"Scroll up\" moves it up; left and right the same. A scroll you saved before this version now goes the other\n  way: change it, or swap up and down.\n- A scroll now goes exactly as far as set (300 pixels moved the list 300 pixels, both ways, on the Fold 8), and\n  scrolling down no longer does nothing in some apps.\n\n**Smaller**\n- Voice typing and Search by voice: Arabic is no longer one of the quick language choices (Device language,\n  עברית, English, Русский and Other remain).\n- The Search tab's note names the sliders button it means.\n\n\nVersion 0.18.5 (build 47).\nSHA-256: 3c20870d1edb430c8ca111a8fe383bb6dfd9b1ed8efe5afefa901c9077685bbe",
-    "publishedAt": "2026-11-26T23:43:55Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.18.5"
+    "tag": "v0.19.0",
+    "name": "TouchKey 0.19.0",
+    "notes": "## TouchKey 0.19.0\n\n**App actions: what your apps can do, ready to fill in**\n- Press and hold an app in the list (or open Apps › App actions, or search \"navigate\") to see what it can do:\n  Google Maps' Start navigation, Show the route and Find a place; a WhatsApp or Telegram chat; an email, an SMS or a\n  number to dial; a calendar event; a YouTube search or video; the camera; Android's settings pages; a web search.\n  Only what the app on your phone really answers is listed.\n- Each one is a short form: where to, how (driving, walking…), what to avoid. Places you already use elsewhere in\n  TouchKey are one tap away. Try it now before you save.\n- Nothing sends by itself: a message, an email or a number opens ready, and you press Send or Call.\n- Start navigation goes straight into turn-by-turn in Google Maps. A Google Maps route link in \"Open a web address\"\n  offers \"Start navigation instead\".\n\n**Windows with buttons**\n- Choose how the buttons sit (side by side, one under another, two to a row), where the window shows (top, middle,\n  bottom) and its size (Large is easy to tap while driving). Windows you made before look as they did.\n- Try it shows the real window and runs the button you choose.\n- Tap a button's action to change it (before, it could only be removed).\n\n**Try a press without the key**\n- Every press of a key (tap, double tap, long press) has Try it: its actions run now, as the key would.\n\n**Tidier**\n- Settings is shorter: the timing for new keys is folded into one row; Backups and Look have their own screens.\n- Backups: one Google Drive card with one Back up now; each device on one line that tells it apart (\"This device ·\n  TouchKey test build\", \"Also this phone · TouchKey\"), then its versions. Save to a file and Open a file are here too.\n- The Keys button is now \"Press a key\": it opens a key you have, or adds it.\n- Tap a key's name to give it a name of your own.\n\n\nVersion 0.19.0 (build 48).\nSHA-256: 516fdd8090c56eaaa8880b2b30857cd1ba1f93b45779630a4ec58a4b3e940f9f",
+    "publishedAt": "2026-12-01T06:18:32Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.19.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
