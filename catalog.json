@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-01T06:19:14Z",
+ "generatedAt": "2026-12-01T06:43:32Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.9.1082",
-     "versionCode": 2082,
+     "versionName": "1.9.1083",
+     "versionCode": 2083,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1082/trustapk-client.apk",
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1083/trustapk-client.apk",
      "size": 7173976,
-     "sha256": "7d5a60cdece115f8dad908183c23d1ed509f980d413d57fadfd86cd619222338",
-     "assetId": 816055114,
-     "assetUpdatedAt": "2026-12-01T06:12:33Z"
+     "sha256": "2e0318e0df1aa21a6389c06081b13ee8e6c9d12de6026099294386b53b88aa90",
+     "assetId": 816081295,
+     "assetUpdatedAt": "2026-12-01T06:21:57Z"
     }
    ],
    "release": {
-    "tag": "v1.9.1082",
-    "name": "TrustAPK 1.9.1082",
-    "notes": "TrustAPK 1.9.1082 (build 2082)\n\nTraffic capture: body-less responses (204/304/1xx) no longer hang 30s and get lost\n\nThe injected companion's readMessage() special-cased only 101: every other\nresponse fell through to Content-Length / Transfer-Encoding / else-read-to-EOF.\nBut 204 No Content, 304 Not Modified and the 1xx informational responses carry\nNO body and end at the header boundary (RFC 7230 3.3.3) with neither header set,\nso they hit the read-to-EOF branch and blocked on the keep-alive upstream until\nthe 30s socket timeout — then set close and tore the connection down under the\nsibling requests sharing it.\n\nThat 30s in-flight window is the real bug behind the \"empty response\" reports:\nan ETag-revalidating API like RevenueCat answers its GETs with 304, so the row\nsat at \"·\" (status never set), the flow was never persisted (not isDone), and if\nthe patched app was recycled during the hang it opened as \"rotated out of the\ncapture buffer\". HTTP/2 was immune because h2ToMsg takes already-framed DATA, so\na 304 over h2 completes instantly.\n\nNow readMessage returns an empty body at the header boundary for 204/304/1xx,\nmirroring the existing 101 early-return: no hang, no connection teardown, the\nflow completes at once and shows its true status. This is the correctness fix;\nthe earlier stripRevalidation (force 200 bodies) stays as the visibility default.\nOnly responses that genuinely have no body are affected — any real body still has\nContent-Length / Transfer-Encoding / Connection: close and is read as before.\n\nCompanion-only; target classes*.dex untouched. Compiles clean in the pinned image\n(fails only at the dummy-keystore signing step). Found via an independent code +\nhistory analysis of the capture engine.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
-    "publishedAt": "2026-12-01T06:12:34Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1082"
+    "tag": "v1.9.1083",
+    "name": "TrustAPK 1.9.1083",
+    "notes": "TrustAPK 1.9.1083 (build 2083)\n\nTraffic capture: force-full-responses also strips RevenueCat's custom ETag header\n\nstripRevalidation only dropped the standard If-None-Match / If-Modified-Since, so\nit did nothing for RevenueCat: its SDK revalidates subscriber/offerings GETs with\nits own X-RevenueCat-ETag header, so the origin kept answering 304 (no body) and\nthe data stayed invisible. On-device re-patch confirmed the GETs were still 304.\n\nMove the revalidation headers into a REVALIDATION_HEADERS list and add\nX-RevenueCat-ETag. RevenueCat is a very common subscription SDK, so stripping it\nby default lets a patched app's subscriber/offerings responses come back as a full\n200 + body. Other vendors' validators can be added to the same list.\n\n(The 204/304/1xx read-to-EOF hang fixed in the previous commit is what made these\nshow cleanly at all; this change is purely about getting a body to show.)\n\nCompanion-only; compiles clean in the pinned image.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+    "publishedAt": "2026-12-01T06:21:58Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1083"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
