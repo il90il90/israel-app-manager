@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-01T07:57:01Z",
+ "generatedAt": "2026-12-02T03:41:59Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.686",
-     "versionCode": 756,
+     "versionName": "0.2.689",
+     "versionCode": 759,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.686.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.686/touchless-0.2.686.apk",
-     "size": 41814530,
-     "sha256": "5b6f7bd7aaf453cc8f3dd6b76fe60dd6c14b0bf618be87efd5e6d0aa1b3fb23b",
-     "assetId": 813087351,
-     "assetUpdatedAt": "2026-11-30T14:43:45Z"
+     "fileName": "touchless-0.2.689.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.689/touchless-0.2.689.apk",
+     "size": 41814710,
+     "sha256": "375706de85373e828388e58e5ff33a5e2067c3cb95c51420474d5f8d0b406ed2",
+     "assetId": 817717207,
+     "assetUpdatedAt": "2026-12-01T14:14:15Z"
     }
    ],
    "release": {
-    "tag": "v0.2.686",
-    "name": "Touchless v0.2.686",
-    "notes": "# v0.2.686\n\n- **Your own private cloud is the way to connect.** Touchless Cloud (the shared relay) is retiring: a new phone sets\n  up its private cloud on its own Cloudflare account and signs in with Google, and the old \"Use Touchless Cloud\"\n  choice is gone. A phone already on Touchless Cloud keeps working; Home and Settings show \"Touchless Cloud is\n  retiring: move…\" with one button to the setup. Self-hosted (Custom) relays stay.\n- **Cloud & Storage leads with what to do next.** One card at the top: \"Set up with Cloudflare\", \"Move now\", or, once\n  your cloud runs, the address to give your AI apps. Below it, in the order you use them: Google sign-in, your\n  address, phones, web desktop, usage, storage and backups, then the Cloudflare account and setup details.\n- **A phone with no route opens no connection** and says so, instead of quietly using the shared relay.\n\nAlso in v0.2.685:\n\n- **Studio builds large mods on phones with little memory.** The TikTok \"alongside\" mod failed at the package step on\n  a Galaxy S10+ (256 MB per app). Studio now writes the dex to disk and streams it into the APK, reads each entry at\n  its exact size and signs on one thread; the build log shows the memory used and, if it still runs out, where. The\n  same build now finishes on the S10+ (peak 98 of 512 MB) with a signed, verified APK.\n- **The call card on the web desktop names the caller** from your contacts instead of \"Unknown caller\".",
-    "publishedAt": "2026-11-30T14:45:44Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.686"
+    "tag": "v0.2.689",
+    "name": "Touchless v0.2.689",
+    "notes": "# v0.2.689\n\n- **Hebrew search in WhatsApp from the web desktop starts from an empty box.** Typing Hebrew into WhatsApp's search\n  box put the letters inside its placeholder (\"Sתדגכגרearch...\"), so the search found nothing; English was fine. A box\n  whose text is its own placeholder (with the cursor anywhere but after it) is now read as empty, even when the app\n  says it holds text, so only what you type is searched. Works for any app's box, not only WhatsApp (KAN-34).",
+    "publishedAt": "2026-12-01T14:15:37Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.689"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.9.1083",
-     "versionCode": 2083,
+     "versionName": "1.9.1084",
+     "versionCode": 2084,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1083/trustapk-client.apk",
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1084/trustapk-client.apk",
      "size": 7173976,
-     "sha256": "2e0318e0df1aa21a6389c06081b13ee8e6c9d12de6026099294386b53b88aa90",
-     "assetId": 816081295,
-     "assetUpdatedAt": "2026-12-01T06:21:57Z"
+     "sha256": "eeb509965807941647a2b46de32dad2b39f4a10efc346bd065875244da835732",
+     "assetId": 817075247,
+     "assetUpdatedAt": "2026-12-01T11:15:23Z"
     }
    ],
    "release": {
-    "tag": "v1.9.1083",
-    "name": "TrustAPK 1.9.1083",
-    "notes": "TrustAPK 1.9.1083 (build 2083)\n\nTraffic capture: force-full-responses also strips RevenueCat's custom ETag header\n\nstripRevalidation only dropped the standard If-None-Match / If-Modified-Since, so\nit did nothing for RevenueCat: its SDK revalidates subscriber/offerings GETs with\nits own X-RevenueCat-ETag header, so the origin kept answering 304 (no body) and\nthe data stayed invisible. On-device re-patch confirmed the GETs were still 304.\n\nMove the revalidation headers into a REVALIDATION_HEADERS list and add\nX-RevenueCat-ETag. RevenueCat is a very common subscription SDK, so stripping it\nby default lets a patched app's subscriber/offerings responses come back as a full\n200 + body. Other vendors' validators can be added to the same list.\n\n(The 204/304/1xx read-to-EOF hang fixed in the previous commit is what made these\nshow cleanly at all; this change is purely about getting a body to show.)\n\nCompanion-only; compiles clean in the pinned image.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
-    "publishedAt": "2026-12-01T06:21:58Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1083"
+    "tag": "v1.9.1084",
+    "name": "TrustAPK 1.9.1084",
+    "notes": "TrustAPK 1.9.1084 (build 2084)\n\nTraffic capture: HEAD responses are body-less too (finish the 204/304 fix)\n\nThe 204/304/1xx guard in readMessage eliminated the 30s keep-alive hang for\nstatus-body-less responses, but a response to a HEAD request is also body-less\n(it carries the body's Content-Length / Transfer-Encoding headers but no body,\nRFC 7230 3.3.2) and still fell into the read-to-EOF / readN branch — so a HEAD\nrequest to an ETag/keep-alive host hung to the socket timeout just like the 304s\ndid, and desynced the connection under its siblings.\n\nreadMessage now takes a respToHead flag (passed when the request method was HEAD)\nand returns an empty body at the header boundary for those responses too, next to\nthe 204/304/1xx case. Wired into the HTTP/1.1 response read (method in scope) and\nthe Compose/resend response read (verb in scope); request reads and the 2-/3-arg\noverloads default it to false, so nothing else changes.\n\nCompanion-only; compiles clean in the pinned image.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+    "publishedAt": "2026-12-01T11:15:24Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1084"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.107",
-     "versionCode": 207,
+     "versionName": "3.10.112",
+     "versionCode": 212,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.107.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.107/onedial-3.10.107.apk",
-     "size": 58559861,
-     "sha256": "a87ad2eb285ff8adfe1e0ad5abad37e65242ac09e692b82afa71766c5034656f",
-     "assetId": 807411567,
-     "assetUpdatedAt": "2026-11-29T06:49:05Z"
+     "fileName": "onedial-3.10.112.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.112/onedial-3.10.112.apk",
+     "size": 58588533,
+     "sha256": "e08de37812560899a4d22ddd537213269b721965f926b02488729d257a8af3ea",
+     "assetId": 819323420,
+     "assetUpdatedAt": "2026-12-01T21:32:56Z"
     }
    ],
    "release": {
-    "tag": "v3.10.107",
-    "name": "OneDial 3.10.107",
-    "notes": "- Recording page: the transcript follows the recording while it plays\n\nPatched on top of 3.10.106. Same release key as 3.10.5.\n\n<!-- source: 976521a642a46fe8c00683acfaf8a8ac5e8cff99 -->",
-    "publishedAt": "2026-11-29T06:49:06Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.107"
+    "tag": "v3.10.112",
+    "name": "OneDial 3.10.112",
+    "notes": "Everything since 3.10.108 (3.10.109 – 3.10.112 together):\n\n**Call recording away from Wi-Fi**\n- The recorder no longer stops when the phone leaves Wi-Fi: OneDial turns on USB debugging so Android keeps the debugging service (and the recorder in it) running without Wi-Fi.\n- OneDial can now turn Wireless debugging back on by itself (WRITE_SECURE_SETTINGS is declared and granted), so the recorder comes back on its own.\n- A recorder keeper checks every half hour and as soon as the phone is on Wi-Fi, and brings the recorder back.\n- While calls can't be recorded, a notification says so; it goes away once the recorder is back.\n- The recorder start ignores old Wireless debugging ports that no longer answer, and turns Wireless debugging on when it is off.\n\n**Call window**\n- The floating call window, its tab, the transcript window and the photo card now show on the lock screen too.\n- New switch \"הצגת החלון בשיחות\": hide the floating window completely; recording and transcription go on.\n- When the call window lacks a permission (\"Display over other apps\", calls, notifications, Xiaomi's lock-screen switches), the dialer asks for it with a button to the setting (\"Not now\" waits a day).\n\n**Recording choices**\n- Phone-call recording can be switched off on its own while WhatsApp and Telegram calls are still recorded; with it off, a phone call's window has no record button.\n\n**Problem reports**\n- OneDial keeps why it last closed (crash, not responding, closed by Android) and a crash's full details; About › long-press the version sends the report.\n\nPatched on top of 3.10.111. Same release key as 3.10.5.\n\n<!-- source: 2a6c8099d29826e563f15ca6ad4eef03feaa196a -->",
+    "publishedAt": "2026-12-01T21:32:57Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.112"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
