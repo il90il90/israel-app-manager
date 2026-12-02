@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-02T03:41:59Z",
+ "generatedAt": "2026-12-02T05:04:37Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.19.1",
-     "versionCode": 49,
+     "versionName": "0.20.0",
+     "versionCode": 50,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.19.1.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.19.1/touchkey-0.19.1.apk",
-     "size": 12135814,
-     "sha256": "57aed6c1729d9dee1a4defd4a3cd5cddde2529a608a68142847c83352d674faa",
-     "assetId": 816368715,
-     "assetUpdatedAt": "2026-12-01T07:56:13Z"
+     "fileName": "touchkey-0.20.0.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.20.0/touchkey-0.20.0.apk",
+     "size": 12135958,
+     "sha256": "17dd37171ffe65777b27570e9c1f3c04835ca41857a75718f8b902bdd36ebc46",
+     "assetId": 820699287,
+     "assetUpdatedAt": "2026-12-02T05:03:57Z"
     }
    ],
    "release": {
-    "tag": "v0.19.1",
-    "name": "TouchKey 0.19.1",
-    "notes": "## TouchKey 0.19.1\n\n**Windows with buttons**\n- A window asked for while another is still open (a trigger, a home-screen button or Try it at the same moment) no\n  longer closes the moment it shows: the newer window stays until you choose.\n\n\nVersion 0.19.1 (build 49).\nSHA-256: 57aed6c1729d9dee1a4defd4a3cd5cddde2529a608a68142847c83352d674faa",
-    "publishedAt": "2026-12-01T07:56:15Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.19.1"
+    "tag": "v0.20.0",
+    "name": "TouchKey 0.20.0",
+    "notes": "## TouchKey 0.20.0\n\n**Voice search and voice typing**\n- A key that listens no longer does nothing when TouchKey may not use the microphone (keys restored from a backup do\n  not bring Android's permissions with them): Android's microphone question opens at once, and once you allow it the\n  key's search starts.\n- Home says \"Allow the microphone\" when a key listens without it, and names the key.\n- When nothing was heard, the search did not open, or speech recognition stopped, a short message says so.\n- A busy speech recogniser is tried again, and voice never stays stuck \"listening\" after a stop.\n\n**YouTube Morphe**\n- An app that opens YouTube's links, such as YouTube Morphe, gets YouTube's Search and Play a video under its own\n  name, and voice search lists it as \"YouTube Morphe\". The step opens in that app.\n\n**Two TouchKeys**\n- When the regular app and the test build both remap keys, Home says so: a key set in both does its job twice.\n\n\nVersion 0.20.0 (build 50).\nSHA-256: 17dd37171ffe65777b27570e9c1f3c04835ca41857a75718f8b902bdd36ebc46",
+    "publishedAt": "2026-12-02T05:03:59Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.20.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
