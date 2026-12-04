@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-04T13:58:19Z",
+ "generatedAt": "2026-12-04T21:57:40Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.690",
-     "versionCode": 760,
+     "versionName": "0.2.694",
+     "versionCode": 764,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.690.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.690/touchless-0.2.690.apk",
-     "size": 41847562,
-     "sha256": "cfee79337462ce16e8cf354008755103770a0eb0d1b0dcd53ea405963f6fdc4f",
-     "assetId": 831804991,
-     "assetUpdatedAt": "2026-12-04T11:12:50Z"
+     "fileName": "touchless-0.2.694.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.694/touchless-0.2.694.apk",
+     "size": 41863974,
+     "sha256": "37dc3fbcf86b757e42fa7bd207b404e867594e0ef377407fffe49170895f2094",
+     "assetId": 834044122,
+     "assetUpdatedAt": "2026-12-04T21:29:56Z"
     }
    ],
    "release": {
-    "tag": "v0.2.690",
-    "name": "Touchless v0.2.690",
-    "notes": "# v0.2.690\n\n- **Voice typing on Touchless's own card, not Google's pop-up.** The mic beside a prompt box opens a listening card in\n  Touchless's look: the words show while you speak (Hebrew and Arabic right to left), and short pauses no longer cut\n  you off. Tap **Add text** when done, or wait: with nothing new for 7 seconds the words are added by themselves.\n- **Hold to talk.** Press and hold the mic and speak; lift your finger and the words are added. On the card, the big\n  mic pauses and resumes on a tap and talks while held.\n- **Pick the language on the card.** English by default, Auto (the phone's language) and 16 more; the one you pick\n  stays the default. Also in Settings › Sound & notifications, and `voice_input_language` for your AI.\n- **A mic in more places:** Mod an app (\"What should the mod do?\"), Create app's style notes, AI instructions and the\n  auto-reply prompts, next to Create app, the project chat, Change with AI and the automation request (#1195).",
-    "publishedAt": "2026-12-04T11:14:27Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.690"
+    "tag": "v0.2.694",
+    "name": "Touchless v0.2.694",
+    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.694",
+    "publishedAt": "2026-12-04T21:31:15Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.694"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
