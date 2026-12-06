@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-06T10:38:49Z",
+ "generatedAt": "2026-12-06T18:53:57Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.112",
-     "versionCode": 212,
+     "versionName": "3.10.115",
+     "versionCode": 215,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.112.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.112/onedial-3.10.112.apk",
-     "size": 58588533,
-     "sha256": "e08de37812560899a4d22ddd537213269b721965f926b02488729d257a8af3ea",
-     "assetId": 819323420,
-     "assetUpdatedAt": "2026-12-01T21:32:56Z"
+     "fileName": "onedial-3.10.115.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.115/onedial-3.10.115.apk",
+     "size": 58604917,
+     "sha256": "f6bbeb3423dadf394a2cc15b02713937c7b5b45cbea21d7b83a1bb5fae52ef16",
+     "assetId": 841814278,
+     "assetUpdatedAt": "2026-12-06T17:11:07Z"
     }
    ],
    "release": {
-    "tag": "v3.10.112",
-    "name": "OneDial 3.10.112",
-    "notes": "Everything since 3.10.108 (3.10.109 – 3.10.112 together):\n\n**Call recording away from Wi-Fi**\n- The recorder no longer stops when the phone leaves Wi-Fi: OneDial turns on USB debugging so Android keeps the debugging service (and the recorder in it) running without Wi-Fi.\n- OneDial can now turn Wireless debugging back on by itself (WRITE_SECURE_SETTINGS is declared and granted), so the recorder comes back on its own.\n- A recorder keeper checks every half hour and as soon as the phone is on Wi-Fi, and brings the recorder back.\n- While calls can't be recorded, a notification says so; it goes away once the recorder is back.\n- The recorder start ignores old Wireless debugging ports that no longer answer, and turns Wireless debugging on when it is off.\n\n**Call window**\n- The floating call window, its tab, the transcript window and the photo card now show on the lock screen too.\n- New switch \"הצגת החלון בשיחות\": hide the floating window completely; recording and transcription go on.\n- When the call window lacks a permission (\"Display over other apps\", calls, notifications, Xiaomi's lock-screen switches), the dialer asks for it with a button to the setting (\"Not now\" waits a day).\n\n**Recording choices**\n- Phone-call recording can be switched off on its own while WhatsApp and Telegram calls are still recorded; with it off, a phone call's window has no record button.\n\n**Problem reports**\n- OneDial keeps why it last closed (crash, not responding, closed by Android) and a crash's full details; About › long-press the version sends the report.\n\nPatched on top of 3.10.111. Same release key as 3.10.5.\n\n<!-- source: 2a6c8099d29826e563f15ca6ad4eef03feaa196a -->",
-    "publishedAt": "2026-12-01T21:32:57Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.112"
+    "tag": "v3.10.115",
+    "name": "OneDial 3.10.115",
+    "notes": "- Me search: match callers by the last 8 digits, so landlines are found too\n- Me name: saved row keeps its number line; a save from contacts search reloads the list\n- Me name: the row updates after a save; contacts search shows unsaved callers\n\nPatched on top of 3.10.114. Same release key as 3.10.5.\n\n<!-- source: 4418dace734a8d91afb09622be055f163d6e5bc4 -->",
+    "publishedAt": "2026-12-06T17:11:08Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.115"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
