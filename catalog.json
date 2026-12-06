@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-05T12:39:33Z",
+ "generatedAt": "2026-12-06T10:38:49Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -376,26 +376,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.trustapk.client",
-     "versionName": "1.9.1084",
-     "versionCode": 2084,
+     "versionName": "1.9.1088",
+     "versionCode": 2088,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TrustAPK",
      "fileName": "trustapk-client.apk",
-     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1084/trustapk-client.apk",
-     "size": 7173976,
-     "sha256": "eeb509965807941647a2b46de32dad2b39f4a10efc346bd065875244da835732",
-     "assetId": 817075247,
-     "assetUpdatedAt": "2026-12-01T11:15:23Z"
+     "url": "https://github.com/il90il90/trust-apk-releases/releases/download/v1.9.1088/trustapk-client.apk",
+     "size": 7178072,
+     "sha256": "b126e68f92deefe5b2b6cf530ebed88246920902e898d9f0de81b3d3b327492e",
+     "assetId": 839914595,
+     "assetUpdatedAt": "2026-12-06T07:15:59Z"
     }
    ],
    "release": {
-    "tag": "v1.9.1084",
-    "name": "TrustAPK 1.9.1084",
-    "notes": "TrustAPK 1.9.1084 (build 2084)\n\nTraffic capture: HEAD responses are body-less too (finish the 204/304 fix)\n\nThe 204/304/1xx guard in readMessage eliminated the 30s keep-alive hang for\nstatus-body-less responses, but a response to a HEAD request is also body-less\n(it carries the body's Content-Length / Transfer-Encoding headers but no body,\nRFC 7230 3.3.2) and still fell into the read-to-EOF / readN branch — so a HEAD\nrequest to an ETag/keep-alive host hung to the socket timeout just like the 304s\ndid, and desynced the connection under its siblings.\n\nreadMessage now takes a respToHead flag (passed when the request method was HEAD)\nand returns an empty body at the header boundary for those responses too, next to\nthe 204/304/1xx case. Wired into the HTTP/1.1 response read (method in scope) and\nthe Compose/resend response read (verb in scope); request reads and the 2-/3-arg\noverloads default it to false, so nothing else changes.\n\nCompanion-only; compiles clean in the pinned image.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
-    "publishedAt": "2026-12-01T11:15:24Z",
-    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1084"
+    "tag": "v1.9.1088",
+    "name": "TrustAPK 1.9.1088",
+    "notes": "TrustAPK 1.9.1088 (build 2088)\n\nMerge pull request #28 from il90il90/ccr-add68bd9-byq98h\n\nTraffic: reopening a captured request no longer reloads it every time",
+    "publishedAt": "2026-12-06T07:16:00Z",
+    "url": "https://github.com/il90il90/trust-apk-releases/releases/tag/v1.9.1088"
    },
    "iconStyle": "adaptive",
    "icon": "icon-trustapk-bdb7358d.png",
