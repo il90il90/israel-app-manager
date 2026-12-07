@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-06T18:53:57Z",
+ "generatedAt": "2026-12-07T01:08:43Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.696",
-     "versionCode": 766,
+     "versionName": "0.2.697",
+     "versionCode": 767,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.696.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.696/touchless-0.2.696.apk",
-     "size": 41881586,
-     "sha256": "4a2a33101c9b12097eeb6cf7b62479d3673072d0480a67a1198c03588e02051c",
-     "assetId": 835791433,
-     "assetUpdatedAt": "2026-12-05T07:56:58Z"
+     "fileName": "touchless-0.2.697.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.697/touchless-0.2.697.apk",
+     "size": 41882106,
+     "sha256": "0143e39d35e50398ef50e5d845e0e8850c7b0607afb3468c58d509487e316010",
+     "assetId": 842161480,
+     "assetUpdatedAt": "2026-12-06T18:58:30Z"
     }
    ],
    "release": {
-    "tag": "v0.2.696",
-    "name": "Touchless v0.2.696",
-    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.696",
-    "publishedAt": "2026-12-05T07:58:41Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.696"
+    "tag": "v0.2.697",
+    "name": "Touchless v0.2.697",
+    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.697",
+    "publishedAt": "2026-12-06T19:00:27Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.697"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.115",
-     "versionCode": 215,
+     "versionName": "3.10.119",
+     "versionCode": 219,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.115.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.115/onedial-3.10.115.apk",
-     "size": 58604917,
-     "sha256": "f6bbeb3423dadf394a2cc15b02713937c7b5b45cbea21d7b83a1bb5fae52ef16",
-     "assetId": 841814278,
-     "assetUpdatedAt": "2026-12-06T17:11:07Z"
+     "fileName": "onedial-3.10.119.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.119/onedial-3.10.119.apk",
+     "size": 58662261,
+     "sha256": "2d2405a4dc82332cd53e6e7f09903941d66be37e6b8d6e610a8153adb7dd115c",
+     "assetId": 842830859,
+     "assetUpdatedAt": "2026-12-06T22:31:19Z"
     }
    ],
    "release": {
-    "tag": "v3.10.115",
-    "name": "OneDial 3.10.115",
-    "notes": "- Me search: match callers by the last 8 digits, so landlines are found too\n- Me name: saved row keeps its number line; a save from contacts search reloads the list\n- Me name: the row updates after a save; contacts search shows unsaved callers\n\nPatched on top of 3.10.114. Same release key as 3.10.5.\n\n<!-- source: 4418dace734a8d91afb09622be055f163d6e5bc4 -->",
-    "publishedAt": "2026-12-06T17:11:08Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.115"
+    "tag": "v3.10.119",
+    "name": "OneDial 3.10.119",
+    "notes": "## תמלול עם AI ‏(KAN-64)\n\n- **ספקי AI לתמלול** עם מפתח API משלך: ‏Gemini (כולל תמלול חי ב-Live API), ‏OpenAI ‏(`gpt-4o-transcribe`) ו-Deepgram ‏(`nova-3`). המפתחות נשמרים מוצפנים בטלפון.\n- **\"תמלול עם AI\" בחלון הגדרת ההקלטות**, ליד \"תמלול מדויק\": המנוע המקומי, \"הוסף AI\" ובחירת המנוע הפעיל, עם הודעה שהאודיו נשלח לספק.\n- **תג \"מי תמלל\"**: בחלון התמלול החי ליד הכותרת, ו\"תומלל ע״י\" במסך ההקלטה. מציג את הספק והמודל שעבדו בפועל, או \"מקומי\".\n- **זמן תגובה** של ספק ה-AI בתג של התמלול החי (למשל `0.8s`).\n- **חזרה למנוע המקומי** כשאין רשת, כשאין מפתח או כשהספק נכשל. התג מציג אז \"מקומי (Gemini נכשל)\". המנוע המקומי נשאר ברירת המחדל.\n\nPatched on top of 3.10.118. Same release key as 3.10.5.\n\n<!-- source: bce2a178cf5b4bc62483495ee1010ec13e2ccb79 -->",
+    "publishedAt": "2026-12-06T22:31:20Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.119"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
