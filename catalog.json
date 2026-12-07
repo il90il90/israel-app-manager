@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-07T01:08:43Z",
+ "generatedAt": "2026-12-07T09:52:01Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.119",
-     "versionCode": 219,
+     "versionName": "3.10.120",
+     "versionCode": 220,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.119.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.119/onedial-3.10.119.apk",
-     "size": 58662261,
-     "sha256": "2d2405a4dc82332cd53e6e7f09903941d66be37e6b8d6e610a8153adb7dd115c",
-     "assetId": 842830859,
-     "assetUpdatedAt": "2026-12-06T22:31:19Z"
+     "fileName": "onedial-3.10.120.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.120/onedial-3.10.120.apk",
+     "size": 58703221,
+     "sha256": "6ecd480935d23f4ac7aae2f766818a5d0c1b4bb47b97aaa7dcc55f4ca8b82e3d",
+     "assetId": 844536777,
+     "assetUpdatedAt": "2026-12-07T08:09:16Z"
     }
    ],
    "release": {
-    "tag": "v3.10.119",
-    "name": "OneDial 3.10.119",
-    "notes": "## תמלול עם AI ‏(KAN-64)\n\n- **ספקי AI לתמלול** עם מפתח API משלך: ‏Gemini (כולל תמלול חי ב-Live API), ‏OpenAI ‏(`gpt-4o-transcribe`) ו-Deepgram ‏(`nova-3`). המפתחות נשמרים מוצפנים בטלפון.\n- **\"תמלול עם AI\" בחלון הגדרת ההקלטות**, ליד \"תמלול מדויק\": המנוע המקומי, \"הוסף AI\" ובחירת המנוע הפעיל, עם הודעה שהאודיו נשלח לספק.\n- **תג \"מי תמלל\"**: בחלון התמלול החי ליד הכותרת, ו\"תומלל ע״י\" במסך ההקלטה. מציג את הספק והמודל שעבדו בפועל, או \"מקומי\".\n- **זמן תגובה** של ספק ה-AI בתג של התמלול החי (למשל `0.8s`).\n- **חזרה למנוע המקומי** כשאין רשת, כשאין מפתח או כשהספק נכשל. התג מציג אז \"מקומי (Gemini נכשל)\". המנוע המקומי נשאר ברירת המחדל.\n\nPatched on top of 3.10.118. Same release key as 3.10.5.\n\n<!-- source: bce2a178cf5b4bc62483495ee1010ec13e2ccb79 -->",
-    "publishedAt": "2026-12-06T22:31:20Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.119"
+    "tag": "v3.10.120",
+    "name": "OneDial 3.10.120",
+    "notes": "- Gemini Live: a setup Google closes once audio comes is not tried again\n- Gemini: say when Google does not take the key; a Live reopen never crashes the dialer\n- Recorder log: with no lines, the sentence in the page's direction\n- Recorder log: the recorder's own upgrade, and a recorder of another install\n- Recorder: trust Wi-Fi by name where Android 17 does\n- Gemini: Live API and regular models, found with the key and chosen in settings\n- About: a switch for automatic updates, and a check now\n- Recorder: keep the Wi-Fi trusted for Wireless debugging; say why a start failed\n\nPatched on top of 3.10.119. Same release key as 3.10.5.\n\n<!-- source: bf2115c5f3308599963f64f0011e40d8534fc39d -->",
+    "publishedAt": "2026-12-07T08:09:17Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.120"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
