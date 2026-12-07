@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-07T09:52:01Z",
+ "generatedAt": "2026-12-07T23:37:18Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -189,18 +189,18 @@
       "arm64-v8a"
      ],
      "packageName": "com.il90.seretgram",
-     "versionName": "0.2.1099",
-     "versionCode": 21099,
+     "versionName": "0.2.1114",
+     "versionCode": 21114,
      "minSdk": 23,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "SeretGram",
-     "fileName": "SeretGram-0.2.1099-21099-arm64-v8a.apk",
-     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1099/SeretGram-0.2.1099-21099-arm64-v8a.apk",
-     "size": 27876572,
-     "sha256": "eb4b73037260c76203704f815e89f5efe2f085554251333447b3341f04139521",
-     "assetId": 778494675,
-     "assetUpdatedAt": "2026-11-22T09:11:50Z"
+     "fileName": "SeretGram-0.2.1114-21114-arm64-v8a.apk",
+     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1114/SeretGram-0.2.1114-21114-arm64-v8a.apk",
+     "size": 27901132,
+     "sha256": "2f247ddfe6daba41947f0140b868d007628c628d185b3322d2fb83dc2d9933cb",
+     "assetId": 847849108,
+     "assetUpdatedAt": "2026-12-07T23:32:58Z"
     },
     {
      "formFactor": "phone",
@@ -208,18 +208,18 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.seretgram",
-     "versionName": "0.2.1099",
-     "versionCode": 21099,
+     "versionName": "0.2.1114",
+     "versionCode": 21114,
      "minSdk": 23,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "SeretGram",
-     "fileName": "SeretGram-0.2.1099-21099-armeabi-v7a.apk",
-     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1099/SeretGram-0.2.1099-21099-armeabi-v7a.apk",
-     "size": 21867279,
-     "sha256": "86ead00d55d11a75d4efdfa5da6ab310506a78286bf6dab289f34bdc3af15f60",
-     "assetId": 778494677,
-     "assetUpdatedAt": "2026-11-22T09:11:48Z"
+     "fileName": "SeretGram-0.2.1114-21114-armeabi-v7a.apk",
+     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1114/SeretGram-0.2.1114-21114-armeabi-v7a.apk",
+     "size": 21891681,
+     "sha256": "b1e5e0fe55a1e0211e8e2a8d951cefe39185831941daac8027cf700d4cf793b5",
+     "assetId": 847849105,
+     "assetUpdatedAt": "2026-12-07T23:32:59Z"
     },
     {
      "formFactor": "phone",
@@ -227,18 +227,18 @@
       "x86_64"
      ],
      "packageName": "com.il90.seretgram",
-     "versionName": "0.2.1099",
-     "versionCode": 21099,
+     "versionName": "0.2.1114",
+     "versionCode": 21114,
      "minSdk": 23,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "SeretGram",
-     "fileName": "SeretGram-0.2.1099-21099-x86_64.apk",
-     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1099/SeretGram-0.2.1099-21099-x86_64.apk",
-     "size": 30309843,
-     "sha256": "cdef092a5cdc34957db71ca649295149e5aae6f86b760320b623177d2ba88868",
-     "assetId": 778494797,
-     "assetUpdatedAt": "2026-11-22T09:11:45Z"
+     "fileName": "SeretGram-0.2.1114-21114-x86_64.apk",
+     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1114/SeretGram-0.2.1114-21114-x86_64.apk",
+     "size": 30334443,
+     "sha256": "ebea74260a8ca40f30ad2286fdba786a05a444a5655f0a77ca021ae654d69bd9",
+     "assetId": 847849140,
+     "assetUpdatedAt": "2026-12-07T23:32:56Z"
     },
     {
      "formFactor": "phone",
@@ -247,26 +247,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.seretgram",
-     "versionName": "0.2.1099",
-     "versionCode": 21099,
+     "versionName": "0.2.1114",
+     "versionCode": 21114,
      "minSdk": 23,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "SeretGram",
-     "fileName": "SeretGram-0.2.1099-21099.apk",
-     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1099/SeretGram-0.2.1099-21099.apk",
-     "size": 42741016,
-     "sha256": "9a32c292d54928ca5f9864998d0d2cc7005541e926315f8fcf410bad9226705b",
-     "assetId": 778494676,
-     "assetUpdatedAt": "2026-11-22T09:11:52Z"
+     "fileName": "SeretGram-0.2.1114-21114.apk",
+     "url": "https://github.com/il90il90/SeretGram-releases/releases/download/v0.2.1114/SeretGram-0.2.1114-21114.apk",
+     "size": 42798171,
+     "sha256": "342ae0460a3f7997a9eb02e5e5dd8c3a50305820f953da17d89e25d4cf2d4ae6",
+     "assetId": 847849109,
+     "assetUpdatedAt": "2026-12-07T23:33:01Z"
     }
    ],
    "release": {
-    "tag": "v0.2.1099",
-    "name": "SeretGram 0.2.1099",
-    "notes": "- A 10-bit film: the decoder asked to run ahead of the picture\n\n<!-- seretgram-release commit=41691934d216b6614c19c627b0582f5602e319b9 versionCode=21099 -->",
-    "publishedAt": "2026-11-22T09:11:54Z",
-    "url": "https://github.com/il90il90/SeretGram-releases/releases/tag/v0.2.1099"
+    "tag": "v0.2.1114",
+    "name": "SeretGram 0.2.1114",
+    "notes": "- A film's first rescue: only the bytes of the transfer the reader asked for\n\n<!-- seretgram-release commit=512762bb3694692a83b886827ad5bbde61deba5b versionCode=21114 -->",
+    "publishedAt": "2026-12-07T23:33:04Z",
+    "url": "https://github.com/il90il90/SeretGram-releases/releases/tag/v0.2.1114"
    },
    "iconStyle": "adaptive",
    "icon": "icon-seretgram-85d32655.png",
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.120",
-     "versionCode": 220,
+     "versionName": "3.10.125",
+     "versionCode": 225,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.120.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.120/onedial-3.10.120.apk",
+     "fileName": "onedial-3.10.125.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.125/onedial-3.10.125.apk",
      "size": 58703221,
-     "sha256": "6ecd480935d23f4ac7aae2f766818a5d0c1b4bb47b97aaa7dcc55f4ca8b82e3d",
-     "assetId": 844536777,
-     "assetUpdatedAt": "2026-12-07T08:09:16Z"
+     "sha256": "f23835329e172533aabe7ec1d4d07c288c7a3be1db80863943af32ddfc8e5c03",
+     "assetId": 845626937,
+     "assetUpdatedAt": "2026-12-07T13:12:54Z"
     }
    ],
    "release": {
-    "tag": "v3.10.120",
-    "name": "OneDial 3.10.120",
-    "notes": "- Gemini Live: a setup Google closes once audio comes is not tried again\n- Gemini: say when Google does not take the key; a Live reopen never crashes the dialer\n- Recorder log: with no lines, the sentence in the page's direction\n- Recorder log: the recorder's own upgrade, and a recorder of another install\n- Recorder: trust Wi-Fi by name where Android 17 does\n- Gemini: Live API and regular models, found with the key and chosen in settings\n- About: a switch for automatic updates, and a check now\n- Recorder: keep the Wi-Fi trusted for Wireless debugging; say why a start failed\n\nPatched on top of 3.10.119. Same release key as 3.10.5.\n\n<!-- source: bf2115c5f3308599963f64f0011e40d8534fc39d -->",
-    "publishedAt": "2026-12-07T08:09:17Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.120"
+    "tag": "v3.10.125",
+    "name": "OneDial 3.10.125",
+    "notes": "- Never ship an app that calls a missing part of the mod; a background fault does not close the dialer\n\nPatched on top of 3.10.121. Same release key as 3.10.5.\n\n<!-- source: 59f889a94a57e7ccd7c599cb313ba7edf625bd28 -->",
+    "publishedAt": "2026-12-07T13:12:56Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.125"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
