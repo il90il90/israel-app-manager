@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-08T15:19:58Z",
+ "generatedAt": "2026-12-08T18:22:24Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.21.0",
-     "versionCode": 51,
+     "versionName": "0.21.1",
+     "versionCode": 52,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.21.0.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.0/touchkey-0.21.0.apk",
-     "size": 12170034,
-     "sha256": "e6273c7bd65c3d29bf216e363cdc52153d7ed25d5b0e745b381ac2b9131c3158",
-     "assetId": 851011131,
-     "assetUpdatedAt": "2026-12-08T15:19:02Z"
+     "fileName": "touchkey-0.21.1.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.1/touchkey-0.21.1.apk",
+     "size": 12170058,
+     "sha256": "ad29821f01e6e25e114259e185166d10ece94ca1e20ee1be38bf142ec68aa9e9",
+     "assetId": 851705824,
+     "assetUpdatedAt": "2026-12-08T18:21:27Z"
     }
    ],
    "release": {
-    "tag": "v0.21.0",
-    "name": "TouchKey 0.21.0",
-    "notes": "## TouchKey 0.21.0\n\n**Your car's steering wheel, through Android Auto**\n- TouchKey can be your car's media source in Android Auto: the car shows the music playing on the phone, and the\n  steering wheel's Next, Previous and Play/pause (mute) buttons come to TouchKey. Settings › Car buttons.\n- Give each wheel button its own tap, double tap and long press. To hold a button, keep it pressed: the car repeats the\n  press, and three quick presses in a row count as a long press. A press you leave on Default still controls the music.\n- Add a wheel button, then press it on the wheel within a minute; the phone's screen can stay off.\n- The mute button is one Play/pause button, whether music is playing or not.\n\n**Buttons on the car's screen**\n- Make buttons of your own for the car's screen: they show in TouchKey's page in Android Auto, and up to three of them\n  also beside the player. Choose one with the car's dial or a touch to run its actions.\n\n**Good to know**\n- Volume, voice, phone buttons, the dial's turns and the console buttons stay with Android Auto: they never reach the\n  phone, so TouchKey can't change them.\n- The Car buttons screen shows what each press did, so you can check a drive afterwards.\n\n\nVersion 0.21.0 (build 51).\nSHA-256: e6273c7bd65c3d29bf216e363cdc52153d7ed25d5b0e745b381ac2b9131c3158",
-    "publishedAt": "2026-12-08T15:19:03Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.0"
+    "tag": "v0.21.1",
+    "name": "TouchKey 0.21.1",
+    "notes": "## TouchKey 0.21.1\n\n**Keep the screen on**\n- While TouchKey keeps the screen on, a notification says so, with **Let the screen sleep** to turn it off at once. A\n  screen that never turns off is no longer a mystery when you have forgotten the key or step that started it.\n- The notification stays as long as the screen is kept on: swiped away, it comes straight back. With a set time it\n  counts down, and it goes away by itself when the time is up or when you turn it off.\n\n\nVersion 0.21.1 (build 52).\nSHA-256: ad29821f01e6e25e114259e185166d10ece94ca1e20ee1be38bf142ec68aa9e9",
+    "publishedAt": "2026-12-08T18:21:29Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
