@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-09T03:03:12Z",
+ "generatedAt": "2026-12-09T05:34:33Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -772,29 +772,29 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchless.hackeraibridge",
-     "versionName": "1.1.22",
-     "versionCode": 24,
+     "versionName": "1.1.23",
+     "versionCode": 25,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": false,
      "label": "Touchless Bridge",
-     "fileName": "touchless-bridge-1.1.22.apk",
-     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v24/touchless-bridge-1.1.22.apk",
-     "size": 9479907,
-     "sha256": "bfd4bdbde9af0a11c510a5284fc173f8cf745c8a70cdd2a8a06a2cadab2d25bb",
-     "assetId": 754094790,
-     "assetUpdatedAt": "2026-11-16T08:40:54Z"
+     "fileName": "touchless-bridge-1.1.23.apk",
+     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v25/touchless-bridge-1.1.23.apk",
+     "size": 9479903,
+     "sha256": "bffb716701a1bddc447709a50f152e144e847da668f09a230162b9c19b6ab913",
+     "assetId": 853876553,
+     "assetUpdatedAt": "2026-12-09T05:25:59Z"
     }
    ],
    "release": {
-    "tag": "app-v24",
-    "name": "Touchless Bridge 1.1.22",
-    "notes": "**Installing over 1.1.21 or older: remove the old app first, once.** This version is signed with a new key, so\nAndroid won't install it on top of an older copy (\"App not installed\"). Uninstall Touchless Bridge, install\n1.1.22, then connect the phone and sign in to HackerAI again. Later versions update in place as before.\n\nA new look, an easier start, a new icon, and the app now shows when HackerAI is working.\n\n- **You can see HackerAI working.** While HackerAI works in the chat, the app's icon in the status bar moves, and\n  the notification says \"HackerAI is working\" with the step it is on right now (\"Thinking...\", \"Opening Maps\",\n  \"Phone tool: get battery status\", \"Running a command: nmap\") and a running clock. Opened, it lists the last few\n  steps. Home shows the same line. It keeps following after you close the chat window, and goes quiet when\n  HackerAI is done. Only a short line per step is shown, never a command's arguments or its output.\n- **The chat stays where you left it.** Closing the chat window no longer throws the page away: open it again and\n  it is there at once, also in the middle of a task. A chat left idle for 10 minutes is let go and loads fresh.\n- **`touchless … --say \"…\"` and `--done` work on the phone too** (when the phone itself is the HackerAI machine),\n  as they do on a computer. The setup prompt now shows the real form: `touchless call <tool> key=value`.\n- **New icon.** A hooded figure whose face is a terminal prompt (`>_`). It also has a themed-icon version, and the\n  \"Running\" notification uses it.\n- **Home shows where you stand.** A status card with the phone, Touchless and HackerAI as three points on a line.\n  When the phone is connected a glowing packet travels from it to Touchless, and on to HackerAI once you're signed\n  in there; while the phone isn't connected nothing moves. A button takes you to HackerAI.\n- **The animation shows on every phone**, also where the phone's own animations are turned off. Settings › about ›\n  \"Animate the status\" turns it off.\n- **One thing to do on Home: connect your phone.** With a Paste button, and \"Open Touchless\", which opens the\n  Touchless app to copy your address. Once the phone is connected the card folds away and HackerAI opens by itself.\n- **HackerAI in the middle of the bottom bar.** One tap from anywhere.\n- **Settings in cards.** Connection, HackerAI, always on, about. A line that isn't connected takes you back to\n  Home. Running the bridge on the phone itself is now one switch in the connection list, \"Remote Control on this\n  phone\". The setup prompt can be sent again, not only copied.\n- **\"Check for updates\" answers.** It says \"No newer version found\" when there is nothing newer.\n- **Battery.** Settings shows when battery use is already unrestricted, and the button only when it isn't.\n- **The chat shows a page loading** with a thin line along the top.\n- **Back from Settings** returns to Home.\n\nSHA-256: bfd4bdbde9af0a11c510a5284fc173f8cf745c8a70cdd2a8a06a2cadab2d25bb",
-    "publishedAt": "2026-11-16T08:40:55Z",
-    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v24"
+    "tag": "app-v25",
+    "name": "Touchless Bridge 1.1.23",
+    "notes": "- **Allow automatically.** HackerAI asks \"Allow HackerAI to run this terminal command?\" (or to change a file) before\n  it acts. Settings › hackerai › **Allow automatically** presses its \"Allow once\" for you, in the chat in this app,\n  so HackerAI goes on without waiting. It is on from the start; turn it off there to approve each step yourself. It presses only \"Allow once\" (each action on\n  its own, never \"Allow this conversation\") and never Deny; it works while the chat is open, and while the chat\n  keeps running after you close its window.\n\nSHA-256: bffb716701a1bddc447709a50f152e144e847da668f09a230162b9c19b6ab913",
+    "publishedAt": "2026-12-09T05:26:00Z",
+    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v25"
    },
    "iconStyle": "adaptive",
-   "icon": "icon-touchless-bridge-0faddf12.png",
+   "icon": "icon-touchless-bridge-ad89f387.png",
    "accent": "#00D4F1"
   },
   {
