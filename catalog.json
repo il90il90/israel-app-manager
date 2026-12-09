@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-09T05:34:33Z",
+ "generatedAt": "2026-12-09T15:17:34Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -772,26 +772,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchless.hackeraibridge",
-     "versionName": "1.1.23",
-     "versionCode": 25,
+     "versionName": "1.1.25",
+     "versionCode": 27,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": false,
      "label": "Touchless Bridge",
-     "fileName": "touchless-bridge-1.1.23.apk",
-     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v25/touchless-bridge-1.1.23.apk",
+     "fileName": "touchless-bridge-1.1.25.apk",
+     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v27/touchless-bridge-1.1.25.apk",
      "size": 9479903,
-     "sha256": "bffb716701a1bddc447709a50f152e144e847da668f09a230162b9c19b6ab913",
-     "assetId": 853876553,
-     "assetUpdatedAt": "2026-12-09T05:25:59Z"
+     "sha256": "b98f88502aaf9a377ace525288e5cad6686036c911603309d988ede94263584d",
+     "assetId": 854102764,
+     "assetUpdatedAt": "2026-12-09T06:40:13Z"
     }
    ],
    "release": {
-    "tag": "app-v25",
-    "name": "Touchless Bridge 1.1.23",
-    "notes": "- **Allow automatically.** HackerAI asks \"Allow HackerAI to run this terminal command?\" (or to change a file) before\n  it acts. Settings › hackerai › **Allow automatically** presses its \"Allow once\" for you, in the chat in this app,\n  so HackerAI goes on without waiting. It is on from the start; turn it off there to approve each step yourself. It presses only \"Allow once\" (each action on\n  its own, never \"Allow this conversation\") and never Deny; it works while the chat is open, and while the chat\n  keeps running after you close its window.\n\nSHA-256: bffb716701a1bddc447709a50f152e144e847da668f09a230162b9c19b6ab913",
-    "publishedAt": "2026-12-09T05:26:00Z",
-    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v25"
+    "tag": "app-v27",
+    "name": "Touchless Bridge 1.1.25",
+    "notes": "- **Resume by itself.** When the phone reconnects in the middle of a task, HackerAI shows \"Your computer is back.\n  Resume to continue this run.\" With **Allow automatically** on, the app now presses **Resume** for you, so the task\n  goes on.\n- **Chat in split screen.** Settings › hackerai › **Chat in split screen** (off until you turn it on): the HackerAI\n  chat opens in half of the screen, beside the app HackerAI works in, so it never covers that app. Where the phone\n  can't split, the chat opens as before.\n\nSHA-256: b98f88502aaf9a377ace525288e5cad6686036c911603309d988ede94263584d",
+    "publishedAt": "2026-12-09T06:40:14Z",
+    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v27"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-bridge-ad89f387.png",
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.21.3",
-     "versionCode": 54,
+     "versionName": "0.21.4",
+     "versionCode": 55,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.21.3.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.3/touchkey-0.21.3.apk",
-     "size": 12186438,
-     "sha256": "94c7f687dccfb5d17b17c50d15dbe98d4d9a4148488ac92d9baba219a60909e6",
-     "assetId": 853439562,
-     "assetUpdatedAt": "2026-12-09T03:02:31Z"
+     "fileName": "touchkey-0.21.4.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.4/touchkey-0.21.4.apk",
+     "size": 12186442,
+     "sha256": "35a874d5085d4657371fa152ceb1389b26ac74c7ddddddece8137fd34d8e0d8d",
+     "assetId": 855930400,
+     "assetUpdatedAt": "2026-12-09T15:16:42Z"
     }
    ],
    "release": {
-    "tag": "v0.21.3",
-    "name": "TouchKey 0.21.3",
-    "notes": "## TouchKey 0.21.3\n\n**Car buttons: a setup guide for any car**\n- The Car buttons screen now walks a new phone or car through every step and marks each one done: turn on TouchKey,\n  notification access, allow TouchKey in Android Auto (Unknown sources), choose TouchKey in the car, add the wheel's\n  buttons.\n- \"Set up for me\" does every step an app may do by itself: it adds next, previous and play/pause from the wheel\n  without pressing them in the car, and with Power mode on it also turns on TouchKey and its notification access.\n  Android Auto's own Unknown sources setting and choosing TouchKey in the car stay with you (no app can change\n  another app's settings); \"Open Android Auto settings\" takes you straight there.\n- Once everything is done the guide folds to one line at the bottom, ready for the next phone or car.\n- A note on long press: it works when the car repeats a held button (tried in a Mazda). If yours doesn't, use tap\n  and double tap.\n\n\nVersion 0.21.3 (build 54).\nSHA-256: 94c7f687dccfb5d17b17c50d15dbe98d4d9a4148488ac92d9baba219a60909e6",
-    "publishedAt": "2026-12-09T03:02:33Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.3"
+    "tag": "v0.21.4",
+    "name": "TouchKey 0.21.4",
+    "notes": "## TouchKey 0.21.4\n\n**Car buttons**\n- While Android Auto is connected, TouchKey takes the wheel's buttons back every few seconds, whatever the phone's\n  player says it is doing. Before, it did so only while the player said \"playing\", so a player that reports late (or\n  a song started from TouchKey's list in the car) could keep the wheel until the next song.\n- The car log now says so when Android Auto connects and no wheel buttons are set yet: then the wheel controls the\n  music as usual, and Car buttons › Add a wheel button (or Set up for me) sets them up.\n\n\nVersion 0.21.4 (build 55).\nSHA-256: 35a874d5085d4657371fa152ceb1389b26ac74c7ddddddece8137fd34d8e0d8d",
+    "publishedAt": "2026-12-09T15:16:44Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.4"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
