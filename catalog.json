@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-08T22:00:06Z",
+ "generatedAt": "2026-12-09T03:03:12Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.21.2",
-     "versionCode": 53,
+     "versionName": "0.21.3",
+     "versionCode": 54,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.21.2.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.2/touchkey-0.21.2.apk",
-     "size": 12170054,
-     "sha256": "d07b1fbc176bae516a7c2cc0400c4142a5e70dcc96d2043f1a7cd601e60acf0d",
-     "assetId": 852481657,
-     "assetUpdatedAt": "2026-12-08T21:58:41Z"
+     "fileName": "touchkey-0.21.3.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.3/touchkey-0.21.3.apk",
+     "size": 12186438,
+     "sha256": "94c7f687dccfb5d17b17c50d15dbe98d4d9a4148488ac92d9baba219a60909e6",
+     "assetId": 853439562,
+     "assetUpdatedAt": "2026-12-09T03:02:31Z"
     }
    ],
    "release": {
-    "tag": "v0.21.2",
-    "name": "TouchKey 0.21.2",
-    "notes": "## TouchKey 0.21.2\n\n**Keep the screen on**\n- On and off now look different at a glance, not only in their words: \"Screen stays on\" is green with a lit screen,\n  \"Screen can sleep again\" is grey with a dark one. Turned on or off from afar, the colour alone says which.\n\n\nVersion 0.21.2 (build 53).\nSHA-256: d07b1fbc176bae516a7c2cc0400c4142a5e70dcc96d2043f1a7cd601e60acf0d",
-    "publishedAt": "2026-12-08T21:58:42Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.2"
+    "tag": "v0.21.3",
+    "name": "TouchKey 0.21.3",
+    "notes": "## TouchKey 0.21.3\n\n**Car buttons: a setup guide for any car**\n- The Car buttons screen now walks a new phone or car through every step and marks each one done: turn on TouchKey,\n  notification access, allow TouchKey in Android Auto (Unknown sources), choose TouchKey in the car, add the wheel's\n  buttons.\n- \"Set up for me\" does every step an app may do by itself: it adds next, previous and play/pause from the wheel\n  without pressing them in the car, and with Power mode on it also turns on TouchKey and its notification access.\n  Android Auto's own Unknown sources setting and choosing TouchKey in the car stay with you (no app can change\n  another app's settings); \"Open Android Auto settings\" takes you straight there.\n- Once everything is done the guide folds to one line at the bottom, ready for the next phone or car.\n- A note on long press: it works when the car repeats a held button (tried in a Mazda). If yours doesn't, use tap\n  and double tap.\n\n\nVersion 0.21.3 (build 54).\nSHA-256: 94c7f687dccfb5d17b17c50d15dbe98d4d9a4148488ac92d9baba219a60909e6",
+    "publishedAt": "2026-12-09T03:02:33Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.3"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
