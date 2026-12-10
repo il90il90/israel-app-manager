@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-09T15:17:34Z",
+ "generatedAt": "2026-12-10T21:00:06Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.128",
-     "versionCode": 228,
+     "versionName": "3.10.141",
+     "versionCode": 241,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.128.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.128/onedial-3.10.128.apk",
-     "size": 58707317,
-     "sha256": "09c3ef8d6c837dd43c61e8024000baaf2dd2d22632928a8731451d2c8c986921",
-     "assetId": 850701943,
-     "assetUpdatedAt": "2026-12-08T13:59:22Z"
+     "fileName": "onedial-3.10.141.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.141/onedial-3.10.141.apk",
+     "size": 58752373,
+     "sha256": "c77d1794f9dd0e2b6994cb80eb751f21e87069e6f56fc1efce177a9d058e294d",
+     "assetId": 861444208,
+     "assetUpdatedAt": "2026-12-10T17:24:02Z"
     }
    ],
    "release": {
-    "tag": "v3.10.128",
-    "name": "OneDial 3.10.128",
-    "notes": "- The classic port is not opened while a call is on: its recording would wait seconds for adbd\n- Recording in the car: the recorder comes back without Wi-Fi after adbd starts over\n\nPatched on top of 3.10.125. Same release key as 3.10.5.\n\n<!-- source: 5fdf7468bafaf415d5c2a9a4a006ec11c23ba2c9 -->",
-    "publishedAt": "2026-12-08T13:59:23Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.128"
+    "tag": "v3.10.141",
+    "name": "OneDial 3.10.141",
+    "notes": "- Retry GitHub release publish after HTTP 500\n- Use Truecaller's own mark and pin number search above the keyboard.\n- Download TrueCaller-plugin from OneDial-releases, like Me.\n- Ship TrueCaller-plugin inside OneDial so in-app install works.\n- Keep the Truecaller session alive without the plugin.\n- Drop Truecaller carrier and place from every screen.\n- Keep the TrueCaller search field above the keyboard.\n- Fill the TrueCaller row from the account listing when the token has no number.\n- Label Me and Truecaller on the caller window, and fix Truecaller's search field.\n- Show Truecaller's name on the line under Me's.\n- Keep Truecaller sign-in in its own plugin, like Me.\n- Sign in to Truecaller inside OneDial.\n- Add a Truecaller plugin beside Me.\n\nPatched on top of 3.10.128. Same release key as 3.10.5.\n\n<!-- source: 4205ba31e21043546b9f2668c355356f65304fd4 -->",
+    "publishedAt": "2026-12-10T17:24:03Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.141"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.21.4",
-     "versionCode": 55,
+     "versionName": "0.21.5",
+     "versionCode": 56,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.21.4.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.4/touchkey-0.21.4.apk",
+     "fileName": "touchkey-0.21.5.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.5/touchkey-0.21.5.apk",
      "size": 12186442,
-     "sha256": "35a874d5085d4657371fa152ceb1389b26ac74c7ddddddece8137fd34d8e0d8d",
-     "assetId": 855930400,
-     "assetUpdatedAt": "2026-12-09T15:16:42Z"
+     "sha256": "1387f78d60a3e2a9eb9138a3591b8184417d6150b21d464eefc22f5d65ae58ce",
+     "assetId": 862304815,
+     "assetUpdatedAt": "2026-12-10T20:59:13Z"
     }
    ],
    "release": {
-    "tag": "v0.21.4",
-    "name": "TouchKey 0.21.4",
-    "notes": "## TouchKey 0.21.4\n\n**Car buttons**\n- While Android Auto is connected, TouchKey takes the wheel's buttons back every few seconds, whatever the phone's\n  player says it is doing. Before, it did so only while the player said \"playing\", so a player that reports late (or\n  a song started from TouchKey's list in the car) could keep the wheel until the next song.\n- The car log now says so when Android Auto connects and no wheel buttons are set yet: then the wheel controls the\n  music as usual, and Car buttons › Add a wheel button (or Set up for me) sets them up.\n\n\nVersion 0.21.4 (build 55).\nSHA-256: 35a874d5085d4657371fa152ceb1389b26ac74c7ddddddece8137fd34d8e0d8d",
-    "publishedAt": "2026-12-09T15:16:44Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.4"
+    "tag": "v0.21.5",
+    "name": "TouchKey 0.21.5",
+    "notes": "## TouchKey 0.21.5\n\n**Car buttons**\n- Wheel buttons now work when Android Auto sends Next and Previous as commands instead of keys. Seen in the car:\n  once the Google app connects to TouchKey, the wheel's Previous arrived as \"skip to previous\" with no key before it,\n  so it went straight to the music app and a wheel button set in TouchKey never ran. Now such a command goes through\n  your wheel buttons exactly as a key does (tap, double tap, and holding counts as a long press); a button left on\n  Default still controls the music. The car log shows it as \"Command MEDIA_NEXT from Android Auto\".\n- The car's own Next and Previous on its screen go the same way, since Android Auto sends them the same.\n- The setup guide on the Car buttons screen spells out Android Auto's own steps one at a time: how to turn on\n  Unknown sources (Version 10 times, ⋮ › Developer settings), choosing TouchKey on the car's screen, and what to do if\n  TouchKey isn't listed there (Android Auto settings › Customize launcher).\n\n\nVersion 0.21.5 (build 56).\nSHA-256: 1387f78d60a3e2a9eb9138a3591b8184417d6150b21d464eefc22f5d65ae58ce",
+    "publishedAt": "2026-12-10T20:59:16Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.5"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
