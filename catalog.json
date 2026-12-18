@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-18T07:59:16Z",
+ "generatedAt": "2026-12-18T08:58:17Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.22.0",
-     "versionCode": 57,
+     "versionName": "0.23.0",
+     "versionCode": 58,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.22.0.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.22.0/touchkey-0.22.0.apk",
+     "fileName": "touchkey-0.23.0.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.23.0/touchkey-0.23.0.apk",
      "size": 12219210,
-     "sha256": "febfdc6a2848ba17aea77b0b6f130b933fb70d698437212961cc9c1fcc75c199",
-     "assetId": 900010197,
-     "assetUpdatedAt": "2026-12-18T07:58:04Z"
+     "sha256": "dc10708053eb9c50b6c39a660ed3ea478955e22994ddde06cd8a460e00c69fff",
+     "assetId": 900227567,
+     "assetUpdatedAt": "2026-12-18T08:57:18Z"
     }
    ],
    "release": {
-    "tag": "v0.22.0",
-    "name": "TouchKey 0.22.0",
-    "notes": "## TouchKey 0.22.0\n\n**Webhook trigger**\n- A new trigger, \"Webhook\" (Triggers › New trigger › Internet): it has an address on the internet, and a request to\n  that address runs the trigger's steps on your phone. Use it from a script, a smart-home hub, a server, a shortcut on\n  another device, or anything else that can open a web address.\n- The trigger's page shows the address, with **Copy address**, **Copy as curl** and **Send a test from this phone**,\n  and says whether the phone is connected right now. **Send it as POST or GET**: the curl command and the test follow\n  your choice (GET carries its values in the address, like `?text=Hello`, and steps read them as `{query.text}`).\n- Send anything with it: GET or POST (also PUT, PATCH, DELETE), any body up to 64 KB, anything after `?`.\n- The steps can use what the request carried. Write these in a step's text: `{body}` (all of it), `{body.text}` or\n  `{body.user.name}` (a field of a JSON or form body), `{query.name}`, `{header.x-token}`, `{method}`, `{path}`. They\n  work in a message, a window, a notification, Speak, Type text, Copy text, an SMS, a web address and an HTTP request.\n  A shell command never takes words from a request.\n- No need to type those by hand: while you write a step of a webhook trigger, the form lists the values under\n  \"From the request\", and a tap adds one to the text. The list is made from the last request that arrived, so it has\n  that request's own JSON fields (`{body.user.name}`, `{body.tags.0}`…), form fields and `?` values.\n- A field the request did not carry becomes empty in the text, so an optional field never shows as `{body.x}`.\n- The page shows the last request and lists its values; a tap on one copies it, ready to paste into a step.\n  \"Run it now\" runs the steps with that last request.\n- The caller gets an answer at once: `\"status\":\"delivered\"` when the phone has it, or `\"status\":\"queued\"` when the\n  phone is not connected. A queued request is kept for 24 hours and runs when the phone connects.\n- The address is part of your configuration, so a backup opened on another phone keeps it. \"Make a new address\"\n  replaces it when it got into the wrong hands: anyone who has the address can run the trigger.\n- With the screen off for a while Android may hold a request back for a few minutes; the page offers to let TouchKey\n  run without battery limits, and then it arrives at once.\n\nRequests go through TouchKey's own service (touchkey.il90.net). It keeps a channel's last 100 requests for up to 7\ndays, so one that came while the phone was away can still be delivered, and nothing else. The privacy policy says so.\n\n\nVersion 0.22.0 (build 57).\nSHA-256: febfdc6a2848ba17aea77b0b6f130b933fb70d698437212961cc9c1fcc75c199",
-    "publishedAt": "2026-12-18T07:58:05Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.22.0"
+    "tag": "v0.23.0",
+    "name": "TouchKey 0.23.0",
+    "notes": "## TouchKey 0.23.0\n\n**Finding an action is easier**\n- The list you choose an action from now shows every action on one page, \"All\", sorted into areas that say what they\n  are for: Get around the phone, Show or say something, Notifications from apps, Apps and windows, Text, Calls and\n  SMS, Sound and media, Phone settings, On the screen, If/repeat/wait/timers, Internet and advanced. Each area has a\n  line under its name that says what is inside.\n- The names of the areas are at the top of the page. Tap one to go straight to that part of the list.\n- Actions are now where you would look for them: \"Show a message\", \"Show a window with buttons\", \"Show a\n  notification\", \"Say something out loud\" and \"Vibrate\" are together; so are \"Type text\", \"Copy text\" and \"Voice\n  typing\"; \"Wait\" and timers sit with If and Repeat.\n- The row of pages is shorter: All, Apps, Keys, AI and Search. The other pages (System, Device, Media, Calls, Screen,\n  Advanced, If & repeat) are now areas of \"All\". Search still finds everything.\n- Nothing changes in what an action does, and nothing changes in your keys, triggers or backups.\n\n\nVersion 0.23.0 (build 58).\nSHA-256: dc10708053eb9c50b6c39a660ed3ea478955e22994ddde06cd8a460e00c69fff",
+    "publishedAt": "2026-12-18T08:57:20Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.23.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
