@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-18T08:58:17Z",
+ "generatedAt": "2026-12-18T10:18:35Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.23.0",
-     "versionCode": 58,
+     "versionName": "0.23.1",
+     "versionCode": 59,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.23.0.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.23.0/touchkey-0.23.0.apk",
+     "fileName": "touchkey-0.23.1.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.23.1/touchkey-0.23.1.apk",
      "size": 12219210,
-     "sha256": "dc10708053eb9c50b6c39a660ed3ea478955e22994ddde06cd8a460e00c69fff",
-     "assetId": 900227567,
-     "assetUpdatedAt": "2026-12-18T08:57:18Z"
+     "sha256": "939e34f159934ece83d0a4d50fbce057cf647b5176007b32a380dd502dccf263",
+     "assetId": 900522306,
+     "assetUpdatedAt": "2026-12-18T10:17:42Z"
     }
    ],
    "release": {
-    "tag": "v0.23.0",
-    "name": "TouchKey 0.23.0",
-    "notes": "## TouchKey 0.23.0\n\n**Finding an action is easier**\n- The list you choose an action from now shows every action on one page, \"All\", sorted into areas that say what they\n  are for: Get around the phone, Show or say something, Notifications from apps, Apps and windows, Text, Calls and\n  SMS, Sound and media, Phone settings, On the screen, If/repeat/wait/timers, Internet and advanced. Each area has a\n  line under its name that says what is inside.\n- The names of the areas are at the top of the page. Tap one to go straight to that part of the list.\n- Actions are now where you would look for them: \"Show a message\", \"Show a window with buttons\", \"Show a\n  notification\", \"Say something out loud\" and \"Vibrate\" are together; so are \"Type text\", \"Copy text\" and \"Voice\n  typing\"; \"Wait\" and timers sit with If and Repeat.\n- The row of pages is shorter: All, Apps, Keys, AI and Search. The other pages (System, Device, Media, Calls, Screen,\n  Advanced, If & repeat) are now areas of \"All\". Search still finds everything.\n- Nothing changes in what an action does, and nothing changes in your keys, triggers or backups.\n\n\nVersion 0.23.0 (build 58).\nSHA-256: dc10708053eb9c50b6c39a660ed3ea478955e22994ddde06cd8a460e00c69fff",
-    "publishedAt": "2026-12-18T08:57:20Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.23.0"
+    "tag": "v0.23.1",
+    "name": "TouchKey 0.23.1",
+    "notes": "## TouchKey 0.23.1\n\n**Webhook trigger page**\n- Fixed: choosing **GET** is now kept. Before, the page went back to POST when you left it. The choice is saved\n  with the trigger and is in backups. The address still takes both GET and POST, whatever you choose.\n- The page is simpler and nothing on it is cut short: tap the address to copy it; choose POST or GET and see one\n  example of where a value goes and the name a step reads it by; then \"Send a test\" and \"Copy as curl\".\n- Less text on the page; the last request and its values are as before.\n\n\nVersion 0.23.1 (build 59).\nSHA-256: 939e34f159934ece83d0a4d50fbce057cf647b5176007b32a380dd502dccf263",
+    "publishedAt": "2026-12-18T10:17:44Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.23.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
