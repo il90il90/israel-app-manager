@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-13T01:31:01Z",
+ "generatedAt": "2026-12-18T07:59:16Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.21.5",
-     "versionCode": 56,
+     "versionName": "0.22.0",
+     "versionCode": 57,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.21.5.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.21.5/touchkey-0.21.5.apk",
-     "size": 12186442,
-     "sha256": "1387f78d60a3e2a9eb9138a3591b8184417d6150b21d464eefc22f5d65ae58ce",
-     "assetId": 862304815,
-     "assetUpdatedAt": "2026-12-10T20:59:13Z"
+     "fileName": "touchkey-0.22.0.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.22.0/touchkey-0.22.0.apk",
+     "size": 12219210,
+     "sha256": "febfdc6a2848ba17aea77b0b6f130b933fb70d698437212961cc9c1fcc75c199",
+     "assetId": 900010197,
+     "assetUpdatedAt": "2026-12-18T07:58:04Z"
     }
    ],
    "release": {
-    "tag": "v0.21.5",
-    "name": "TouchKey 0.21.5",
-    "notes": "## TouchKey 0.21.5\n\n**Car buttons**\n- Wheel buttons now work when Android Auto sends Next and Previous as commands instead of keys. Seen in the car:\n  once the Google app connects to TouchKey, the wheel's Previous arrived as \"skip to previous\" with no key before it,\n  so it went straight to the music app and a wheel button set in TouchKey never ran. Now such a command goes through\n  your wheel buttons exactly as a key does (tap, double tap, and holding counts as a long press); a button left on\n  Default still controls the music. The car log shows it as \"Command MEDIA_NEXT from Android Auto\".\n- The car's own Next and Previous on its screen go the same way, since Android Auto sends them the same.\n- The setup guide on the Car buttons screen spells out Android Auto's own steps one at a time: how to turn on\n  Unknown sources (Version 10 times, ⋮ › Developer settings), choosing TouchKey on the car's screen, and what to do if\n  TouchKey isn't listed there (Android Auto settings › Customize launcher).\n\n\nVersion 0.21.5 (build 56).\nSHA-256: 1387f78d60a3e2a9eb9138a3591b8184417d6150b21d464eefc22f5d65ae58ce",
-    "publishedAt": "2026-12-10T20:59:16Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.21.5"
+    "tag": "v0.22.0",
+    "name": "TouchKey 0.22.0",
+    "notes": "## TouchKey 0.22.0\n\n**Webhook trigger**\n- A new trigger, \"Webhook\" (Triggers › New trigger › Internet): it has an address on the internet, and a request to\n  that address runs the trigger's steps on your phone. Use it from a script, a smart-home hub, a server, a shortcut on\n  another device, or anything else that can open a web address.\n- The trigger's page shows the address, with **Copy address**, **Copy as curl** and **Send a test from this phone**,\n  and says whether the phone is connected right now. **Send it as POST or GET**: the curl command and the test follow\n  your choice (GET carries its values in the address, like `?text=Hello`, and steps read them as `{query.text}`).\n- Send anything with it: GET or POST (also PUT, PATCH, DELETE), any body up to 64 KB, anything after `?`.\n- The steps can use what the request carried. Write these in a step's text: `{body}` (all of it), `{body.text}` or\n  `{body.user.name}` (a field of a JSON or form body), `{query.name}`, `{header.x-token}`, `{method}`, `{path}`. They\n  work in a message, a window, a notification, Speak, Type text, Copy text, an SMS, a web address and an HTTP request.\n  A shell command never takes words from a request.\n- No need to type those by hand: while you write a step of a webhook trigger, the form lists the values under\n  \"From the request\", and a tap adds one to the text. The list is made from the last request that arrived, so it has\n  that request's own JSON fields (`{body.user.name}`, `{body.tags.0}`…), form fields and `?` values.\n- A field the request did not carry becomes empty in the text, so an optional field never shows as `{body.x}`.\n- The page shows the last request and lists its values; a tap on one copies it, ready to paste into a step.\n  \"Run it now\" runs the steps with that last request.\n- The caller gets an answer at once: `\"status\":\"delivered\"` when the phone has it, or `\"status\":\"queued\"` when the\n  phone is not connected. A queued request is kept for 24 hours and runs when the phone connects.\n- The address is part of your configuration, so a backup opened on another phone keeps it. \"Make a new address\"\n  replaces it when it got into the wrong hands: anyone who has the address can run the trigger.\n- With the screen off for a while Android may hold a request back for a few minutes; the page offers to let TouchKey\n  run without battery limits, and then it arrives at once.\n\nRequests go through TouchKey's own service (touchkey.il90.net). It keeps a channel's last 100 requests for up to 7\ndays, so one that came while the phone was away can still be delivered, and nothing else. The privacy policy says so.\n\n\nVersion 0.22.0 (build 57).\nSHA-256: febfdc6a2848ba17aea77b0b6f130b933fb70d698437212961cc9c1fcc75c199",
+    "publishedAt": "2026-12-18T07:58:05Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.22.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
