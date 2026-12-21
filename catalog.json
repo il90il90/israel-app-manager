@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-20T14:54:22Z",
+ "generatedAt": "2026-12-21T17:50:20Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.167",
-     "versionCode": 267,
+     "versionName": "3.10.171",
+     "versionCode": 271,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.167.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.167/onedial-3.10.167.apk",
-     "size": 58781045,
-     "sha256": "461d20f5ca86ceef07e8c88ea00661795e0390f2bd35605f73000896501707be",
-     "assetId": 907191455,
-     "assetUpdatedAt": "2026-12-19T18:30:17Z"
+     "fileName": "onedial-3.10.171.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.171/onedial-3.10.171.apk",
+     "size": 58789237,
+     "sha256": "c05fa7594d4dcfbd022d1fb1453250465c23e0208a82c520725bac9019c23cb1",
+     "assetId": 916333346,
+     "assetUpdatedAt": "2026-12-21T14:48:16Z"
     }
    ],
    "release": {
-    "tag": "v3.10.167",
-    "name": "OneDial 3.10.167",
-    "notes": "- Recordings: search reads pages faster\n- Recordings: read and show the list a page (100) at a time\n\nPatched on top of 3.10.164. Same release key as 3.10.5.\n\n<!-- source: 9f900228703c1cef4297335a860eac7049918b3a -->",
-    "publishedAt": "2026-12-19T18:30:18Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.167"
+    "tag": "v3.10.171",
+    "name": "OneDial 3.10.171",
+    "notes": "- Recordings: keep the selection count visible beside \"Select all\"\n\nPatched on top of 3.10.170. Same release key as 3.10.5.\n\n<!-- source: 8725160c334c0e0b130924c7600ef1fdafe6f3b3 -->",
+    "publishedAt": "2026-12-21T14:48:17Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.171"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
