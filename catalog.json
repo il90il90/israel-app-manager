@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-23T00:47:59Z",
+ "generatedAt": "2026-12-23T14:30:04Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.171",
-     "versionCode": 271,
+     "versionName": "3.10.172",
+     "versionCode": 272,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.171.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.171/onedial-3.10.171.apk",
-     "size": 58789237,
-     "sha256": "c05fa7594d4dcfbd022d1fb1453250465c23e0208a82c520725bac9019c23cb1",
-     "assetId": 916333346,
-     "assetUpdatedAt": "2026-12-21T14:48:16Z"
+     "fileName": "onedial-3.10.172.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.172/onedial-3.10.172.apk",
+     "size": 58793333,
+     "sha256": "2b6fdd650931eca8d75eafa7f4e65302a58ebc8cacfc5a5e57c328a4cf5852c8",
+     "assetId": 926909849,
+     "assetUpdatedAt": "2026-12-23T08:59:58Z"
     }
    ],
    "release": {
-    "tag": "v3.10.171",
-    "name": "OneDial 3.10.171",
-    "notes": "- Recordings: keep the selection count visible beside \"Select all\"\n\nPatched on top of 3.10.170. Same release key as 3.10.5.\n\n<!-- source: 8725160c334c0e0b130924c7600ef1fdafe6f3b3 -->",
-    "publishedAt": "2026-12-21T14:48:17Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.171"
+    "tag": "v3.10.172",
+    "name": "OneDial 3.10.172",
+    "notes": "- Recordings: show who an unsaved number is, by Me's or Truecaller's name\n\nPatched on top of 3.10.171. Same release key as 3.10.5.\n\n<!-- source: b856a2b04fc4551756724b0359224af477351900 -->",
+    "publishedAt": "2026-12-23T08:59:59Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.172"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -1100,30 +1100,30 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "il.israel.tv",
-     "versionName": "1.4",
-     "versionCode": 5,
+     "versionName": "1.6",
+     "versionCode": 7,
      "minSdk": 21,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "Israel TV",
      "fileName": "israel-tv-tv.apk",
-     "url": "https://github.com/il90il90/hass-israel-tv-release/releases/download/v1.4/israel-tv-tv.apk",
-     "size": 3030486,
-     "sha256": "841f19589cdb9fd88a48b4f3f7027b22064516c5f0729500cda5cde3a069a799",
-     "assetId": 753582928,
-     "assetUpdatedAt": "2026-11-16T05:25:12Z"
+     "url": "https://github.com/il90il90/hass-israel-tv-release/releases/download/v1.6/israel-tv-tv.apk",
+     "size": 3168776,
+     "sha256": "cdebf49a953daf8830bac8bf6688d97d7bb06e7c4d339b3232b23a6c3a6ef744",
+     "assetId": 927484654,
+     "assetUpdatedAt": "2026-12-23T10:59:27Z"
     }
    ],
    "release": {
-    "tag": "v1.4",
-    "name": "Israel TV 1.4",
-    "notes": "Loading screen on first open, so the TV no longer shows a blank page while channels load.",
-    "publishedAt": "2026-09-23T17:13:22Z",
-    "url": "https://github.com/il90il90/hass-israel-tv-release/releases/tag/v1.4"
+    "tag": "v1.6",
+    "name": "Israel TV 1.6",
+    "notes": "- Install Israel TV on an Android TV from the phone app: it finds the TV on the Wi-Fi and installs over the TV's Wireless debugging, with a six-digit code.\n- A TV set up this way signs in by itself with the phone's license.\n\nFor Android TV, Google TV and Android phones. The app needs an Israel TV license.\n\nSHA-256: `cdebf49a953daf8830bac8bf6688d97d7bb06e7c4d339b3232b23a6c3a6ef744`",
+    "publishedAt": "2026-12-23T10:59:29Z",
+    "url": "https://github.com/il90il90/hass-israel-tv-release/releases/tag/v1.6"
    },
    "iconStyle": "legacy",
-   "icon": "icon-israel-tv-45ff0e21.png",
-   "accent": "#0B57A3"
+   "icon": "icon-israel-tv-6a04ceb3.png",
+   "accent": "#075794"
   },
   {
    "id": "israel-app-manager",
