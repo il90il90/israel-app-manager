@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-23T14:30:04Z",
+ "generatedAt": "2026-12-23T20:09:43Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -508,26 +508,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.gallerywall",
-     "versionName": "3.3.1",
-     "versionCode": 179,
+     "versionName": "3.3.3",
+     "versionCode": 181,
      "minSdk": 26,
-     "targetSdk": 35,
+     "targetSdk": 36,
      "tvCapable": true,
      "label": "Gallery Wall",
-     "fileName": "GalleryWall-3.3.1.apk",
-     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.3.1/GalleryWall-3.3.1.apk",
-     "size": 4301745,
-     "sha256": "f65c5a5021696f31f5dc75f1901df31cd00ac83723f2a9542861b5a3e2de0304",
-     "assetId": 774621437,
-     "assetUpdatedAt": "2026-11-21T06:11:13Z"
+     "fileName": "GalleryWall-3.3.3.apk",
+     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.3.3/GalleryWall-3.3.3.apk",
+     "size": 4269489,
+     "sha256": "eefe86c406ee6c80e8648d54d313e286b3d4ed0d1c928bcbaade85db77b63362",
+     "assetId": 929958284,
+     "assetUpdatedAt": "2026-12-23T19:20:21Z"
     }
    ],
    "release": {
-    "tag": "v3.3.1",
-    "name": "v3.3.1",
-    "notes": "## What's new\n\n**No more \"Screen offline\" notifications**\nGallery Wall no longer checks the screen in the background or notifies you when it goes offline or comes back. After updating, the old check stops and its \"Screen status\" notification category is removed.\n\n**A notification when a transfer fails**\nIf some photos or videos you sent don't reach the screen (it was off, restarting or off the Wi-Fi), you now get one notification saying how many weren't sent, so you can share them again.",
-    "publishedAt": "2026-11-21T06:11:14Z",
-    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.3.1"
+    "tag": "v3.3.3",
+    "name": "v3.3.3",
+    "notes": "## What's new\n\n**Safer picture search**\n\"Colorful\" now searches Openverse, with its filter for adult content always on.\n\n**Fixed**\n\"Photos\" search also works when no Pexels key is set.",
+    "publishedAt": "2026-12-23T19:20:22Z",
+    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.3.3"
    },
    "iconStyle": "adaptive",
    "icon": "icon-gallerywall-2b8dab03.png",
@@ -684,18 +684,18 @@
       "x86_64"
      ],
      "packageName": "com.scoreup.app",
-     "versionName": "1.0.18",
-     "versionCode": 1018,
+     "versionName": "1.0.24",
+     "versionCode": 1024,
      "minSdk": 26,
-     "targetSdk": 35,
+     "targetSdk": 36,
      "tvCapable": false,
      "label": "ScoreUp",
-     "fileName": "ScoreUp-phone-1.0.18.apk",
-     "url": "https://github.com/il90il90/ScoreUp/releases/download/v1.0.18/ScoreUp-phone-1.0.18.apk",
-     "size": 14096672,
-     "sha256": "0c3044a10da40c442c1515a07e87ef741b29f777a860f3d50790856ae3587446",
-     "assetId": 670445557,
-     "assetUpdatedAt": "2026-10-23T21:22:57Z"
+     "fileName": "ScoreUp-phone-1.0.24.apk",
+     "url": "https://github.com/il90il90/ScoreUp/releases/download/v1.0.24/ScoreUp-phone-1.0.24.apk",
+     "size": 14015052,
+     "sha256": "15dca34607fa7d370d94f370bcf3c26c71fb0b3c0f1eb4450ee502added921a8",
+     "assetId": 929144094,
+     "assetUpdatedAt": "2026-12-23T16:34:43Z"
     },
     {
      "formFactor": "watch",
@@ -706,26 +706,26 @@
       "x86_64"
      ],
      "packageName": "com.scoreup.app",
-     "versionName": "1.0.18",
-     "versionCode": 1018,
+     "versionName": "1.0.24",
+     "versionCode": 1024,
      "minSdk": 30,
-     "targetSdk": 34,
+     "targetSdk": 35,
      "tvCapable": false,
      "label": "ScoreUp",
-     "fileName": "ScoreUp-watch-1.0.18.apk",
-     "url": "https://github.com/il90il90/ScoreUp/releases/download/v1.0.18/ScoreUp-watch-1.0.18.apk",
-     "size": 2545474,
-     "sha256": "d3d64891501f54f52d60026c77789e7489b4791d76c9e4e666b196bb3d73b6e9",
-     "assetId": 670445556,
-     "assetUpdatedAt": "2026-10-23T21:22:56Z"
+     "fileName": "ScoreUp-watch-1.0.24.apk",
+     "url": "https://github.com/il90il90/ScoreUp/releases/download/v1.0.24/ScoreUp-watch-1.0.24.apk",
+     "size": 2496318,
+     "sha256": "4d01ba4ba82dec44d32b1ebb5f58ec93c75cbef049289e8e2a8d61f1e7918308",
+     "assetId": 929144097,
+     "assetUpdatedAt": "2026-12-23T16:34:42Z"
     }
    ],
    "release": {
-    "tag": "v1.0.18",
-    "name": "ScoreUp 1.0.18",
-    "notes": "Heart rate, clock and restart on the watch, saved scores, bigger TV scoreboard\n\nWatch\n- Live heart rate from the watch sensor while ScoreUp is open (asks for sensor\n  access once; on/off switch in the watch controls). Shown on the score page\n  and sent to the phone, which shows it on the scoreboard and the TV.\n- Centre strip: undo | game clock (always visible) over the time of day and\n  heart rate | new restart button. Restart asks first, then saves the score\n  and starts over. Controls also get Reset clock.\n- Saved scores: every restarted match is kept on the watch with its average\n  and peak heart rate; \"Save score\" saves at any time; new Saved scores page.\n- Score digits laid out by glyph height, so both team names fit on round screens.\n\nPhone\n- \"Save score\" in the menu (saving the same match again updates its entry).\n- Watch heart rate next to the period label; period label no longer renders\n  near-black on the dark theme.\n\nTV (TV mode, external display)\n- Redesigned arena board: each score is sized to fill its team panel (about\n  50% of the screen height for two digits), team-colored panels and glow,\n  period + game clock pill, time of day, heart rate and LIVE badge.\n\nAlso: history store moved to :shared for phone + watch; onArchive installed\nbefore sync starts; Release workflow tags the built commit.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_012R4MyALnHdmhhrh9uyHMgQ",
-    "publishedAt": "2026-10-23T21:22:58Z",
-    "url": "https://github.com/il90il90/ScoreUp/releases/tag/v1.0.18"
+    "tag": "v1.0.24",
+    "name": "ScoreUp 1.0.24",
+    "notes": "Merge pull request #2 from il90il90/play-store\n\nGoogle Play store build for phone and watch",
+    "publishedAt": "2026-12-23T16:34:44Z",
+    "url": "https://github.com/il90il90/ScoreUp/releases/tag/v1.0.24"
    },
    "iconStyle": "adaptive",
    "icon": "icon-scoreup-f9059385.png",
