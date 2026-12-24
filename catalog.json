@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-24T00:26:00Z",
+ "generatedAt": "2026-12-24T14:25:53Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.174",
-     "versionCode": 274,
+     "versionName": "3.10.175",
+     "versionCode": 275,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.174.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.174/onedial-3.10.174.apk",
-     "size": 58805802,
-     "sha256": "4f220ea45902b22a70de50f9000b86d2511170f4e8101aa8aca71202c0345554",
-     "assetId": 930575459,
-     "assetUpdatedAt": "2026-12-23T21:32:51Z"
+     "fileName": "onedial-3.10.175.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.175/onedial-3.10.175.apk",
+     "size": 58813994,
+     "sha256": "16f0b1986f7e0a0a315b6ea81f53552d1b2f449d3cc4006da8932a8b77ee5b19",
+     "assetId": 933284276,
+     "assetUpdatedAt": "2026-12-24T08:26:42Z"
     }
    ],
    "release": {
-    "tag": "v3.10.174",
-    "name": "OneDial 3.10.174",
-    "notes": "- Keep the country code of numbers from abroad\n\nPatched on top of 3.10.173. Same release key as 3.10.5.\n\n<!-- source: a53abe79710f4ac00313c1fe52e922381c8bb3ce -->",
-    "publishedAt": "2026-12-23T21:32:52Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.174"
+    "tag": "v3.10.175",
+    "name": "OneDial 3.10.175",
+    "notes": "- Find the call log's names in the dialer's searches\n\nPatched on top of 3.10.174. Same release key as 3.10.5.\n\n<!-- source: a29f4d399bfdd71fafe38c74580d8c515111796d -->",
+    "publishedAt": "2026-12-24T08:26:43Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.175"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
