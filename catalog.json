@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-25T14:24:43Z",
+ "generatedAt": "2026-12-25T22:54:36Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.698",
-     "versionCode": 771,
+     "versionName": "0.2.699",
+     "versionCode": 772,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.698.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.698/touchless-0.2.698.apk",
-     "size": 41882106,
-     "sha256": "e7f606ef200d02ffb33f59fe5588710c016e4ba09d45985e37164fbc6b0ccbd0",
-     "assetId": 910544792,
-     "assetUpdatedAt": "2026-12-20T12:20:44Z"
+     "fileName": "touchless-0.2.699.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.699/touchless-0.2.699.apk",
+     "size": 41914918,
+     "sha256": "3fcd1b4b82581108942eab50d9b71155f08f2b8e3e5595e51e2180c15bea51bf",
+     "assetId": 942737681,
+     "assetUpdatedAt": "2026-12-25T20:58:04Z"
     }
    ],
    "release": {
-    "tag": "v0.2.698",
-    "name": "Touchless v0.2.698",
-    "notes": "**Full Changelog**: https://github.com/il90il90/touchless-releases/compare/v0.2.395...v0.2.698",
-    "publishedAt": "2026-12-20T12:24:05Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.698"
+    "tag": "v0.2.699",
+    "name": "Touchless v0.2.699",
+    "notes": "# Touchless v0.2.699\n\n## Connect to Cloudflare on Android TV (#1228)\n\nA Google TV has no browser app, so Cloudflare's sign-in never opened there and Touchless waited for an approval that\ncouldn't come. Now:\n\n- **Cloudflare's page opens on the TV**, in Touchless's own small browser. The remote's arrows move a pointer, OK\n  presses, the edge of the screen scrolls, and Back goes back. The site's address is always shown at the top.\n- **Connect from your phone instead:** scan a QR code, create the token on Cloudflare's page, and paste it into the TV\n  with your phone's TV remote.\n- Closing the page before approving stops the wait at once and says so.\n\nGood to know:\n\n- Sign in on the TV with your Cloudflare email and password. Google doesn't allow its sign-in inside an app, and passkeys\n  aren't available there: connect from your phone instead.\n- The page's cookies are deleted when it closes, so your Cloudflare account doesn't stay signed in on the TV.\n- Phones, tablets and TVs that have a browser work as before.",
+    "publishedAt": "2026-12-25T21:03:00Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.699"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -1100,30 +1100,30 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "il.israel.tv",
-     "versionName": "1.6",
-     "versionCode": 7,
+     "versionName": "1.7",
+     "versionCode": 8,
      "minSdk": 21,
      "targetSdk": 35,
      "tvCapable": true,
      "label": "Israel TV",
      "fileName": "israel-tv-tv.apk",
-     "url": "https://github.com/il90il90/hass-israel-tv-release/releases/download/v1.6/israel-tv-tv.apk",
-     "size": 3168776,
-     "sha256": "cdebf49a953daf8830bac8bf6688d97d7bb06e7c4d339b3232b23a6c3a6ef744",
-     "assetId": 927484654,
-     "assetUpdatedAt": "2026-12-23T10:59:27Z"
+     "url": "https://github.com/il90il90/hass-israel-tv-release/releases/download/v1.7/israel-tv-tv.apk",
+     "size": 3260675,
+     "sha256": "a5994ee84fb70c09e4d8d69458711679165f2874ebf946845b03aa7134ab4a1a",
+     "assetId": 943178392,
+     "assetUpdatedAt": "2026-12-25T22:53:50Z"
     }
    ],
    "release": {
-    "tag": "v1.6",
-    "name": "Israel TV 1.6",
-    "notes": "- Install Israel TV on an Android TV from the phone app: it finds the TV on the Wi-Fi and installs over the TV's Wireless debugging, with a six-digit code.\n- A TV set up this way signs in by itself with the phone's license.\n\nFor Android TV, Google TV and Android phones. The app needs an Israel TV license.\n\nSHA-256: `cdebf49a953daf8830bac8bf6688d97d7bb06e7c4d339b3232b23a6c3a6ef744`",
-    "publishedAt": "2026-12-23T10:59:29Z",
-    "url": "https://github.com/il90il90/hass-israel-tv-release/releases/tag/v1.6"
+    "tag": "v1.7",
+    "name": "Israel TV 1.7",
+    "notes": "- A sign-in screen that fits the phone: the app icon and name are large and clear, and everything is one short page.\n- The app icon, name and remaining days always show at the top, on narrow phones too.\n- A new sign-in screen for Android TV: centered, with nothing cut off, and easy to use with the remote.\n- Signing out, and leaving the app with Back, now ask first.\n- A sharper app icon, loading screen and Android TV banner.\n\n\nFor Android TV, Google TV and Android phones. The app needs an Israel TV license.\n\nSHA-256: `a5994ee84fb70c09e4d8d69458711679165f2874ebf946845b03aa7134ab4a1a`",
+    "publishedAt": "2026-12-25T22:53:52Z",
+    "url": "https://github.com/il90il90/hass-israel-tv-release/releases/tag/v1.7"
    },
-   "iconStyle": "legacy",
-   "icon": "icon-israel-tv-6a04ceb3.png",
-   "accent": "#075794"
+   "iconStyle": "adaptive",
+   "icon": "icon-israel-tv-6fbf0ccc.png",
+   "accent": "#126EBA"
   },
   {
    "id": "israel-app-manager",
