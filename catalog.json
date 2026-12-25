@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-25T22:54:36Z",
+ "generatedAt": "2026-12-25T23:26:23Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -772,26 +772,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchless.hackeraibridge",
-     "versionName": "1.1.25",
-     "versionCode": 27,
+     "versionName": "1.1.26",
+     "versionCode": 28,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": false,
      "label": "Touchless Bridge",
-     "fileName": "touchless-bridge-1.1.25.apk",
-     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v27/touchless-bridge-1.1.25.apk",
-     "size": 9479903,
-     "sha256": "b98f88502aaf9a377ace525288e5cad6686036c911603309d988ede94263584d",
-     "assetId": 854102764,
-     "assetUpdatedAt": "2026-12-09T06:40:13Z"
+     "fileName": "touchless-bridge-1.1.26.apk",
+     "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/download/app-v28/touchless-bridge-1.1.26.apk",
+     "size": 9479907,
+     "sha256": "41826b06cc00136966ecaea1fd8c00e1d9154471b0105bcd3f958ac3f41ad1f0",
+     "assetId": 943279648,
+     "assetUpdatedAt": "2026-12-25T23:19:41Z"
     }
    ],
    "release": {
-    "tag": "app-v27",
-    "name": "Touchless Bridge 1.1.25",
-    "notes": "- **Resume by itself.** When the phone reconnects in the middle of a task, HackerAI shows \"Your computer is back.\n  Resume to continue this run.\" With **Allow automatically** on, the app now presses **Resume** for you, so the task\n  goes on.\n- **Chat in split screen.** Settings › hackerai › **Chat in split screen** (off until you turn it on): the HackerAI\n  chat opens in half of the screen, beside the app HackerAI works in, so it never covers that app. Where the phone\n  can't split, the chat opens as before.\n\nSHA-256: b98f88502aaf9a377ace525288e5cad6686036c911603309d988ede94263584d",
-    "publishedAt": "2026-12-09T06:40:14Z",
-    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v27"
+    "tag": "app-v28",
+    "name": "Touchless Bridge 1.1.26",
+    "notes": "- **This version has to be installed fresh, once.** The app is now signed with a new key, and Android does not install\n  it over 1.1.25 or older (\"App not installed\"). Uninstall the Bridge you have (this removes its settings and sign-in\n  from the phone), install this version, and set it up again. Later versions update as usual again.\n- Nothing else changed since 1.1.25.\n\nSHA-256: 41826b06cc00136966ecaea1fd8c00e1d9154471b0105bcd3f958ac3f41ad1f0",
+    "publishedAt": "2026-12-25T23:19:43Z",
+    "url": "https://github.com/il90il90/touchless-hackerai-bridge/releases/tag/app-v28"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-bridge-ad89f387.png",
@@ -904,26 +904,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.touchkey",
-     "versionName": "0.23.1",
-     "versionCode": 59,
+     "versionName": "0.23.2",
+     "versionCode": 60,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "TouchKey",
-     "fileName": "touchkey-0.23.1.apk",
-     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.23.1/touchkey-0.23.1.apk",
-     "size": 12219210,
-     "sha256": "939e34f159934ece83d0a4d50fbce057cf647b5176007b32a380dd502dccf263",
-     "assetId": 900522306,
-     "assetUpdatedAt": "2026-12-18T10:17:42Z"
+     "fileName": "touchkey-0.23.2.apk",
+     "url": "https://github.com/il90il90/touchkey-releases/releases/download/v0.23.2/touchkey-0.23.2.apk",
+     "size": 12219206,
+     "sha256": "43a71699b43d13ec62e11f850dc1971b79b5b66a85137d45c19e38b8b553f548",
+     "assetId": 943301909,
+     "assetUpdatedAt": "2026-12-25T23:25:37Z"
     }
    ],
    "release": {
-    "tag": "v0.23.1",
-    "name": "TouchKey 0.23.1",
-    "notes": "## TouchKey 0.23.1\n\n**Webhook trigger page**\n- Fixed: choosing **GET** is now kept. Before, the page went back to POST when you left it. The choice is saved\n  with the trigger and is in backups. The address still takes both GET and POST, whatever you choose.\n- The page is simpler and nothing on it is cut short: tap the address to copy it; choose POST or GET and see one\n  example of where a value goes and the name a step reads it by; then \"Send a test\" and \"Copy as curl\".\n- Less text on the page; the last request and its values are as before.\n\n\nVersion 0.23.1 (build 59).\nSHA-256: 939e34f159934ece83d0a4d50fbce057cf647b5176007b32a380dd502dccf263",
-    "publishedAt": "2026-12-18T10:17:44Z",
-    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.23.1"
+    "tag": "v0.23.2",
+    "name": "TouchKey 0.23.2",
+    "notes": "## TouchKey 0.23.2\n\n**This version has to be installed fresh, once.** TouchKey is now signed with a new key, and Android does not install it\nover 0.23.1 or older (\"signed with a different key\", or \"App not installed\"). Later versions update as usual again.\n\n1. In the TouchKey you have now, open Settings, Backup, and choose **Save to a file**.\n2. Uninstall TouchKey. This removes its settings from the device.\n3. Install this version, restore the backup file, and turn the TouchKey service on again.\n\n**Google Drive backup:** connecting to Google Drive may not work in this version until Google has the new key. Use a\nbackup file for the move.\n\nNothing else changed since 0.23.1.\n\n\nVersion 0.23.2 (build 60).\nSHA-256: 43a71699b43d13ec62e11f850dc1971b79b5b66a85137d45c19e38b8b553f548",
+    "publishedAt": "2026-12-25T23:25:39Z",
+    "url": "https://github.com/il90il90/touchkey-releases/releases/tag/v0.23.2"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchkey-bf1f429b.png",
