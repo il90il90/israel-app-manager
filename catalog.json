@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-24T20:12:56Z",
+ "generatedAt": "2026-12-25T00:22:40Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.178",
-     "versionCode": 278,
+     "versionName": "3.10.179",
+     "versionCode": 279,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.178.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.178/onedial-3.10.178.apk",
-     "size": 58818090,
-     "sha256": "a94dcfff298bede6fe982f8ccc7f6f6a330488d38a00cf5bcc9015b2cd435373",
-     "assetId": 936021543,
-     "assetUpdatedAt": "2026-12-24T18:10:44Z"
+     "fileName": "onedial-3.10.179.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.179/onedial-3.10.179.apk",
+     "size": 58822186,
+     "sha256": "14c1ca49b0b5fa04ef35759479ad88e3d372d9853030a82e0a83de89b0998022",
+     "assetId": 936791002,
+     "assetUpdatedAt": "2026-12-24T21:12:53Z"
     }
    ],
    "release": {
-    "tag": "v3.10.178",
-    "name": "OneDial 3.10.178",
-    "notes": "- Caller window: an option to hide the recording mark\n\nPatched on top of 3.10.177. Same release key as 3.10.5.\n\n<!-- source: 876c3ff6bc0bbb23eb4a267a6646e03e7e2fef51 -->",
-    "publishedAt": "2026-12-24T18:10:46Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.178"
+    "tag": "v3.10.179",
+    "name": "OneDial 3.10.179",
+    "notes": "- Offer to delete Truecaller and its plugin once caller ID works\n\nPatched on top of 3.10.178. Same release key as 3.10.5.\n\n<!-- source: 921fcbc3203900f2ec139e0a32202626ba109cfa -->",
+    "publishedAt": "2026-12-24T21:12:54Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.179"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
