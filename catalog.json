@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-25T06:44:15Z",
+ "generatedAt": "2026-12-25T08:42:37Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.180",
-     "versionCode": 280,
+     "versionName": "3.10.181",
+     "versionCode": 281,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.180.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.180/onedial-3.10.180.apk",
-     "size": 58826282,
-     "sha256": "4608605d19623fd5efb21cfaeb1dce9ac8fa8604401f8a7e6d9e82bf6eceed7b",
-     "assetId": 938856364,
-     "assetUpdatedAt": "2026-12-25T06:00:15Z"
+     "fileName": "onedial-3.10.181.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.181/onedial-3.10.181.apk",
+     "size": 58842666,
+     "sha256": "c245b7e57e692f508b76b4ce0415a9c9398fb55aa9ca0a8808233e7e46fa5f0a",
+     "assetId": 939520863,
+     "assetUpdatedAt": "2026-12-25T08:38:13Z"
     }
    ],
    "release": {
-    "tag": "v3.10.180",
-    "name": "OneDial 3.10.180",
-    "notes": "- Call log: a caller's name no longer covers the number with a large font\n\nPatched on top of 3.10.179. Same release key as 3.10.5.\n\n<!-- source: 14d8a56e54064da8ab8d74f861a2e39236fbd71f -->",
-    "publishedAt": "2026-12-25T06:00:16Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.180"
+    "tag": "v3.10.181",
+    "name": "OneDial 3.10.181",
+    "notes": "- Call window: closes 3, 5 or 10 seconds after the call if asked to, and its settings are in order, with a live preview\n\nPatched on top of 3.10.180. Same release key as 3.10.5.\n\n<!-- source: 350fe796ed948cfa0ce78ef8eebf806d48eb22dd -->",
+    "publishedAt": "2026-12-25T08:38:14Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.181"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -970,26 +970,26 @@
       "x86_64"
      ],
      "packageName": "com.zoopli.app",
-     "versionName": "2.21.0",
-     "versionCode": 60,
+     "versionName": "2.21.2",
+     "versionCode": 62,
      "minSdk": 24,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "Zoopli",
-     "fileName": "zoopli-2.21.0.apk",
-     "url": "https://github.com/il90il90/Zoopli-releases/releases/download/v2.21.0/zoopli-2.21.0.apk",
-     "size": 2381315,
-     "sha256": "08416cd83639fa036d65bbce0dc881d1fc9e0acb6408a1488d519964f1b06518",
-     "assetId": 753467880,
-     "assetUpdatedAt": "2026-11-16T04:39:32Z"
+     "fileName": "zoopli-2.21.2.apk",
+     "url": "https://github.com/il90il90/Zoopli-releases/releases/download/v2.21.2/zoopli-2.21.2.apk",
+     "size": 2381313,
+     "sha256": "2782cb1fee1b27d0b9a735c9e5acdbe2aaca70e83fea53852c9d73646f4211bf",
+     "assetId": 939536995,
+     "assetUpdatedAt": "2026-12-25T08:41:38Z"
     }
    ],
    "release": {
-    "tag": "v2.21.0",
-    "name": "Zoopli 2.21.0",
-    "notes": "Zoopli 2.21.0 for Android 7.0 and up.\n\n| file | what |\n|---|---|\n| `zoopli-2.21.0.apk` | the app |\n| `Zoopli.apk` | the same file under a name that never changes, for an always-latest link |\n\nSigned with the release key, so it installs over earlier versions and keeps your data.",
-    "publishedAt": "2026-11-16T04:39:33Z",
-    "url": "https://github.com/il90il90/Zoopli-releases/releases/tag/v2.21.0"
+    "tag": "v2.21.2",
+    "name": "Zoopli 2.21.2",
+    "notes": "An animal learning game for young children, in Hebrew and English. The animal pictures and\nsounds are downloaded the first time the app opens.\n\nSigned with the release key, so it installs over earlier versions and keeps your progress.\n\n| file | what |\n|---|---|\n| `zoopli-2.21.2.apk` | the app (Android 7.0 and up) |\n\nThe files named without a version are the same ones under names that never change, so a link such as https://github.com/il90il90/Zoopli-releases/releases/latest/download/Zoopli.apk always fetches the newest.",
+    "publishedAt": "2026-12-25T08:41:39Z",
+    "url": "https://github.com/il90il90/Zoopli-releases/releases/tag/v2.21.2"
    },
    "iconStyle": "adaptive",
    "icon": "icon-zoopli-abd43f51.png",
