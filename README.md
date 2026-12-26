@@ -129,4 +129,4 @@ Either way the catalog is rebuilt afterwards and installed copies offer the upda
 ## Contact & Support
 
 Questions, support, licenses for premium apps and app submissions: Telegram
-**[@YisraelCohen](https://t.me/YisraelCohen)** (<https://t.me/YisraelCohen>).
+**[@israelCohen](https://t.me/israelCohen)** (<https://t.me/israelCohen>).

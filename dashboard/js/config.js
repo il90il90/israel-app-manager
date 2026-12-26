@@ -19,7 +19,7 @@ export const LINKS = Object.freeze({
   developerGuide: `https://github.com/${FULL_REPO}/blob/${BRANCH}/docs/DEVELOPER_GUIDE.md`,
   newToken: "https://github.com/settings/personal-access-tokens/new",
   tokens: "https://github.com/settings/personal-access-tokens",
-  telegram: "https://t.me/YisraelCohen",
+  telegram: "https://t.me/israelCohen",
 });
 
 // How long to follow a publish before saying "no answer yet" (the workflow usually needs 1 to 4 minutes).

@@ -125,7 +125,7 @@ def test_the_shipped_catalog_migrated_every_app():
     assert all(a["by"] == "Israel" for a in catalog["apps"])
     assert all(a["release"]["strategy"] == "github-latest" for a in catalog["apps"])
     assert [a["id"] for a in catalog["apps"] if a.get("self")] == ["israel-app-manager"]
-    assert catalog["contact"]["telegram"] == "https://t.me/YisraelCohen"
+    assert catalog["contact"]["telegram"] == "https://t.me/israelCohen"
     registry = {c["id"] for c in catalog["categories"]}
     assert "other" in registry
     assert all(set(a["categories"]) <= registry for a in catalog["apps"])

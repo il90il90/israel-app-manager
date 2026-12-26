@@ -179,7 +179,7 @@ safe; it is not a security proof. Every APK is still checked when the catalog is
 
 1. Make sure the [checklist](#checklist) is complete.
 2. Send the repository link (for example `https://github.com/dana-levi/weather-now`) to the
-   catalog owner on Telegram: **<https://t.me/YisraelCohen>**. Include one sentence about the app.
+   catalog owner on Telegram: **<https://t.me/israelCohen>**. Include one sentence about the app.
 3. The owner reviews it and, if approved, adds it from the catalog dashboard as a **link** entry.
    From then on your `app-manager.json` and releases are read automatically.
 
@@ -202,10 +202,10 @@ If you are an AI assistant preparing a repository for Israel App Manager:
    `^weather-now-.*\\.apk$`, with backslashes escaped in JSON).
 5. Do not edit `il90il90/israel-app-manager` or its catalog, and do not open pull requests to it to
    add an app. Tell the developer to send the repository link to the owner on Telegram:
-   `https://t.me/YisraelCohen`.
+   `https://t.me/israelCohen`.
 6. The compatibility badge is optional and informational; do not describe it as a security
    certification.
 
 ## Contact
 
-Questions, submissions and support: Telegram **<https://t.me/YisraelCohen>**.
+Questions, submissions and support: Telegram **<https://t.me/israelCohen>**.

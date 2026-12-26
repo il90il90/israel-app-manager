@@ -26,7 +26,7 @@ This records what the repository looked like before the dynamic catalog (audit o
 | apps.json (v1) | catalog.json (v2) | Notes |
 |---|---|---|
 | top-level `developer` | `developer` | unchanged ("Israel") |
-| `contact.telegram` | `contact.telegram` | now the official `https://t.me/YisraelCohen` |
+| `contact.telegram` | `contact.telegram` | now the official `https://t.me/israelCohen` |
 | `announcement` | `announcement` | unchanged |
 | (hard-coded in the app) | `categories[]` | central registry with English and Hebrew names; `other` added as the default |
 | `id` | `id` | unchanged: every app keeps its ID, so installed apps and settings are unaffected |

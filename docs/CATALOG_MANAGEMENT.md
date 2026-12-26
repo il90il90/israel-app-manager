@@ -280,7 +280,7 @@ the authoritative rules are in [`dashboard/js/schema.js`](../dashboard/js/schema
 {
   "schemaVersion": 2,
   "developer": "Israel",
-  "contact": { "telegram": "https://t.me/YisraelCohen" },
+  "contact": { "telegram": "https://t.me/israelCohen" },
   "announcement": null,
   "categories": [
     { "id": "tools", "name": { "en": "Tools", "he": "כלים" } },
@@ -302,4 +302,4 @@ anything is published.
 
 ## Contact & Support
 
-Telegram: <https://t.me/YisraelCohen>
+Telegram: <https://t.me/israelCohen>

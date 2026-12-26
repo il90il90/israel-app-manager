@@ -34,6 +34,7 @@ await new Promise((r) => server.listen(0, "127.0.0.1", r));
 const origin = `http://127.0.0.1:${server.address().port}`;
 
 const shipped = JSON.parse(await readFile(join(ROOT, "catalog/catalog.json"), "utf8"));
+const shippedApps = shipped.apps.length;
 shipped.apps[1].name = '<img src=x onerror="window.__xss=1">SeretGram';
 let remote = { catalog: structuredClone(shipped), sha: "sha-1" };
 const b64 = (obj) => Buffer.from(JSON.stringify(obj, null, 2) + "\n").toString("base64");
@@ -108,7 +109,7 @@ try {
   step("greeting and app list");
   await page.getByRole("heading", { name: "Hello, Israel 👋" }).waitFor();
   assert.equal(await page.evaluate(() => localStorage.getItem("iam.dashboard.token")), TOKEN);
-  assert.equal(await page.locator("article.app-card").count(), 15);
+  assert.equal(await page.locator("article.app-card").count(), shippedApps);
   assert.equal(await page.evaluate(() => window.__xss), undefined, "metadata must never run as HTML");
   await page.getByText('<img src=x onerror="window.__xss=1">SeretGram').first().waitFor();
 
@@ -129,7 +130,7 @@ try {
   step("draft survives a reload");
   await page.reload();
   await page.getByText("1 unpublished change").waitFor();
-  assert.equal(await page.locator("article.app-card").count(), 16);
+  assert.equal(await page.locator("article.app-card").count(), shippedApps + 1);
 
   step("publish: conflict, merge, publish again");
   await page.getByRole("button", { name: "Review & publish" }).click();
