@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-26T09:25:23Z",
+ "generatedAt": "2026-12-26T11:58:39Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.701",
-     "versionCode": 775,
+     "versionName": "0.2.702",
+     "versionCode": 776,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.701.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.701/touchless-0.2.701.apk",
-     "size": 41964070,
-     "sha256": "e49762c43d5d311d33e6303b3c8d1a9b0d305da4b523593ab2e1960b4524a89e",
-     "assetId": 945172825,
-     "assetUpdatedAt": "2026-12-26T07:47:42Z"
+     "fileName": "touchless-0.2.702.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.702/touchless-0.2.702.apk",
+     "size": 41964574,
+     "sha256": "8553f1f2bd59f99ea5041bad0c3cb4365248f545e4088e82c4575e3f7f19b4dc",
+     "assetId": 945760177,
+     "assetUpdatedAt": "2026-12-26T10:13:13Z"
     }
    ],
    "release": {
-    "tag": "v0.2.701",
-    "name": "Touchless v0.2.701",
-    "notes": "# Touchless v0.2.701\n\n## You choose the address of your private cloud (#1233)\n\nSetting up your private cloud for the first time now asks for the name of your address, once. For example, the name\n`dana` gives `touchless.dana.workers.dev`.\n\n- A name is already filled in, like `sunny-river-4821`. Tap **Use this address** and go on, or type your own.\n- If somebody else has the name, Touchless says so and you choose another.\n- New addresses no longer read `touchless.touchless-ab12cd.workers.dev`.\n- Anyone can see the address, so don't put anything private in it.\n- Already have a private cloud? Your address stays exactly as it is, so your phones and AI apps stay connected.",
-    "publishedAt": "2026-12-26T07:49:20Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.701"
+    "tag": "v0.2.702",
+    "name": "Touchless v0.2.702",
+    "notes": "# Touchless v0.2.702\n\n## Your private cloud can use your own domain (#1235)\n\nHave a domain in Cloudflare? Attach it to your private cloud, and Touchless shows it everywhere instead of the\n`workers.dev` address: in Cloud & Storage, in Settings, in the address for your AI apps and in webhook links.\n\n- In Cloudflare, open **Workers › touchless › Domains**, add your domain (for example `my.example.com`), then open it\n  once in a browser.\n- Your phones and your TV pick it up by themselves.\n- The `workers.dev` address keeps working, so nothing you connected before needs a change.\n- If the domain ever stops working, Touchless goes back to the `workers.dev` address. Your devices stay connected either way.",
+    "publishedAt": "2026-12-26T10:15:14Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.702"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.22.7",
-     "versionCode": 12207,
+     "versionName": "1.24.0",
+     "versionCode": 12400,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.22.7.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.22.7/TouchDesk-1.22.7.apk",
-     "size": 3549190,
-     "sha256": "6e1e07482cc7d2060a31ee023fb7d10ac86d7f4475bbf3b2c3ad5227b073f176",
-     "assetId": 945479121,
-     "assetUpdatedAt": "2026-12-26T09:05:53Z"
+     "fileName": "TouchDesk-1.24.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.24.0/TouchDesk-1.24.0.apk",
+     "size": 3605582,
+     "sha256": "e3dc33cc469b4a22c9a9f9b26000818bada0e71ecf849fb4caa663b740006d73",
+     "assetId": 946120716,
+     "assetUpdatedAt": "2026-12-26T11:37:38Z"
     }
    ],
    "release": {
-    "tag": "v1.22.7",
-    "name": "TouchDesk 1.22.7",
-    "notes": "A permanent password can now have 4 characters or more (it was 8).",
-    "publishedAt": "2026-12-26T09:05:54Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.22.7"
+    "tag": "v1.24.0",
+    "name": "TouchDesk 1.24.0",
+    "notes": "See, browse and open the files of the other device, on phones too. Turn the screen of a phone you control to landscape.",
+    "publishedAt": "2026-12-26T11:37:39Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.24.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
