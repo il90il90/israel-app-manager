@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-26T11:58:39Z",
+ "generatedAt": "2026-12-26T17:37:59Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.24.0",
-     "versionCode": 12400,
+     "versionName": "1.29.2",
+     "versionCode": 12902,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.24.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.24.0/TouchDesk-1.24.0.apk",
-     "size": 3605582,
-     "sha256": "e3dc33cc469b4a22c9a9f9b26000818bada0e71ecf849fb4caa663b740006d73",
-     "assetId": 946120716,
-     "assetUpdatedAt": "2026-12-26T11:37:38Z"
+     "fileName": "TouchDesk-1.29.2.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.29.2/TouchDesk-1.29.2.apk",
+     "size": 3635134,
+     "sha256": "d87042e5045b01f560f5158aa40daf1af3a1c40ec58da1d69440bcc57c80fa32",
+     "assetId": 947720311,
+     "assetUpdatedAt": "2026-12-26T17:31:01Z"
     }
    ],
    "release": {
-    "tag": "v1.24.0",
-    "name": "TouchDesk 1.24.0",
-    "notes": "See, browse and open the files of the other device, on phones too. Turn the screen of a phone you control to landscape.",
-    "publishedAt": "2026-12-26T11:37:39Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.24.0"
+    "tag": "v1.29.2",
+    "name": "TouchDesk 1.29.2",
+    "notes": "- On a phone or tablet, sending TouchDesk to someone is now a small \"Share app\" button at the top. The large card at the end of the page is gone, so more of your devices fit on the screen.\n- The list of devices keeps the last picture also when the other side ended the connection.\n\nNew in 1.29:\n\n- **Hear the other device.** A new Sound button plays what the computer or phone you control is playing. On Android, apps that do not allow it, and calls, are not heard; the first time, it asks there for permission.\n- **Full screen works like Remote Desktop.** The Windows key, Alt+Tab, Ctrl+Esc, Alt+F4 and Alt+Space go to the other computer. Ctrl+Alt+End is Ctrl+Alt+Del there, and Ctrl+Alt+Break leaves full screen.\n- **Copy and paste, pictures too.** What you copy on one side is there before the paste on the other.\n- **Faster between computers.** About half the delay and up to 60 pictures a second on a direct connection.\n- **A nicer list of devices**, with how each one looked when you last used it. The picture stays on your device only.",
+    "publishedAt": "2026-12-26T17:31:21Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.29.2"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
