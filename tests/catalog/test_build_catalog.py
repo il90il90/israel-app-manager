@@ -48,3 +48,17 @@ def test_package_declared_in_app_manager_json_must_match(monkeypatch):
         assert "com.good.app" in str(e)
     else:
         raise AssertionError("a package mismatch must be refused")
+
+
+def test_icon_layers_can_use_the_android_framework_colours():
+    import apk_icon
+
+    class NoResources:
+        def resources(self):
+            return {}
+
+    renderer = apk_icon.Renderer(NoResources())
+    assert renderer.resolve("@0x0106000b") == ("color", "#ffffffff")
+    assert renderer.resolve("@0x0106000c") == ("color", "#ff000000")
+    assert renderer.resolve("@0x0106000d") == ("color", "#00000000")
+    assert renderer.resolve("@0x01060099") is None

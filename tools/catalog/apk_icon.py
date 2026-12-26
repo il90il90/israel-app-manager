@@ -18,6 +18,8 @@ ANDROID_NS = "http://schemas.android.com/apk/res/android"
 DENSITIES = {"ldpi": 120, "mdpi": 160, "tvdpi": 213, "hdpi": 240, "xhdpi": 320,
              "xxhdpi": 480, "xxxhdpi": 640, "nodpi": 500, "anydpi": 100000}
 RASTER_EXT = (".png", ".webp", ".jpg", ".jpeg")
+# android.R.color constants: they live in the framework, not in the APK's own table.
+FRAMEWORK_COLORS = {0x0106000B: "#ffffffff", 0x0106000C: "#ff000000", 0x0106000D: "#00000000"}
 
 
 class IconError(Exception):
@@ -190,7 +192,10 @@ class Renderer:
         m = re.match(r"@(0x[0-9a-f]{8})$", value)
         if not m:
             return None
-        entries = self.apk.resources().get(int(m.group(1), 16))
+        res_id = int(m.group(1), 16)
+        if res_id in FRAMEWORK_COLORS:
+            return ("color", FRAMEWORK_COLORS[res_id])
+        entries = self.apk.resources().get(res_id)
         if not entries:
             return None
         best = None

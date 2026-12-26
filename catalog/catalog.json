@@ -366,6 +366,29 @@
       }
     },
     {
+      "id": "anyfile",
+      "type": "custom",
+      "name": "AnyFile",
+      "by": "Israel",
+      "categories": [
+        "tools"
+      ],
+      "tagline": {
+        "en": "Open, search, scan and sign any document",
+        "he": "פותחים, מחפשים, סורקים וחותמים על כל מסמך"
+      },
+      "description": {
+        "en": "Opens PDFs, images, Word, Excel and PowerPoint previews, OpenDocument files, CSV, HTML and text in one place. Search inside a document, pull the text out of a picture in Hebrew or English, scan with the camera, turn images into a PDF and sign a page by hand. Your files are processed on the phone, and the app asks for no permissions. The app's screens are in Hebrew.",
+        "he": "פותחת במקום אחד קובצי PDF, תמונות, תצוגה של Word,‏ Excel ו-PowerPoint, קובצי OpenDocument,‏ CSV,‏ HTML וטקסט. מחפשים בתוך המסמך, מחלצים טקסט מתמונה בעברית או באנגלית, סורקים עם המצלמה, הופכים תמונות ל-PDF וחותמים על עמוד ביד. הקבצים מעובדים בטלפון עצמו, והאפליקציה לא מבקשת שום הרשאה."
+      },
+      "release": {
+        "strategy": "github-latest",
+        "repository": "il90il90/anyfile-releases",
+        "tag": "^v\\d+(\\.\\d+)*$",
+        "asset": "^AnyFile-\\d[\\d.]*\\.apk$"
+      }
+    },
+    {
       "id": "zoopli",
       "type": "custom",
       "name": "Zoopli",

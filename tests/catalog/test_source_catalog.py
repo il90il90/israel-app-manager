@@ -121,7 +121,7 @@ def test_the_shipped_catalog_migrated_every_app():
     catalog = sc.load_catalog(text)
     ids = [a["id"] for a in catalog["apps"]]
     assert ids == ["touchless", "seretgram", "wallify", "trustapk", "onedial", "gallerywall", "watchiptv", "scoreup",
-                   "touchless-bridge", "screenawake", "touchkey", "touchdesk", "zoopli", "abc", "israel-tv", "israel-app-manager"]
+                   "touchless-bridge", "screenawake", "touchkey", "touchdesk", "anyfile", "zoopli", "abc", "israel-tv", "israel-app-manager"]
     assert all(a["by"] == "Israel" for a in catalog["apps"])
     assert all(a["release"]["strategy"] == "github-latest" for a in catalog["apps"])
     assert [a["id"] for a in catalog["apps"] if a.get("self")] == ["israel-app-manager"]
