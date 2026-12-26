@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-26T00:00:46Z",
+ "generatedAt": "2026-12-26T09:25:23Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.699",
-     "versionCode": 772,
+     "versionName": "0.2.701",
+     "versionCode": 775,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.699.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.699/touchless-0.2.699.apk",
-     "size": 41914918,
-     "sha256": "3fcd1b4b82581108942eab50d9b71155f08f2b8e3e5595e51e2180c15bea51bf",
-     "assetId": 942737681,
-     "assetUpdatedAt": "2026-12-25T20:58:04Z"
+     "fileName": "touchless-0.2.701.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.701/touchless-0.2.701.apk",
+     "size": 41964070,
+     "sha256": "e49762c43d5d311d33e6303b3c8d1a9b0d305da4b523593ab2e1960b4524a89e",
+     "assetId": 945172825,
+     "assetUpdatedAt": "2026-12-26T07:47:42Z"
     }
    ],
    "release": {
-    "tag": "v0.2.699",
-    "name": "Touchless v0.2.699",
-    "notes": "# Touchless v0.2.699\n\n## Connect to Cloudflare on Android TV (#1228)\n\nA Google TV has no browser app, so Cloudflare's sign-in never opened there and Touchless waited for an approval that\ncouldn't come. Now:\n\n- **Cloudflare's page opens on the TV**, in Touchless's own small browser. The remote's arrows move a pointer, OK\n  presses, the edge of the screen scrolls, and Back goes back. The site's address is always shown at the top.\n- **Connect from your phone instead:** scan a QR code, create the token on Cloudflare's page, and paste it into the TV\n  with your phone's TV remote.\n- Closing the page before approving stops the wait at once and says so.\n\nGood to know:\n\n- Sign in on the TV with your Cloudflare email and password. Google doesn't allow its sign-in inside an app, and passkeys\n  aren't available there: connect from your phone instead.\n- The page's cookies are deleted when it closes, so your Cloudflare account doesn't stay signed in on the TV.\n- Phones, tablets and TVs that have a browser work as before.",
-    "publishedAt": "2026-12-25T21:03:00Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.699"
+    "tag": "v0.2.701",
+    "name": "Touchless v0.2.701",
+    "notes": "# Touchless v0.2.701\n\n## You choose the address of your private cloud (#1233)\n\nSetting up your private cloud for the first time now asks for the name of your address, once. For example, the name\n`dana` gives `touchless.dana.workers.dev`.\n\n- A name is already filled in, like `sunny-river-4821`. Tap **Use this address** and go on, or type your own.\n- If somebody else has the name, Touchless says so and you choose another.\n- New addresses no longer read `touchless.touchless-ab12cd.workers.dev`.\n- Anyone can see the address, so don't put anything private in it.\n- Already have a private cloud? Your address stays exactly as it is, so your phones and AI apps stay connected.",
+    "publishedAt": "2026-12-26T07:49:20Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.701"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -930,6 +930,132 @@
    "accent": "#5A58DF"
   },
   {
+   "id": "touchdesk",
+   "type": "custom",
+   "name": "TouchDesk",
+   "tagline": {
+    "en": "Control your PC, phone and TV from anywhere",
+    "he": "שליטה במחשב, בטלפון ובטלוויזיה מכל מקום"
+   },
+   "description": {
+    "en": "See the screen of another device and work on it: a Windows PC, an Android phone or tablet, or an Android TV. Connect with the number of the other device and a yes from whoever is there, or sign in with Google and pick one of your own devices. Send files both ways, type and copy-paste as if you were there, and ask the AI helper what to press. The connection is encrypted from one device to the other. The Windows version and the browser version are at touchdesk.app.",
+    "he": "רואים את המסך של מכשיר אחר ועובדים עליו: מחשב Windows, טלפון או טאבלט Android, או Android TV. מתחברים עם המספר של המכשיר השני ואישור של מי שנמצא לידו, או נכנסים עם Google ובוחרים אחד מהמכשירים שלכם. מעבירים קבצים לשני הכיוונים, מקלידים ומעתיקים כאילו אתם שם, ושואלים את עוזר ה-AI על מה ללחוץ. החיבור מוצפן ממכשיר למכשיר. הגרסה ל-Windows והגרסה לדפדפן נמצאות ב-touchdesk.app."
+   },
+   "category": "tools",
+   "categories": [
+    "tools"
+   ],
+   "developer": "Israel",
+   "website": "https://touchdesk.app",
+   "storeUrl": null,
+   "repoUrl": "https://github.com/il90il90/touchdesk-releases",
+   "latestUrl": "https://github.com/il90il90/touchdesk-releases/releases/latest",
+   "source": {
+    "repo": "il90il90/touchdesk-releases",
+    "tag": "^v\\d+(\\.\\d+)*$",
+    "asset": "^TouchDesk-\\d[\\d.]*\\.apk$"
+   },
+   "featured": false,
+   "license": null,
+   "self": false,
+   "order": 11,
+   "screenshots": [],
+   "variants": [
+    {
+     "formFactor": "phone",
+     "abis": [],
+     "packageName": "com.touchdesk.remote",
+     "versionName": "1.22.7",
+     "versionCode": 12207,
+     "minSdk": 29,
+     "targetSdk": 36,
+     "tvCapable": true,
+     "label": "TouchDesk",
+     "fileName": "TouchDesk-1.22.7.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.22.7/TouchDesk-1.22.7.apk",
+     "size": 3549190,
+     "sha256": "6e1e07482cc7d2060a31ee023fb7d10ac86d7f4475bbf3b2c3ad5227b073f176",
+     "assetId": 945479121,
+     "assetUpdatedAt": "2026-12-26T09:05:53Z"
+    }
+   ],
+   "release": {
+    "tag": "v1.22.7",
+    "name": "TouchDesk 1.22.7",
+    "notes": "A permanent password can now have 4 characters or more (it was 8).",
+    "publishedAt": "2026-12-26T09:05:54Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.22.7"
+   },
+   "iconStyle": "adaptive",
+   "icon": "icon-touchdesk-0fcf9674.png",
+   "accent": "#603495"
+  },
+  {
+   "id": "anyfile",
+   "type": "custom",
+   "name": "AnyFile",
+   "tagline": {
+    "en": "Open, search, scan and sign any document",
+    "he": "פותחים, מחפשים, סורקים וחותמים על כל מסמך"
+   },
+   "description": {
+    "en": "Opens PDFs, images, Word, Excel and PowerPoint previews, OpenDocument files, CSV, HTML and text in one place. Search inside a document, pull the text out of a picture in Hebrew or English, scan with the camera, turn images into a PDF and sign a page by hand. Your files are processed on the phone, and the app asks for no permissions. The interface follows your device language, with Hebrew for Hebrew devices and English by default.",
+    "he": "פותחת במקום אחד קובצי PDF, תמונות, תצוגה של Word,‏ Excel ו-PowerPoint, קובצי OpenDocument,‏ CSV,‏ HTML וטקסט. מחפשים בתוך המסמך, מחלצים טקסט מתמונה בעברית או באנגלית, סורקים עם המצלמה, הופכים תמונות ל-PDF וחותמים על עמוד ביד. הקבצים מעובדים בטלפון עצמו, והממשק מותאם לשפת המכשיר. עברית במכשיר בעברית ואנגלית בשאר השפות."
+   },
+   "category": "tools",
+   "categories": [
+    "tools"
+   ],
+   "developer": "Israel",
+   "website": null,
+   "storeUrl": null,
+   "repoUrl": "https://github.com/il90il90/anyfile-releases",
+   "latestUrl": "https://github.com/il90il90/anyfile-releases/releases/latest",
+   "source": {
+    "repo": "il90il90/anyfile-releases",
+    "tag": "^v\\d+(\\.\\d+)*(-b\\d+)?$",
+    "asset": "\\.apk$"
+   },
+   "featured": false,
+   "license": null,
+   "self": false,
+   "order": 12,
+   "screenshots": [],
+   "variants": [
+    {
+     "formFactor": "phone",
+     "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+     ],
+     "packageName": "com.touchless.studio.anyfile",
+     "versionName": "1.1",
+     "versionCode": 9,
+     "minSdk": 26,
+     "targetSdk": 35,
+     "tvCapable": false,
+     "label": "AnyFile",
+     "fileName": "anyfile-1.1.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v1.1-b9/anyfile-1.1.apk",
+     "size": 19894015,
+     "sha256": "916cd364aa1855103b1c3386dd7d50c5160a088e6a026d13513e933f4b0ae184",
+     "assetId": 945551851,
+     "assetUpdatedAt": "2026-12-26T09:24:09Z"
+    }
+   ],
+   "release": {
+    "tag": "v1.1-b9",
+    "name": "AnyFile 1.1",
+    "notes": "AnyFile 1.1 • The interface now follows the device language. Hebrew uses right-to-left navigation. English is the default for all other languages. Includes translated search, sharing, scan, OCR and PDF signing tools.\n\nהממשק מותאם אוטומטית לשפת המכשיר. בעברית הניווט מימין לשמאל, ובשאר השפות הממשק באנגלית. כולל חיפוש, שיתוף, סריקה, חילוץ טקסט וחתימה על PDF.",
+    "publishedAt": "2026-12-26T09:24:11Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v1.1-b9"
+   },
+   "iconStyle": "adaptive",
+   "icon": "icon-anyfile-037d9bed.png",
+   "accent": "#1C0275"
+  },
+  {
    "id": "zoopli",
    "type": "custom",
    "name": "Zoopli",
@@ -958,7 +1084,7 @@
    "featured": false,
    "license": null,
    "self": false,
-   "order": 11,
+   "order": 13,
    "screenshots": [],
    "variants": [
     {
@@ -1024,7 +1150,7 @@
    "featured": false,
    "license": null,
    "self": false,
-   "order": 12,
+   "order": 14,
    "screenshots": [],
    "variants": [
     {
@@ -1093,7 +1219,7 @@
     "contact": "https://t.me/israelCohen"
    },
    "self": false,
-   "order": 13,
+   "order": 15,
    "screenshots": [],
    "variants": [
     {
@@ -1154,7 +1280,7 @@
    "featured": false,
    "license": null,
    "self": true,
-   "order": 14,
+   "order": 16,
    "screenshots": [],
    "variants": [
     {
