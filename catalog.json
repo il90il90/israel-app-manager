@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-26T17:37:59Z",
+ "generatedAt": "2026-12-26T21:06:16Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.29.2",
-     "versionCode": 12902,
+     "versionName": "1.32.0",
+     "versionCode": 13200,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.29.2.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.29.2/TouchDesk-1.29.2.apk",
-     "size": 3635134,
-     "sha256": "d87042e5045b01f560f5158aa40daf1af3a1c40ec58da1d69440bcc57c80fa32",
-     "assetId": 947720311,
-     "assetUpdatedAt": "2026-12-26T17:31:01Z"
+     "fileName": "TouchDesk-1.32.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.32.0/TouchDesk-1.32.0.apk",
+     "size": 3640430,
+     "sha256": "66f2b948a418ee84c661b1e0e6ad05f0db90913b91f36d3cfaf65eac68d36fea",
+     "assetId": 948345808,
+     "assetUpdatedAt": "2026-12-26T19:57:59Z"
     }
    ],
    "release": {
-    "tag": "v1.29.2",
-    "name": "TouchDesk 1.29.2",
-    "notes": "- On a phone or tablet, sending TouchDesk to someone is now a small \"Share app\" button at the top. The large card at the end of the page is gone, so more of your devices fit on the screen.\n- The list of devices keeps the last picture also when the other side ended the connection.\n\nNew in 1.29:\n\n- **Hear the other device.** A new Sound button plays what the computer or phone you control is playing. On Android, apps that do not allow it, and calls, are not heard; the first time, it asks there for permission.\n- **Full screen works like Remote Desktop.** The Windows key, Alt+Tab, Ctrl+Esc, Alt+F4 and Alt+Space go to the other computer. Ctrl+Alt+End is Ctrl+Alt+Del there, and Ctrl+Alt+Break leaves full screen.\n- **Copy and paste, pictures too.** What you copy on one side is there before the paste on the other.\n- **Faster between computers.** About half the delay and up to 60 pictures a second on a direct connection.\n- **A nicer list of devices**, with how each one looked when you last used it. The picture stays on your device only.",
-    "publishedAt": "2026-12-26T17:31:21Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.29.2"
+    "tag": "v1.32.0",
+    "name": "TouchDesk 1.32.0",
+    "notes": "- **The AI helper just does what you ask.** Told to call, send or delete, it does it, without a \"Do this step?\" on the way.\n- **You choose when it asks**, next to the model's name or in Settings, AI helper. **Auto** (the usual): only before paying, or before something hard to undo that you did not ask for. **Manual**: before every action. **Bypass**: never.\n- **Surer taps by the AI on Android.** On a slow device a tap could turn into a long press.\n\n**New in 1.31:**\n- **Nothing covers the screen any more.** On an Android device that is being controlled, the purple strip at the top is gone. The moving icon and the notification still say who is connected.\n- **Only when an AI is at work** a see-through strip says which one and what it is about to do, and touches go through it to what is beneath. Cancel the AI from the notification.\n- **How good the connection is, live.** During a session a small mark shows the pictures a second (FPS) and a rating: Excellent, Good, Fair or Weak. Press it for the response time, the data passing now, what is lost on the way, the picture size and the path.\n- **Keep it on the picture.** A switch in the same card leaves the mark on the picture while the buttons are hidden.\n\n**New in 1.30:**\n- **The side menus stay open.** \"More\", \"Picture quality\" and the other menus of the side bar no longer close when the mouse moves towards them; a press on the picture closes them.\n- **When someone leaves, it shows at once.** The card, the notification and its moving icon go away as soon as the other side disconnects or closes the app. If the other side loses its internet, they go after about 15 seconds.\n- **A window left in the background lets go** after two minutes, and connects again by itself when you come back to it.\n- **The \"Connected now\" area is one small row.**\n- **Put files aside.** Minimize a folder or an open file, look at the screen, and press its small button to come back to the same place. Nothing is opened or downloaded again.\n- **More files open.** Text files of any kind are shown inside TouchDesk; other files open with the app your device has for them. Programs (APK, EXE) are only downloaded, never run.",
+    "publishedAt": "2026-12-26T19:58:33Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.32.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
