@@ -342,6 +342,30 @@
       }
     },
     {
+      "id": "touchdesk",
+      "type": "custom",
+      "name": "TouchDesk",
+      "by": "Israel",
+      "categories": [
+        "tools"
+      ],
+      "website": "https://touchdesk.app",
+      "tagline": {
+        "en": "Control your PC, phone and TV from anywhere",
+        "he": "שליטה במחשב, בטלפון ובטלוויזיה מכל מקום"
+      },
+      "description": {
+        "en": "See the screen of another device and work on it: a Windows PC, an Android phone or tablet, or an Android TV. Connect with the number of the other device and a yes from whoever is there, or sign in with Google and pick one of your own devices. Send files both ways, type and copy-paste as if you were there, and ask the AI helper what to press. The connection is encrypted from one device to the other. The Windows version and the browser version are at touchdesk.app.",
+        "he": "רואים את המסך של מכשיר אחר ועובדים עליו: מחשב Windows, טלפון או טאבלט Android, או Android TV. מתחברים עם המספר של המכשיר השני ואישור של מי שנמצא לידו, או נכנסים עם Google ובוחרים אחד מהמכשירים שלכם. מעבירים קבצים לשני הכיוונים, מקלידים ומעתיקים כאילו אתם שם, ושואלים את עוזר ה-AI על מה ללחוץ. החיבור מוצפן ממכשיר למכשיר. הגרסה ל-Windows והגרסה לדפדפן נמצאות ב-touchdesk.app."
+      },
+      "release": {
+        "strategy": "github-latest",
+        "repository": "il90il90/touchdesk-releases",
+        "tag": "^v\\d+(\\.\\d+)*$",
+        "asset": "^TouchDesk-\\d[\\d.]*\\.apk$"
+      }
+    },
+    {
       "id": "zoopli",
       "type": "custom",
       "name": "Zoopli",
