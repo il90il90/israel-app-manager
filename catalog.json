@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-27T14:10:49Z",
+ "generatedAt": "2026-12-27T18:55:01Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.187",
-     "versionCode": 287,
+     "versionName": "3.10.188",
+     "versionCode": 288,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.187.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.187/onedial-3.10.187.apk",
-     "size": 58854954,
-     "sha256": "c3c5749390e01313f596f93cbd394f5b59e37049657ac63c9c069c62637df72c",
-     "assetId": 951843479,
-     "assetUpdatedAt": "2026-12-27T11:17:59Z"
+     "fileName": "onedial-3.10.188.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.188/onedial-3.10.188.apk",
+     "size": 58859050,
+     "sha256": "e1ee8903e72b3cf302258d31bb639a8acd4f57c9a6eee1f48ea19679dba54917",
+     "assetId": 953069440,
+     "assetUpdatedAt": "2026-12-27T15:54:27Z"
     }
    ],
    "release": {
-    "tag": "v3.10.187",
-    "name": "OneDial 3.10.187",
-    "notes": "- Call window: one moved aside comes back when the call ends, and its settings say when shared friends need Me\n- Dialer: stays open after a call placed from it\n\nPatched on top of 3.10.186. Same release key as 3.10.5.\n\n<!-- source: 27233648e12b275df779baee72093b2a95fb3ea5 -->",
-    "publishedAt": "2026-12-27T11:18:00Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.187"
+    "tag": "v3.10.188",
+    "name": "OneDial 3.10.188",
+    "notes": "- Call window: goes back to the person you are talking with when a second caller hangs up, also after the app was cleared from the recent apps\n\nPatched on top of 3.10.187. Same release key as 3.10.5.\n\n<!-- source: b960b1266a301695cd91eea0db28ee49cc19d0e2 -->",
+    "publishedAt": "2026-12-27T15:54:28Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.188"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.44.1",
-     "versionCode": 14401,
+     "versionName": "1.45.3",
+     "versionCode": 14503,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.44.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.44.1/TouchDesk-1.44.1.apk",
-     "size": 3697210,
-     "sha256": "22ef5b5d0dabf54fab4d9ec5033f2b4df57e57dd4ea68c1adfe9de1ef22de5ac",
-     "assetId": 951477453,
-     "assetUpdatedAt": "2026-12-27T09:51:07Z"
+     "fileName": "TouchDesk-1.45.3.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.45.3/TouchDesk-1.45.3.apk",
+     "size": 3709606,
+     "sha256": "d8e429d06deeda8a3fd9491f2a632642ba7d0e9f46db9f2e72bad7ba45b4fb58",
+     "assetId": 953463091,
+     "assetUpdatedAt": "2026-12-27T17:19:34Z"
     }
    ],
    "release": {
-    "tag": "v1.44.1",
-    "name": "TouchDesk 1.44.1",
-    "notes": "- touchdesk.app is always at the bottom of the home screen, also when the lists above it are short.\n- The steps for adding a first device all have their numbers again.",
-    "publishedAt": "2026-12-27T09:51:34Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.44.1"
+    "tag": "v1.45.3",
+    "name": "TouchDesk 1.45.3",
+    "notes": "- Controlling a tablet: the picture no longer stands still while its buttons work. Screens of 1920x1200 and larger get a video that fits their chip.\n- If the picture of a device ever stops, it now comes back by itself within a few seconds.\n\nThe tablet (or phone) that is controlled is the one to update.",
+    "publishedAt": "2026-12-27T17:19:42Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.45.3"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
