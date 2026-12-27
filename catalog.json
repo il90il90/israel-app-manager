@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-26T21:06:16Z",
+ "generatedAt": "2026-12-27T00:51:31Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.32.0",
-     "versionCode": 13200,
+     "versionName": "1.35.0",
+     "versionCode": 13500,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.32.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.32.0/TouchDesk-1.32.0.apk",
-     "size": 3640430,
-     "sha256": "66f2b948a418ee84c661b1e0e6ad05f0db90913b91f36d3cfaf65eac68d36fea",
-     "assetId": 948345808,
-     "assetUpdatedAt": "2026-12-26T19:57:59Z"
+     "fileName": "TouchDesk-1.35.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.35.0/TouchDesk-1.35.0.apk",
+     "size": 3671666,
+     "sha256": "25bac7c97243a4ee1cb914fb8e9054599467e09fd28cc3d2c86ee64f1289840f",
+     "assetId": 949355249,
+     "assetUpdatedAt": "2026-12-27T00:12:33Z"
     }
    ],
    "release": {
-    "tag": "v1.32.0",
-    "name": "TouchDesk 1.32.0",
-    "notes": "- **The AI helper just does what you ask.** Told to call, send or delete, it does it, without a \"Do this step?\" on the way.\n- **You choose when it asks**, next to the model's name or in Settings, AI helper. **Auto** (the usual): only before paying, or before something hard to undo that you did not ask for. **Manual**: before every action. **Bypass**: never.\n- **Surer taps by the AI on Android.** On a slow device a tap could turn into a long press.\n\n**New in 1.31:**\n- **Nothing covers the screen any more.** On an Android device that is being controlled, the purple strip at the top is gone. The moving icon and the notification still say who is connected.\n- **Only when an AI is at work** a see-through strip says which one and what it is about to do, and touches go through it to what is beneath. Cancel the AI from the notification.\n- **How good the connection is, live.** During a session a small mark shows the pictures a second (FPS) and a rating: Excellent, Good, Fair or Weak. Press it for the response time, the data passing now, what is lost on the way, the picture size and the path.\n- **Keep it on the picture.** A switch in the same card leaves the mark on the picture while the buttons are hidden.\n\n**New in 1.30:**\n- **The side menus stay open.** \"More\", \"Picture quality\" and the other menus of the side bar no longer close when the mouse moves towards them; a press on the picture closes them.\n- **When someone leaves, it shows at once.** The card, the notification and its moving icon go away as soon as the other side disconnects or closes the app. If the other side loses its internet, they go after about 15 seconds.\n- **A window left in the background lets go** after two minutes, and connects again by itself when you come back to it.\n- **The \"Connected now\" area is one small row.**\n- **Put files aside.** Minimize a folder or an open file, look at the screen, and press its small button to come back to the same place. Nothing is opened or downloaded again.\n- **More files open.** Text files of any kind are shown inside TouchDesk; other files open with the app your device has for them. Programs (APK, EXE) are only downloaded, never run.",
-    "publishedAt": "2026-12-26T19:58:33Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.32.0"
+    "tag": "v1.35.0",
+    "name": "TouchDesk 1.35.0",
+    "notes": "**New in 1.35:**\n- **A clear list of devices on the phone.** The picture cubes are gone. Each device is one line: what kind it is, its name, and whether it is ready.\n- **What is ready comes first**, and what is offline is dimmed. Two devices with the same name show their numbers too.\n- **\"Recent\" stays short.** The latest three, with \"Show all\" for the rest. Taking a device off the list is behind \"Edit\", so nothing is removed by mistake.\n- **On a tablet or an opened Fold**, your devices and the latest ones are side by side.\n- **Phones keep no pictures of other screens any more.** The Windows program and televisions still show the last picture.\n- **A lost network is noticed every time.** In a rare case a line that had just died could still look alive for a while.\n\n**New in 1.34:**\n- **Access to files is on from the start.** Whoever you let in reaches the files as soon as they connect, with nothing more to ask for. This includes devices you always allowed in an older version.\n- **One switch turns it off**: Settings, Access, \"Access to files\". Then nobody sees the files, and whoever asks for them is told that it is off.\n- **Android needs no extra step after a pairing.** With the extra power on, TouchDesk turns on Android's \"All files access\" by itself. Without it, Android still asks once.\n\n**New in 1.33:**\n- **Back by itself when the network changes.** From Wi-Fi to mobile data, or after a moment with no network, on either device: the last picture stays, a small note says what is going on, and you are back on the same screen without asking again. File transfers that were waiting go on too.\n- **A clean full screen.** The note that came up on entering full screen is gone. On a phone, Back still shows a small button for the menu.\n- **Open a locked Android device from afar.** On the device, save its lock code once: Settings, Access, \"The device's lock code\". PIN, pattern and password all work. When it is locked while you are connected, an \"Unlock\" button appears.\n- **Only for you.** One press is enough for your own Google account or with the permanent password. Anyone else has to type the device's code. The code is kept encrypted on the device itself and never leaves it.\n- **As soon as you connect**, if you like: a switch next to the code opens the device by itself.\n- **Pairing works again when the code is right.** TouchDesk could go on trying an old port after Android accepted the code, and say \"The device does not answer\".\n- **Gets along with other apps that use Android's Wireless debugging.** After starting its extra power, TouchDesk used to turn Wireless debugging off again, which could cut off another app that was just using it. Now it leaves it on.\n- **The extra power comes back sooner** when another app makes Android's debugging start anew.\n\n**New in 1.32:**\n- **The AI helper just does what you ask.** Told to call, send or delete, it does it, without a \"Do this step?\" on the way.\n- **You choose when it asks**, next to the model's name or in Settings, AI helper. **Auto** (the usual): only before paying, or before something hard to undo that you did not ask for. **Manual**: before every action. **Bypass**: never.\n- **Surer taps by the AI on Android.** On a slow device a tap could turn into a long press.\n\n**New in 1.31:**\n- **Nothing covers the screen any more.** On an Android device that is being controlled, the purple strip at the top is gone. The moving icon and the notification still say who is connected.\n- **Only when an AI is at work** a see-through strip says which one and what it is about to do, and touches go through it to what is beneath. Cancel the AI from the notification.\n- **How good the connection is, live.** During a session a small mark shows the pictures a second (FPS) and a rating: Excellent, Good, Fair or Weak. Press it for the response time, the data passing now, what is lost on the way, the picture size and the path.\n- **Keep it on the picture.** A switch in the same card leaves the mark on the picture while the buttons are hidden.\n\n**New in 1.30:**\n- **The side menus stay open.** \"More\", \"Picture quality\" and the other menus of the side bar no longer close when the mouse moves towards them; a press on the picture closes them.\n- **When someone leaves, it shows at once.** The card, the notification and its moving icon go away as soon as the other side disconnects or closes the app. If the other side loses its internet, they go after about 15 seconds.\n- **A window left in the background lets go** after two minutes, and connects again by itself when you come back to it.\n- **The \"Connected now\" area is one small row.**\n- **Put files aside.** Minimize a folder or an open file, look at the screen, and press its small button to come back to the same place. Nothing is opened or downloaded again.\n- **More files open.** Text files of any kind are shown inside TouchDesk; other files open with the app your device has for them. Programs (APK, EXE) are only downloaded, never run.",
+    "publishedAt": "2026-12-27T00:12:54Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.35.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
