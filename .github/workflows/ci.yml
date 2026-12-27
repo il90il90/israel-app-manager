@@ -11,41 +11,51 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+# These jobs run on the owner's own computer. This repository is public, so a pull request from a
+# fork never runs here: the `if` on every job keeps it out. Keep it on any job added later.
 jobs:
   build:
-    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ${{ fromJSON('["self-hosted","Linux","wsl"]') }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: "17" }
       - uses: gradle/actions/setup-gradle@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with: { cache-disabled: true }
+      - name: Python environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          echo "$RUNNER_TEMP/py/bin" >> "$GITHUB_PATH"
       - name: Unit tests, lint and a debug build
         run: ./gradlew --no-daemon :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
       - name: Catalog tools compile
         run: python -m py_compile tools/catalog/*.py
       - name: Catalog builder on a real APK (aapt2, apksigner, icons)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
+          command -v rsvg-convert
           python -m pip install --quiet pytest pillow
           IAM_TEST_APK=app/build/outputs/apk/debug/app-debug.apk python -m pytest -q tests/catalog/test_build_integration.py
       - uses: actions/upload-artifact@v4
+        if: runner.environment == 'github-hosted'
         with:
           name: israel-app-manager-debug
           path: app/build/outputs/apk/debug/app-debug.apk
           retention-days: 7
 
   catalog-and-dashboard:
-    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ${{ fromJSON('["self-hosted","Linux","wsl"]') }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+      - name: Python environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          echo "$RUNNER_TEMP/py/bin" >> "$GITHUB_PATH"
       - name: Validate catalog/catalog.json
         run: node tools/catalog/validate_catalog.mjs catalog/catalog.json
       - name: Dashboard and schema unit tests
@@ -57,5 +67,5 @@ jobs:
       - name: Dashboard end-to-end test (mocked GitHub API)
         run: |
           npm install --no-save --no-package-lock playwright@1.49.1
-          npx playwright install --with-deps chromium
+          npx playwright install chromium
           node tests/dashboard-e2e/dashboard.e2e.mjs

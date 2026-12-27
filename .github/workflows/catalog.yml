@@ -46,7 +46,7 @@ concurrency:
 
 jobs:
   catalog:
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON('["self-hosted","Linux","wsl"]') }}
     timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
@@ -55,8 +55,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+      - name: Python environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          echo "$RUNNER_TEMP/py/bin" >> "$GITHUB_PATH"
 
       - name: Source
         id: src
@@ -77,8 +79,7 @@ jobs:
       - name: Tools
         if: steps.rollback.outcome == 'skipped'
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq librsvg2-bin
+          command -v rsvg-convert
           python -m pip install --quiet pillow
 
       - name: Fetch the published catalog
