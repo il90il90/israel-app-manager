@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-27T10:53:08Z",
+ "generatedAt": "2026-12-27T14:10:49Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.186",
-     "versionCode": 286,
+     "versionName": "3.10.187",
+     "versionCode": 287,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.186.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.186/onedial-3.10.186.apk",
+     "fileName": "onedial-3.10.187.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.187/onedial-3.10.187.apk",
      "size": 58854954,
-     "sha256": "d186fcd3bc7f759a6f3a90463fda47f1f11aec8476d0fda2eae2bcde068736a4",
-     "assetId": 951736919,
-     "assetUpdatedAt": "2026-12-27T10:51:47Z"
+     "sha256": "c3c5749390e01313f596f93cbd394f5b59e37049657ac63c9c069c62637df72c",
+     "assetId": 951843479,
+     "assetUpdatedAt": "2026-12-27T11:17:59Z"
     }
    ],
    "release": {
-    "tag": "v3.10.186",
-    "name": "OneDial 3.10.186",
-    "notes": "- Phone links: the right number, also when the dialer is already open\n\nPatched on top of 3.10.185. Same release key as 3.10.5.\n\n<!-- source: 83d7e457243aa2f5d4529daaad91d35b7cc4c8f8 -->",
-    "publishedAt": "2026-12-27T10:51:48Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.186"
+    "tag": "v3.10.187",
+    "name": "OneDial 3.10.187",
+    "notes": "- Call window: one moved aside comes back when the call ends, and its settings say when shared friends need Me\n- Dialer: stays open after a call placed from it\n\nPatched on top of 3.10.186. Same release key as 3.10.5.\n\n<!-- source: 27233648e12b275df779baee72093b2a95fb3ea5 -->",
+    "publishedAt": "2026-12-27T11:18:00Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.187"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
