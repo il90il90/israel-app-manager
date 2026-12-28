@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-27T22:50:54Z",
+ "generatedAt": "2026-12-28T10:26:40Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -123,26 +123,26 @@
       "armeabi-v7a"
      ],
      "packageName": "com.il90.touchless",
-     "versionName": "0.2.703",
-     "versionCode": 777,
+     "versionName": "0.2.704",
+     "versionCode": 778,
      "minSdk": 26,
      "targetSdk": 37,
      "tvCapable": true,
      "label": "Touchless",
-     "fileName": "touchless-0.2.703.apk",
-     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.703/touchless-0.2.703.apk",
-     "size": 41983762,
-     "sha256": "95fc409404a49f22f0d9b83b2d18dd1f5ddb8f193d9aa16b3f563d49202b6879",
-     "assetId": 954014793,
-     "assetUpdatedAt": "2026-12-27T19:25:48Z"
+     "fileName": "touchless-0.2.704.apk",
+     "url": "https://github.com/il90il90/touchless-releases/releases/download/v0.2.704/touchless-0.2.704.apk",
+     "size": 41984258,
+     "sha256": "3dd8cfc77db0591189991d098daaf7ca015f37c45848ffe5fd3c07aed235b40d",
+     "assetId": 957221970,
+     "assetUpdatedAt": "2026-12-28T08:34:24Z"
     }
    ],
    "release": {
-    "tag": "v0.2.703",
-    "name": "Touchless v0.2.703",
-    "notes": "# Touchless v0.2.703\n\n## Your own address: yourname.touchless.tools (#1237)\n\nChoose a name for your private cloud, and use one short address everywhere: `dana.touchless.tools` opens your web desktop,\nand `dana.touchless.tools/mcp` connects your AI apps.\n\n- Open **Settings › Cloud & Storage** and choose a name under **Choose your address**. If somebody already has it,\n  Touchless says so.\n- Your phones and your TV pick the address up by themselves.\n- Your `workers.dev` address keeps working, so nothing you connected before needs a change.\n- Setting up a new private cloud has one question less.",
-    "publishedAt": "2026-12-27T19:28:17Z",
-    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.703"
+    "tag": "v0.2.704",
+    "name": "Touchless v0.2.704",
+    "notes": "# Touchless v0.2.704\n\n## A clearer sign-in page (#1240)\n\nThe sign-in page of your web desktop now shows the Touchless logo, says in plain words what Touchless is, and links to\ntouchless.tools, Privacy and Terms.\n\n- Chrome once showed a phishing warning on a new `yourname.touchless.tools` address. The page now says clearly whose it\n  is, which should make a mistake like that less likely.\n- If Chrome still warns you on your own address, use **Let us know** on its warning page to report the mistake. Your\n  other addresses keep working meanwhile.\n- Signing in works as before.",
+    "publishedAt": "2026-12-28T08:36:46Z",
+    "url": "https://github.com/il90il90/touchless-releases/releases/tag/v0.2.704"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchless-8327713a.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.47.0",
-     "versionCode": 14700,
+     "versionName": "1.49.1",
+     "versionCode": 14901,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.47.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.47.0/TouchDesk-1.47.0.apk",
-     "size": 3712986,
-     "sha256": "1f5cb6ff491fe258b296410a95c45d17aee97e6ce7cf0334e41528aa445b48e8",
-     "assetId": 954075268,
-     "assetUpdatedAt": "2026-12-27T19:40:11Z"
+     "fileName": "TouchDesk-1.49.1.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.49.1/TouchDesk-1.49.1.apk",
+     "size": 3723866,
+     "sha256": "d94e31eee1ffbd4c6639ff8b24f5e5e93d1b72c7b873930477ce8df88fc50c60",
+     "assetId": 957344482,
+     "assetUpdatedAt": "2026-12-28T09:01:18Z"
     }
    ],
    "release": {
-    "tag": "v1.47.0",
-    "name": "TouchDesk 1.47.0",
-    "notes": "Safer connecting from a browser.\n\n- Connecting from a browser is off until you turn it on: Settings, Access, \"Connecting from a browser\". **After updating, turn it on for the devices you reach through touchdesk.app.** The Windows and Android apps connect as before.\n- In a browser, signing in with Google comes first. Typing an ID opens after it.\n- Five failed tries, with a warning after each, and the account waits 15 minutes.\n- An hour without touching anything signs a browser out and ends its connection. It says so two minutes before.\n- Signing out leaves nothing in the browser: no devices, no recent IDs, no keys.",
-    "publishedAt": "2026-12-27T19:40:42Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.47.0"
+    "tag": "v1.49.1",
+    "name": "TouchDesk 1.49.1",
+    "notes": "On a controlled TV, the name in the corner of who is connected is no longer cut off at the edge of the screen, and it stands beside Android's own sharing sign instead of over it.",
+    "publishedAt": "2026-12-28T09:01:35Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.49.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
