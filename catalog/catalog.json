@@ -459,6 +459,27 @@
       }
     },
     {
+      "id": "child-guardian",
+      "type": "custom",
+      "name": "Child Guardian",
+      "by": "Israel",
+      "categories": [
+        "tools"
+      ],
+      "tagline": {
+        "en": "A rear-seat reminder when your car disconnects",
+        "he": "שומר הילד מזכיר לבדוק את המושב האחורי בסיום הנסיעה"
+      },
+      "description": {
+        "en": "Select your car’s Bluetooth system. When your phone disconnects, a pop-up reminds you to check the back seats. Confirm with your fingerprint after checking. Supports Hebrew and English. This app does not detect children. Always check every seat, even if no reminder appears.",
+        "he": "שומר הילד מציג חלון תזכורת כשהטלפון מתנתק ממערכת ה־Bluetooth שבחרתם ברכב. אחרי שבודקים את המושבים, מאשרים בטביעת אצבע. הממשק זמין בעברית ובאנגלית. האפליקציה אינה מזהה ילדים ברכב. בדקו תמיד את כל המושבים, גם אם לא הופיעה תזכורת."
+      },
+      "release": {
+        "strategy": "direct-apk",
+        "url": "https://raw.githubusercontent.com/il90il90/israel-app-manager/09acb45952f18cfa139752a99ad75df53e5f968e/apps/child-guardian/ChildGuardian-1.0-17.apk"
+      }
+    },
+    {
       "id": "israel-app-manager",
       "type": "custom",
       "name": "Israel App Manager",
