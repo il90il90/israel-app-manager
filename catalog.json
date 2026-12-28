@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-28T10:26:40Z",
+ "generatedAt": "2026-12-28T19:36:44Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -508,26 +508,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.gallerywall",
-     "versionName": "3.3.3",
-     "versionCode": 181,
+     "versionName": "3.4.0",
+     "versionCode": 182,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Gallery Wall",
-     "fileName": "GalleryWall-3.3.3.apk",
-     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.3.3/GalleryWall-3.3.3.apk",
-     "size": 4269489,
-     "sha256": "eefe86c406ee6c80e8648d54d313e286b3d4ed0d1c928bcbaade85db77b63362",
-     "assetId": 929958284,
-     "assetUpdatedAt": "2026-12-23T19:20:21Z"
+     "fileName": "GalleryWall-3.4.0.apk",
+     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.4.0/GalleryWall-3.4.0.apk",
+     "size": 4454053,
+     "sha256": "2b48e37566737749ee0238345002017079356eead7747e748be0045e78f9ecd6",
+     "assetId": 960406395,
+     "assetUpdatedAt": "2026-12-28T19:19:33Z"
     }
    ],
    "release": {
-    "tag": "v3.3.3",
-    "name": "v3.3.3",
-    "notes": "## What's new\n\n**Safer picture search**\n\"Colorful\" now searches Openverse, with its filter for adult content always on.\n\n**Fixed**\n\"Photos\" search also works when no Pexels key is set.",
-    "publishedAt": "2026-12-23T19:20:22Z",
-    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.3.3"
+    "tag": "v3.4.0",
+    "name": "v3.4.0",
+    "notes": "## What's new\n\n**Logs**\nGallery Wall now keeps a log of what it did, so if it ever crashes you can see what led to it. Open it from Settings, from the message shown after a crash, or on a TV that is waiting to pair. You can also read a screen's logs from your phone, share them or copy them.\n\nThe log stays on your device and never takes more than 500 KB: the newest lines overwrite the oldest.",
+    "publishedAt": "2026-12-28T19:19:34Z",
+    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.4.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-gallerywall-2b8dab03.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.49.1",
-     "versionCode": 14901,
+     "versionName": "1.55.1",
+     "versionCode": 15501,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.49.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.49.1/TouchDesk-1.49.1.apk",
-     "size": 3723866,
-     "sha256": "d94e31eee1ffbd4c6639ff8b24f5e5e93d1b72c7b873930477ce8df88fc50c60",
-     "assetId": 957344482,
-     "assetUpdatedAt": "2026-12-28T09:01:18Z"
+     "fileName": "TouchDesk-1.55.1.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.55.1/TouchDesk-1.55.1.apk",
+     "size": 3736734,
+     "sha256": "6e87537344337818eaa77ada0de47a9117a609a17dc225c0443af4f7f261fad6",
+     "assetId": 960431237,
+     "assetUpdatedAt": "2026-12-28T19:24:39Z"
     }
    ],
    "release": {
-    "tag": "v1.49.1",
-    "name": "TouchDesk 1.49.1",
-    "notes": "On a controlled TV, the name in the corner of who is connected is no longer cut off at the edge of the screen, and it stands beside Android's own sharing sign instead of over it.",
-    "publishedAt": "2026-12-28T09:01:35Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.49.1"
+    "tag": "v1.55.1",
+    "name": "TouchDesk 1.55.1",
+    "notes": "- The first page is cleaner: the permanent password is now only in Settings, Access.",
+    "publishedAt": "2026-12-28T19:25:04Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.55.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
