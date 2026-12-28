@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-28T19:36:44Z",
+ "generatedAt": "2026-12-28T21:05:43Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.188",
-     "versionCode": 288,
+     "versionName": "3.10.189",
+     "versionCode": 289,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.188.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.188/onedial-3.10.188.apk",
+     "fileName": "onedial-3.10.189.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.189/onedial-3.10.189.apk",
      "size": 58859050,
-     "sha256": "e1ee8903e72b3cf302258d31bb639a8acd4f57c9a6eee1f48ea19679dba54917",
-     "assetId": 953069440,
-     "assetUpdatedAt": "2026-12-27T15:54:27Z"
+     "sha256": "0fdc15f43a967e50893936877c61d924af5d08b52a9edcca183d6ae55e496eb3",
+     "assetId": 960672070,
+     "assetUpdatedAt": "2026-12-28T20:18:17Z"
     }
    ],
    "release": {
-    "tag": "v3.10.188",
-    "name": "OneDial 3.10.188",
-    "notes": "- Call window: goes back to the person you are talking with when a second caller hangs up, also after the app was cleared from the recent apps\n\nPatched on top of 3.10.187. Same release key as 3.10.5.\n\n<!-- source: b960b1266a301695cd91eea0db28ee49cc19d0e2 -->",
-    "publishedAt": "2026-12-27T15:54:28Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.188"
+    "tag": "v3.10.189",
+    "name": "OneDial 3.10.189",
+    "notes": "- Call window: opening the call's transcript no longer makes every window disappear\n\nPatched on top of 3.10.188. Same release key as 3.10.5.\n\n<!-- source: 13b5357d16e7e512f5b599ae99a4c2955a0e9d6f -->",
+    "publishedAt": "2026-12-28T20:18:18Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.189"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.55.1",
-     "versionCode": 15501,
+     "versionName": "1.58.0",
+     "versionCode": 15800,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.55.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.55.1/TouchDesk-1.55.1.apk",
-     "size": 3736734,
-     "sha256": "6e87537344337818eaa77ada0de47a9117a609a17dc225c0443af4f7f261fad6",
-     "assetId": 960431237,
-     "assetUpdatedAt": "2026-12-28T19:24:39Z"
+     "fileName": "TouchDesk-1.58.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.58.0/TouchDesk-1.58.0.apk",
+     "size": 3745354,
+     "sha256": "f36ef60c058a66b8609ef7574b5b8ba32685eba890db06d6a85b64538e5ce007",
+     "assetId": 960845996,
+     "assetUpdatedAt": "2026-12-28T20:56:50Z"
     }
    ],
    "release": {
-    "tag": "v1.55.1",
-    "name": "TouchDesk 1.55.1",
-    "notes": "- The first page is cleaner: the permanent password is now only in Settings, Access.",
-    "publishedAt": "2026-12-28T19:25:04Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.55.1"
+    "tag": "v1.58.0",
+    "name": "TouchDesk 1.58.0",
+    "notes": "- Windows: connected to an Android device, the window takes the shape of its screen, so an upright phone no longer has wide black sides. It changes again when the phone turns or a panel opens, and a size you choose by hand is kept.",
+    "publishedAt": "2026-12-28T20:58:02Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.58.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
