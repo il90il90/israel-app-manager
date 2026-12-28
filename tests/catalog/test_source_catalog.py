@@ -1,5 +1,6 @@
 import json
 import os
+import re
 
 import pytest
 
@@ -121,9 +122,15 @@ def test_the_shipped_catalog_migrated_every_app():
     catalog = sc.load_catalog(text)
     ids = [a["id"] for a in catalog["apps"]]
     assert ids == ["touchless", "seretgram", "wallify", "trustapk", "onedial", "gallerywall", "watchiptv", "scoreup",
-                   "touchless-bridge", "screenawake", "touchkey", "touchdesk", "anyfile", "zoopli", "abc", "israel-tv", "israel-app-manager"]
+                   "touchless-bridge", "screenawake", "touchkey", "touchdesk", "anyfile", "zoopli", "abc", "israel-tv", "child-guardian",
+                   "israel-app-manager"]
     assert all(a["by"] == "Israel" for a in catalog["apps"])
-    assert all(a["release"]["strategy"] == "github-latest" for a in catalog["apps"])
+    # Every app follows its newest GitHub Release, except Child Guardian: a fixed APK, pinned to one commit of this repository.
+    direct = {a["id"]: a["release"] for a in catalog["apps"] if a["release"]["strategy"] != "github-latest"}
+    assert list(direct) == ["child-guardian"]
+    assert direct["child-guardian"]["strategy"] == "direct-apk"
+    assert re.fullmatch(r"https://raw\.githubusercontent\.com/il90il90/israel-app-manager/[0-9a-f]{40}/apps/child-guardian/[\w.-]+\.apk",
+                        direct["child-guardian"]["url"])
     assert [a["id"] for a in catalog["apps"] if a.get("self")] == ["israel-app-manager"]
     assert catalog["contact"]["telegram"] == "https://t.me/israelCohen"
     registry = {c["id"] for c in catalog["categories"]}
