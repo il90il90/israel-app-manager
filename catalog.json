@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-28T21:05:43Z",
+ "generatedAt": "2026-12-28T22:09:31Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.189",
-     "versionCode": 289,
+     "versionName": "3.10.190",
+     "versionCode": 290,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.189.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.189/onedial-3.10.189.apk",
-     "size": 58859050,
-     "sha256": "0fdc15f43a967e50893936877c61d924af5d08b52a9edcca183d6ae55e496eb3",
-     "assetId": 960672070,
-     "assetUpdatedAt": "2026-12-28T20:18:17Z"
+     "fileName": "onedial-3.10.190.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.190/onedial-3.10.190.apk",
+     "size": 58863146,
+     "sha256": "4a5ba2156fcd43311b4003cb63771095d3d699028b1803c71539b29afe682008",
+     "assetId": 961043442,
+     "assetUpdatedAt": "2026-12-28T21:41:46Z"
     }
    ],
    "release": {
-    "tag": "v3.10.189",
-    "name": "OneDial 3.10.189",
-    "notes": "- Call window: opening the call's transcript no longer makes every window disappear\n\nPatched on top of 3.10.188. Same release key as 3.10.5.\n\n<!-- source: 13b5357d16e7e512f5b599ae99a4c2955a0e9d6f -->",
-    "publishedAt": "2026-12-28T20:18:18Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.189"
+    "tag": "v3.10.190",
+    "name": "OneDial 3.10.190",
+    "notes": "- Contact page: a long press on a call shares it, and long recordings open at once\n- Contact page: the list of calls follows your finger, without freezing\n\nPatched on top of 3.10.189. Same release key as 3.10.5.\n\n<!-- source: 1482f090e49b99afd1a640d56e34d2bce691bd91 -->",
+    "publishedAt": "2026-12-28T21:41:47Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.190"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.58.0",
-     "versionCode": 15800,
+     "versionName": "1.60.0",
+     "versionCode": 16000,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.58.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.58.0/TouchDesk-1.58.0.apk",
-     "size": 3745354,
-     "sha256": "f36ef60c058a66b8609ef7574b5b8ba32685eba890db06d6a85b64538e5ce007",
-     "assetId": 960845996,
-     "assetUpdatedAt": "2026-12-28T20:56:50Z"
+     "fileName": "TouchDesk-1.60.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.60.0/TouchDesk-1.60.0.apk",
+     "size": 3749530,
+     "sha256": "faa03b58efc836c10c4cfcb7c1b2ab5fee295a0be53116c8cc3228f87aef9e85",
+     "assetId": 961074443,
+     "assetUpdatedAt": "2026-12-28T21:49:12Z"
     }
    ],
    "release": {
-    "tag": "v1.58.0",
-    "name": "TouchDesk 1.58.0",
-    "notes": "- Windows: connected to an Android device, the window takes the shape of its screen, so an upright phone no longer has wide black sides. It changes again when the phone turns or a panel opens, and a size you choose by hand is kept.",
-    "publishedAt": "2026-12-28T20:58:02Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.58.0"
+    "tag": "v1.60.0",
+    "name": "TouchDesk 1.60.0",
+    "notes": "- Portrait and Landscape now always turn the Android device, also when it lies flat on a table with automatic rotation on.\n- The button always shows how the device really stands, and no longer disappears.",
+    "publishedAt": "2026-12-28T21:49:33Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.60.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
@@ -1253,6 +1253,62 @@
    "accent": "#126EBA"
   },
   {
+   "id": "child-guardian",
+   "type": "custom",
+   "name": "Child Guardian",
+   "tagline": {
+    "en": "A rear-seat reminder when your car disconnects",
+    "he": "שומר הילד מזכיר לבדוק את המושב האחורי בסיום הנסיעה"
+   },
+   "description": {
+    "en": "Select your car’s Bluetooth system. When your phone disconnects, a pop-up reminds you to check the back seats. Confirm with your fingerprint after checking. Supports Hebrew and English. This app does not detect children. Always check every seat, even if no reminder appears.",
+    "he": "שומר הילד מציג חלון תזכורת כשהטלפון מתנתק ממערכת ה־Bluetooth שבחרתם ברכב. אחרי שבודקים את המושבים, מאשרים בטביעת אצבע. הממשק זמין בעברית ובאנגלית. האפליקציה אינה מזהה ילדים ברכב. בדקו תמיד את כל המושבים, גם אם לא הופיעה תזכורת."
+   },
+   "category": "tools",
+   "categories": [
+    "tools"
+   ],
+   "developer": "Israel",
+   "website": null,
+   "storeUrl": null,
+   "repoUrl": null,
+   "latestUrl": "https://raw.githubusercontent.com/il90il90/israel-app-manager/09acb45952f18cfa139752a99ad75df53e5f968e/apps/child-guardian/ChildGuardian-1.0-17.apk",
+   "source": null,
+   "featured": false,
+   "license": null,
+   "self": false,
+   "order": 16,
+   "screenshots": [],
+   "variants": [
+    {
+     "formFactor": "phone",
+     "abis": [],
+     "packageName": "com.touchless.studio.app684068",
+     "versionName": "1.0",
+     "versionCode": 17,
+     "minSdk": 26,
+     "targetSdk": 35,
+     "tvCapable": false,
+     "label": "Child Guardian",
+     "fileName": "ChildGuardian-1.0-17.apk",
+     "url": "https://raw.githubusercontent.com/il90il90/israel-app-manager/09acb45952f18cfa139752a99ad75df53e5f968e/apps/child-guardian/ChildGuardian-1.0-17.apk",
+     "size": 108731,
+     "sha256": "bbdf93fc5f18aa28cbcd42a5a41fb89d6f6cf1051f8d479db7026b36849c4c54",
+     "assetId": "url:\"e3091e26387f92edeb936e1db3db97a53445870ae26bf5fd4e7c9126f22310c1\"||108731"
+    }
+   ],
+   "release": {
+    "tag": "1.0",
+    "name": "1.0",
+    "notes": "",
+    "publishedAt": null,
+    "url": null
+   },
+   "iconStyle": "adaptive",
+   "icon": "icon-child-guardian-d6976b73.png",
+   "accent": "#076780"
+  },
+  {
    "id": "israel-app-manager",
    "type": "custom",
    "name": "Israel App Manager",
@@ -1281,7 +1337,7 @@
    "featured": false,
    "license": null,
    "self": true,
-   "order": 16,
+   "order": 17,
    "screenshots": [],
    "variants": [
     {
