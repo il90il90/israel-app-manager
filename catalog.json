@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-28T22:09:31Z",
+ "generatedAt": "2026-12-29T03:43:37Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.60.0",
-     "versionCode": 16000,
+     "versionName": "1.69.0",
+     "versionCode": 16900,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.60.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.60.0/TouchDesk-1.60.0.apk",
-     "size": 3749530,
-     "sha256": "faa03b58efc836c10c4cfcb7c1b2ab5fee295a0be53116c8cc3228f87aef9e85",
-     "assetId": 961074443,
-     "assetUpdatedAt": "2026-12-28T21:49:12Z"
+     "fileName": "TouchDesk-1.69.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.69.0/TouchDesk-1.69.0.apk",
+     "size": 3800514,
+     "sha256": "27f32252e3cd42bee17da06acd2304c1bc345c3cded8d5cc497652f8a7f60e11",
+     "assetId": 962569574,
+     "assetUpdatedAt": "2026-12-29T03:38:11Z"
     }
    ],
    "release": {
-    "tag": "v1.60.0",
-    "name": "TouchDesk 1.60.0",
-    "notes": "- Portrait and Landscape now always turn the Android device, also when it lies flat on a table with automatic rotation on.\n- The button always shows how the device really stands, and no longer disappears.",
-    "publishedAt": "2026-12-28T21:49:33Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.60.0"
+    "tag": "v1.69.0",
+    "name": "TouchDesk 1.69.0",
+    "notes": "**Devices are deleted from their own window**\n- Every device in the account now has one button: its details. \"Delete device\" is there, next to \"Pin to the top\", with a question before anything is deleted.\n- \"Always allowed devices\" is gone. Someone who is not signed in to your account waits for your approval every time. What was on that list no longer counts.\n- \"Device specs\" is gone from the settings. The details of the device you are on open from the \"This device\" card on the first screen.\n- The notice about wrong passwords looks the way it should again.\n\nTo let someone from another account in while nobody is there, set a permanent password: Settings, Access.",
+    "publishedAt": "2026-12-29T03:39:27Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.69.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
