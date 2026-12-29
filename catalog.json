@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-29T11:46:52Z",
+ "generatedAt": "2026-12-29T19:21:23Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.190",
-     "versionCode": 290,
+     "versionName": "3.10.191",
+     "versionCode": 291,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.190.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.190/onedial-3.10.190.apk",
+     "fileName": "onedial-3.10.191.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.191/onedial-3.10.191.apk",
      "size": 58863146,
-     "sha256": "4a5ba2156fcd43311b4003cb63771095d3d699028b1803c71539b29afe682008",
-     "assetId": 961043442,
-     "assetUpdatedAt": "2026-12-28T21:41:46Z"
+     "sha256": "ad47e26eae83cbbd8f52bb116ab2055fd33053a55cd30bce703355c0fffaafdc",
+     "assetId": 965959431,
+     "assetUpdatedAt": "2026-12-29T15:44:55Z"
     }
    ],
    "release": {
-    "tag": "v3.10.190",
-    "name": "OneDial 3.10.190",
-    "notes": "- Contact page: a long press on a call shares it, and long recordings open at once\n- Contact page: the list of calls follows your finger, without freezing\n\nPatched on top of 3.10.189. Same release key as 3.10.5.\n\n<!-- source: 1482f090e49b99afd1a640d56e34d2bce691bd91 -->",
-    "publishedAt": "2026-12-28T21:41:47Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.190"
+    "tag": "v3.10.191",
+    "name": "OneDial 3.10.191",
+    "notes": "- Call window: its seconds after the call pass with the screen off too\n\nPatched on top of 3.10.190. Same release key as 3.10.5.\n\n<!-- source: 7c1fa966ed11199f5ce72c4916e422f95b0b0f65 -->",
+    "publishedAt": "2026-12-29T15:44:56Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.191"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.71.1",
-     "versionCode": 17101,
+     "versionName": "1.73.0",
+     "versionCode": 17300,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.71.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.71.1/TouchDesk-1.71.1.apk",
-     "size": 3807922,
-     "sha256": "f3eee89707bc715e57d9cdce90d46bac760fcf5939c2a9182882a5fff6774353",
-     "assetId": 964401070,
-     "assetUpdatedAt": "2026-12-29T10:28:31Z"
+     "fileName": "TouchDesk-1.73.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.73.0/TouchDesk-1.73.0.apk",
+     "size": 3834862,
+     "sha256": "0c8d72b599ca9b60244752c4b139ea55af3da23c5332e110f8235b4e52a37575",
+     "assetId": 966943532,
+     "assetUpdatedAt": "2026-12-29T19:06:52Z"
     }
    ],
    "release": {
-    "tag": "v1.71.1",
-    "name": "TouchDesk 1.71.1",
-    "notes": "- **Back leaves the full screen.** On a phone that shows another Android device in full screen, one press on Back leaves it, and the buttons are there again. The connection goes on.\n- **The picture stays whole after a turn.** When an older Android device was busy, turning it could leave its picture squeezed into one side, with black beside it. That no longer happens.",
-    "publishedAt": "2026-12-29T10:29:22Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.71.1"
+    "tag": "v1.73.0",
+    "name": "TouchDesk 1.73.0",
+    "notes": "- **Always allow a device.** When somebody asks to connect, hold **Allow** for two seconds: the button fills up, a message at the bottom says the device is always allowed, and from then on it connects without a question. A short press still allows it once. Works on Android, Android TV (hold OK on the remote) and Windows.\n- **Take it back at any time** in Settings, Security, \"Always allowed devices\". A device you block is taken off that list too.\n- An always allowed device also connects without the permanent password. Browsers are always asked about.",
+    "publishedAt": "2026-12-29T19:07:35Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.73.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
