@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-30T07:50:01Z",
+ "generatedAt": "2026-12-30T15:42:48Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -508,26 +508,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.gallerywall",
-     "versionName": "3.4.0",
-     "versionCode": 182,
+     "versionName": "3.4.1",
+     "versionCode": 183,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Gallery Wall",
-     "fileName": "GalleryWall-3.4.0.apk",
-     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.4.0/GalleryWall-3.4.0.apk",
-     "size": 4454053,
-     "sha256": "2b48e37566737749ee0238345002017079356eead7747e748be0045e78f9ecd6",
-     "assetId": 960406395,
-     "assetUpdatedAt": "2026-12-28T19:19:33Z"
+     "fileName": "GalleryWall-3.4.1.apk",
+     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.4.1/GalleryWall-3.4.1.apk",
+     "size": 4457145,
+     "sha256": "66bd622b109959aa7190479f1a3e886987bcc611305cbcfdbbc138aa851daacf",
+     "assetId": 971540111,
+     "assetUpdatedAt": "2026-12-30T12:23:51Z"
     }
    ],
    "release": {
-    "tag": "v3.4.0",
-    "name": "v3.4.0",
-    "notes": "## What's new\n\n**Logs**\nGallery Wall now keeps a log of what it did, so if it ever crashes you can see what led to it. Open it from Settings, from the message shown after a crash, or on a TV that is waiting to pair. You can also read a screen's logs from your phone, share them or copy them.\n\nThe log stays on your device and never takes more than 500 KB: the newest lines overwrite the oldest.",
-    "publishedAt": "2026-12-28T19:19:34Z",
-    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.4.0"
+    "tag": "v3.4.1",
+    "name": "v3.4.1",
+    "notes": "## What's new\n\n**Clearer help when the phone can't reach the screen**\nGallery Wall used to say \"Lost the connection for a moment\" even when the phone had never reached the screen. After about 20 seconds without an answer it now tells you what is wrong:\n\n- The screen can't be reached: what to check, with a button that opens the Wi-Fi settings.\n- The screen is on but Gallery Wall isn't open there: open it, and the phone connects by itself.",
+    "publishedAt": "2026-12-30T12:23:52Z",
+    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.4.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-gallerywall-2b8dab03.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.75.1",
-     "versionCode": 17501,
+     "versionName": "1.80.2",
+     "versionCode": 18002,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.75.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.75.1/TouchDesk-1.75.1.apk",
-     "size": 3838758,
-     "sha256": "e55c803f9c855018d52730d26860bce32f3d18bdc479d8f28a71007954503267",
-     "assetId": 970026171,
-     "assetUpdatedAt": "2026-12-30T07:01:38Z"
+     "fileName": "TouchDesk-1.80.2.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.80.2/TouchDesk-1.80.2.apk",
+     "size": 3872134,
+     "sha256": "a92c4ce81b02ebb350c8831d319edba1859b3d70239dd2206bfe5bed4a8668cb",
+     "assetId": 972081343,
+     "assetUpdatedAt": "2026-12-30T14:13:59Z"
     }
    ],
    "release": {
-    "tag": "v1.75.1",
-    "name": "TouchDesk 1.75.1",
-    "notes": "- **Close closes at once.** It no longer asks a second time.\n- On a phone, Back with nothing left to step out of says “Press Back again to close the connection”; a second press closes it.",
-    "publishedAt": "2026-12-30T07:02:28Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.75.1"
+    "tag": "v1.80.2",
+    "name": "TouchDesk 1.80.2",
+    "notes": "- **You see what you are connecting to.** While it connects, TouchDesk shows the name of the device, with its ID under it.",
+    "publishedAt": "2026-12-30T14:14:48Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.80.2"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
@@ -1027,30 +1027,29 @@
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
-      "x86",
       "x86_64"
      ],
      "packageName": "com.touchless.studio.anyfile",
-     "versionName": "1.2",
-     "versionCode": 1014,
+     "versionName": "1.3",
+     "versionCode": 1018,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
      "label": "AnyFile",
-     "fileName": "anyfile-1.2.apk",
-     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v1.2-b1014/anyfile-1.2.apk",
-     "size": 22884790,
-     "sha256": "572e14da918fa5f6a81bc10832caf944b9d797038e3a7caa344565d96e4ffbd7",
-     "assetId": 951544001,
-     "assetUpdatedAt": "2026-12-27T10:07:06Z"
+     "fileName": "anyfile-1.3.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v1.3-b1018/anyfile-1.3.apk",
+     "size": 19945580,
+     "sha256": "5d5754d23781fb8b6ba5933899d07def5f2a5075184ec2a8dccd3aba21fc3cec",
+     "assetId": 971259555,
+     "assetUpdatedAt": "2026-12-30T11:24:40Z"
     }
    ],
    "release": {
-    "tag": "v1.2-b1014",
-    "name": "AnyFile 1.2",
-    "notes": "Redesigned document menus and tools with icons, remembered PDF page colors, and faster navigation in long files. Improved editing and signing tools.\n\nתפריטי המסמכים והכלים עוצבו מחדש עם סמלים, צבעי הדף ב-PDF נשמרים, והמעבר בקבצים ארוכים מהיר יותר. כלי העריכה והחתימה שופרו.",
-    "publishedAt": "2026-12-27T10:07:08Z",
-    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v1.2-b1014"
+    "tag": "v1.3-b1018",
+    "name": "AnyFile 1.3",
+    "notes": "AnyFile 1.3 • חתימה ועריכה במסך מלא\nסרגל כלים עם אייקונים וחיצים למעבר בין עמודים. אפשר לצייר חתימה, לשמור אותה במכשיר לשימוש חוזר, להזיז ולשנות גודל. שמירה ושיתוף יוצרים עותק בהורדות בלי לשנות את המקור. עמודי ה-PDF בעותק נשמרים כתמונות.\n\nFull-screen editing, page arrows, reusable signatures with preview and precise position and size controls. Save or share a flattened copy without changing the original.",
+    "publishedAt": "2026-12-30T11:24:42Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v1.3-b1018"
    },
    "iconStyle": "adaptive",
    "icon": "icon-anyfile-037d9bed.png",
