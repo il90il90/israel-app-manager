@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-30T15:42:48Z",
+ "generatedAt": "2026-12-30T18:29:00Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.80.2",
-     "versionCode": 18002,
+     "versionName": "1.81.1",
+     "versionCode": 18101,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.80.2.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.80.2/TouchDesk-1.80.2.apk",
-     "size": 3872134,
-     "sha256": "a92c4ce81b02ebb350c8831d319edba1859b3d70239dd2206bfe5bed4a8668cb",
-     "assetId": 972081343,
-     "assetUpdatedAt": "2026-12-30T14:13:59Z"
+     "fileName": "TouchDesk-1.81.1.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.81.1/TouchDesk-1.81.1.apk",
+     "size": 3874858,
+     "sha256": "0556642e94be68134b6e06c81597d2ba40b03bb8195bc64a3c9ca89fab26e680",
+     "assetId": 972833793,
+     "assetUpdatedAt": "2026-12-30T16:43:19Z"
     }
    ],
    "release": {
-    "tag": "v1.80.2",
-    "name": "TouchDesk 1.80.2",
-    "notes": "- **You see what you are connecting to.** While it connects, TouchDesk shows the name of the device, with its ID under it.",
-    "publishedAt": "2026-12-30T14:14:48Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.80.2"
+    "tag": "v1.81.1",
+    "name": "TouchDesk 1.81.1",
+    "notes": "- **Cleaner cards.** The pin is no longer on every device: pin one from its details, or with a long press on a phone.\n- **Files, AI and USB under every device.** Your own, pinned and recent ones alike: Files and AI under all of them, USB under every Windows computer. Where a device is off, they are faint.\n- **USB from a phone, a television or the browser** shows what is plugged into the computer. Using a device takes TouchDesk on a Windows computer.",
+    "publishedAt": "2026-12-30T16:44:18Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.81.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
@@ -1348,29 +1348,29 @@
       "x86_64"
      ],
      "packageName": "com.il90.appmanager",
-     "versionName": "1.2.0",
-     "versionCode": 10200,
+     "versionName": "1.2.1",
+     "versionCode": 10201,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Israel App Manager",
-     "fileName": "israel-app-manager-1.2.0.apk",
-     "url": "https://github.com/il90il90/israel-app-manager/releases/download/v1.2.0/israel-app-manager-1.2.0.apk",
-     "size": 2377461,
-     "sha256": "752d7267a43efba8935c0bc9b3cee1b65bdef203479fffe30b5cb3648f7438af",
-     "assetId": 788297857,
-     "assetUpdatedAt": "2026-11-24T18:10:45Z"
+     "fileName": "israel-app-manager-1.2.1.apk",
+     "url": "https://github.com/il90il90/israel-app-manager/releases/download/v1.2.1/israel-app-manager-1.2.1.apk",
+     "size": 2377601,
+     "sha256": "4a2098251fc6d55e4cc15f41c7a2f72e9ba377d390999691622cb6214eaada16",
+     "assetId": 973357443,
+     "assetUpdatedAt": "2026-12-30T18:27:25Z"
     }
    ],
    "release": {
-    "tag": "v1.2.0",
-    "name": "Israel App Manager 1.2.0",
-    "notes": "- **Android TV, tablets and every other device.** The manager now appears in the Android TV / Google TV launcher and works fully with the remote. A clear frame shows where you are. It starts on the first app and returns to the app you opened, and a long page scrolls to its end. A Refresh button replaces pull-to-refresh, and the edges stay inside the TV's safe area. Keyboards and D-pads work the same way on phones, tablets and Chromebooks.\n- **Any app on any device.** An app with no build for your kind of device now installs anyway, using the build made for another one: phone apps on a TV, TV apps on a phone or tablet. Its page says what it was made for. Watch apps are still offered only to watches.\n- **Fewer permissions.** The manager no longer asks to see every app on the device, only the apps you can open. Its code is easy to inspect, so Google Play Protect has less reason to warn about it.\n- Fixed: on an app's page, a remote or keyboard could not move from the Back button down into the page.\n- **The list of apps updates without a new version of the manager.** The catalog is now published separately from the app, checked before it is used, and the last good copy is kept for when you are offline. If a newer catalog needs a newer manager, the app says so and keeps showing the list it can read.\n- **Categories and screenshots.** An app can be in several categories, category names come from the catalog, and apps can show screenshots on their page.",
-    "publishedAt": "2026-11-24T18:10:46Z",
-    "url": "https://github.com/il90il90/israel-app-manager/releases/tag/v1.2.0"
+    "tag": "v1.2.1",
+    "name": "Israel App Manager 1.2.1",
+    "notes": "- **Apps from Google Play are left to Google Play.** The manager no longer offers an update, or sends a notification about one, for an app that was installed from Google Play. It says \"Updates through Google Play\" instead. Apps installed any other way keep getting updates here as before.",
+    "publishedAt": "2026-12-30T18:27:26Z",
+    "url": "https://github.com/il90il90/israel-app-manager/releases/tag/v1.2.1"
    },
    "iconStyle": "adaptive",
-   "icon": "icon-israel-app-manager-233b79c0.png",
+   "icon": "icon-israel-app-manager-8dd2d917.png",
    "accent": "#5C71F0"
   }
  ]
