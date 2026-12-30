@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-30T18:52:20Z",
+ "generatedAt": "2026-12-30T21:42:47Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -508,26 +508,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.gallerywall",
-     "versionName": "3.4.1",
-     "versionCode": 183,
+     "versionName": "3.5.0",
+     "versionCode": 184,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Gallery Wall",
-     "fileName": "GalleryWall-3.4.1.apk",
-     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.4.1/GalleryWall-3.4.1.apk",
-     "size": 4457145,
-     "sha256": "66bd622b109959aa7190479f1a3e886987bcc611305cbcfdbbc138aa851daacf",
-     "assetId": 971540111,
-     "assetUpdatedAt": "2026-12-30T12:23:51Z"
+     "fileName": "GalleryWall-3.5.0.apk",
+     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.5.0/GalleryWall-3.5.0.apk",
+     "size": 4457141,
+     "sha256": "ecbdadbd6ec67458371389a093e0664def20e9ea7baec7d95202a6b586ce43aa",
+     "assetId": 973536536,
+     "assetUpdatedAt": "2026-12-30T19:06:31Z"
     }
    ],
    "release": {
-    "tag": "v3.4.1",
-    "name": "v3.4.1",
-    "notes": "## What's new\n\n**Clearer help when the phone can't reach the screen**\nGallery Wall used to say \"Lost the connection for a moment\" even when the phone had never reached the screen. After about 20 seconds without an answer it now tells you what is wrong:\n\n- The screen can't be reached: what to check, with a button that opens the Wi-Fi settings.\n- The screen is on but Gallery Wall isn't open there: open it, and the phone connects by itself.",
-    "publishedAt": "2026-12-30T12:23:52Z",
-    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.4.1"
+    "tag": "v3.5.0",
+    "name": "v3.5.0",
+    "notes": "## What's new\n\nNothing changes in this version of the app: everything stays open and free here, as before.\n\nThe Google Play edition of Gallery Wall now offers a one-time purchase that opens the phone remote. Showing pictures on a TV or tablet stays free there.",
+    "publishedAt": "2026-12-30T19:06:32Z",
+    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.5.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-gallerywall-2b8dab03.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.81.1",
-     "versionCode": 18101,
+     "versionName": "1.85.0",
+     "versionCode": 18500,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.81.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.81.1/TouchDesk-1.81.1.apk",
-     "size": 3874858,
-     "sha256": "0556642e94be68134b6e06c81597d2ba40b03bb8195bc64a3c9ca89fab26e680",
-     "assetId": 972833793,
-     "assetUpdatedAt": "2026-12-30T16:43:19Z"
+     "fileName": "TouchDesk-1.85.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.85.0/TouchDesk-1.85.0.apk",
+     "size": 10145077,
+     "sha256": "b430b267d6969f206dbd19407956281c258ae5711ddc1ddc1d4e024a06731283",
+     "assetId": 974219879,
+     "assetUpdatedAt": "2026-12-30T21:38:03Z"
     }
    ],
    "release": {
-    "tag": "v1.81.1",
-    "name": "TouchDesk 1.81.1",
-    "notes": "- **Cleaner cards.** The pin is no longer on every device: pin one from its details, or with a long press on a phone.\n- **Files, AI and USB under every device.** Your own, pinned and recent ones alike: Files and AI under all of them, USB under every Windows computer. Where a device is off, they are faint.\n- **USB from a phone, a television or the browser** shows what is plugged into the computer. Using a device takes TouchDesk on a Windows computer.",
-    "publishedAt": "2026-12-30T16:44:18Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.81.1"
+    "tag": "v1.85.0",
+    "name": "TouchDesk 1.85.0",
+    "notes": "- **USB drives of a computer, on your phone.** Press \"USB\" under a computer of yours, then \"Open\" next to a USB stick or an external disk: its files open on the phone, to see, download and add to. The drive stays plugged into its computer, and nothing has to be installed. It works from a browser too.\n- A drive with several parts shows a button for each one.\n- Update both the computer the drive is plugged into and the phone.",
+    "publishedAt": "2026-12-30T21:39:04Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.85.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
