@@ -96,6 +96,7 @@ import com.il90.appmanager.ui.components.Pill
 import com.il90.appmanager.ui.components.TelegramButton
 import com.il90.appmanager.ui.components.categoriesLabel
 import com.il90.appmanager.ui.components.failureMessage
+import com.il90.appmanager.ui.components.GooglePlayButton
 import com.il90.appmanager.ui.components.focusRing
 import com.il90.appmanager.ui.components.formFactorLabel
 import com.il90.appmanager.ui.components.initialFocus
@@ -314,6 +315,9 @@ private fun ActionArea(
             }
             else -> NotInstallableActions(row, onDownloadVariant, onOpenUrl)
         }
+        row.app.storeUrl?.let { store ->
+            GooglePlayButton(onClick = { onOpenUrl(store) }, height = 52.dp, modifier = Modifier.fillMaxWidth())
+        }
     }
 }
 
@@ -339,26 +343,16 @@ private fun NotInstallableActions(row: AppRow, onDownloadVariant: (Variant) -> U
         }
         return
     }
-    val store = row.app.storeUrl
     val site = row.app.website
-    if (store != null) {
-        Button(onClick = { onOpenUrl(store) }, modifier = big) {
-            Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(18.dp))
-            Spacer(Modifier.width(8.dp))
-            Text(stringResource(R.string.action_get_on_play))
-        }
-    }
     if (site != null) {
-        val content: @Composable RowScope.() -> Unit = {
+        Button(onClick = { onOpenUrl(site) }, modifier = big) {
             Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(18.dp))
             Spacer(Modifier.width(8.dp))
             Text(stringResource(R.string.action_visit_website))
         }
-        if (store == null) Button(onClick = { onOpenUrl(site) }, modifier = big, content = content)
-        else FilledTonalButton(onClick = { onOpenUrl(site) }, modifier = big, content = content)
     }
     val repo = row.app.repoUrl
-    if (store == null && site == null && repo != null) {
+    if (row.app.storeUrl == null && site == null && repo != null) {
         FilledTonalButton(onClick = { onOpenUrl(repo) }, modifier = big) {
             Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(18.dp))
             Spacer(Modifier.width(8.dp))
@@ -411,7 +405,6 @@ private fun LicenseCard(license: License, onOpenUrl: (String) -> Unit) {
 private fun QuickLinks(row: AppRow, onOpenUrl: (String) -> Unit) {
     val links = listOfNotNull(
         row.app.website?.let { stringResource(R.string.action_website) to it },
-        row.app.storeUrl?.let { stringResource(R.string.action_google_play) to it },
         row.app.release?.url?.let { stringResource(R.string.action_releases) to it }
             ?: row.app.repoUrl?.let { stringResource(R.string.action_github) to it },
     )

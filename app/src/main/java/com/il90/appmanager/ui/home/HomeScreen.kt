@@ -113,6 +113,7 @@ import com.il90.appmanager.ui.components.Pill
 import com.il90.appmanager.ui.components.categoryLabel
 import com.il90.appmanager.ui.components.LicenseTag
 import com.il90.appmanager.ui.components.LocalDevice
+import com.il90.appmanager.ui.components.GooglePlayButton
 import com.il90.appmanager.ui.components.focusRing
 import com.il90.appmanager.ui.components.initialFocus
 import com.il90.appmanager.ui.components.failureMessage
@@ -413,12 +414,16 @@ fun AppCard(
                 } else {
                     StatusLine(row)
                 }
+                row.app.storeUrl?.let { store ->
+                    Spacer(Modifier.height(8.dp))
+                    GooglePlayButton(onClick = { onOpenUrl(store) }, height = 36.dp)
+                }
             }
             Spacer(Modifier.width(8.dp))
             if (row.status == AppStatus.UNAVAILABLE && row.task == null) {
-                // Not installable here: offer the APK made for another device, else the app's page.
+                // Not installable here: offer the APK made for another device, else the app's website.
                 val other = row.otherVariants.firstOrNull()
-                val link = row.app.storeUrl ?: row.app.website
+                val link = row.app.website
                 val size = Modifier.focusRing(RoundedCornerShape(50)).height(40.dp).defaultMinSize(minWidth = 76.dp)
                 when {
                     other != null -> FilledTonalButton(onClick = { onDownload(other) }, modifier = size, contentPadding = PaddingValues(horizontal = 14.dp)) {

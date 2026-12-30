@@ -34,6 +34,19 @@ class CatalogValidatorTest {
     """.trimIndent()
 
     @Test
+    fun `the store page is kept only when it is a safe link, and only for the app that has one`() {
+        val play = "https://play.google.com/store/apps/details?id=p.a"
+        val apps = CatalogValidator.parse(
+            """{"schemaVersion": 2, "apps": [
+                 {"id": "a", "name": "A", "storeUrl": "$play"},
+                 {"id": "b", "name": "B", "storeUrl": "http://play.google.com/store/apps/details?id=p.b"},
+                 {"id": "c", "name": "C"}
+               ]}"""
+        ).apps
+        assertEquals(listOf(play, null, null), apps.map { it.storeUrl })
+    }
+
+    @Test
     fun `bad apps and unsafe links are dropped, the rest stays`() {
         val catalog = CatalogValidator.parse(v2)
         assertEquals(2, catalog.version)

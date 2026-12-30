@@ -12,9 +12,12 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -33,6 +36,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.il90.appmanager.R
 import com.il90.appmanager.install.TaskState
@@ -106,5 +110,18 @@ fun ActionButton(row: AppRow, onClick: () -> Unit, modifier: Modifier = Modifier
             ) { Text(stringResource(R.string.action_retry), maxLines = 1) }
             else -> Box(Modifier.size(1.dp))
         }
+    }
+}
+
+/** Opens the app's public page on Google Play. Shown wherever the catalog has one (`storeUrl`). */
+@Composable
+fun GooglePlayButton(onClick: () -> Unit, height: Dp, modifier: Modifier = Modifier) {
+    OutlinedButton(
+        onClick, modifier.focusRing(RoundedCornerShape(50)).height(height),
+        contentPadding = PaddingValues(horizontal = 14.dp),
+    ) {
+        Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(16.dp))
+        Spacer(Modifier.width(6.dp))
+        Text(stringResource(R.string.action_google_play), maxLines = 1)
     }
 }

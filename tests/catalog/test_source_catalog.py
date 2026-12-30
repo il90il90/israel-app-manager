@@ -138,6 +138,16 @@ def test_the_shipped_catalog_migrated_every_app():
     assert all(set(a["categories"]) <= registry for a in catalog["apps"])
 
 
+def test_google_play_links_of_the_shipped_catalog():
+    # Only apps whose public Google Play page really opens have a link, and it reaches the published catalog.
+    catalog = sc.load_catalog(open(os.path.join(ROOT, "catalog", "catalog.json"), encoding="utf-8").read())
+    links = {a["id"]: a["storeUrl"] for a in catalog["apps"] if "storeUrl" in a}
+    assert links == {"watchiptv": "https://play.google.com/store/apps/details?id=com.il90.watchiptv"}
+    for app in catalog["apps"]:
+        if app["type"] == "custom":
+            assert sc.plan_app(app, catalog)["storeUrl"] == links.get(app["id"])
+
+
 def test_json_schemas_accept_the_shipped_catalog_and_the_example():
     jsonschema = pytest.importorskip("jsonschema")
     load = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))

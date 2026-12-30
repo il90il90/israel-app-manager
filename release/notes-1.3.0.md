@@ -1,0 +1,1 @@
+- **A Google Play button.** An app that has a public page on Google Play now has a button to it, on its card in the list and on its own page. WatchIPTV is the first one.
