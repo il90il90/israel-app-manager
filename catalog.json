@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-30T18:29:00Z",
+ "generatedAt": "2026-12-30T18:52:20Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -551,7 +551,7 @@
    ],
    "developer": "Israel",
    "website": null,
-   "storeUrl": null,
+   "storeUrl": "https://play.google.com/store/apps/details?id=com.il90.watchiptv",
    "repoUrl": "https://github.com/il90il90/WatchIPTV-releases",
    "latestUrl": "https://github.com/il90il90/WatchIPTV-releases/releases/latest",
    "source": {
@@ -1348,26 +1348,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.appmanager",
-     "versionName": "1.2.1",
-     "versionCode": 10201,
+     "versionName": "1.3.0",
+     "versionCode": 10300,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Israel App Manager",
-     "fileName": "israel-app-manager-1.2.1.apk",
-     "url": "https://github.com/il90il90/israel-app-manager/releases/download/v1.2.1/israel-app-manager-1.2.1.apk",
-     "size": 2377601,
-     "sha256": "4a2098251fc6d55e4cc15f41c7a2f72e9ba377d390999691622cb6214eaada16",
-     "assetId": 973357443,
-     "assetUpdatedAt": "2026-12-30T18:27:25Z"
+     "fileName": "israel-app-manager-1.3.0.apk",
+     "url": "https://github.com/il90il90/israel-app-manager/releases/download/v1.3.0/israel-app-manager-1.3.0.apk",
+     "size": 2377469,
+     "sha256": "e3197ba1c6a1f514ca51281c54aa48292a25f3972eb67010e9b5a6c180651629",
+     "assetId": 973465190,
+     "assetUpdatedAt": "2026-12-30T18:51:00Z"
     }
    ],
    "release": {
-    "tag": "v1.2.1",
-    "name": "Israel App Manager 1.2.1",
-    "notes": "- **Apps from Google Play are left to Google Play.** The manager no longer offers an update, or sends a notification about one, for an app that was installed from Google Play. It says \"Updates through Google Play\" instead. Apps installed any other way keep getting updates here as before.",
-    "publishedAt": "2026-12-30T18:27:26Z",
-    "url": "https://github.com/il90il90/israel-app-manager/releases/tag/v1.2.1"
+    "tag": "v1.3.0",
+    "name": "Israel App Manager 1.3.0",
+    "notes": "- **A Google Play button.** An app that has a public page on Google Play now has a button to it, on its card in the list and on its own page. WatchIPTV is the first one.",
+    "publishedAt": "2026-12-30T18:51:03Z",
+    "url": "https://github.com/il90il90/israel-app-manager/releases/tag/v1.3.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-israel-app-manager-8dd2d917.png",
