@@ -64,6 +64,7 @@
     <string name="state_watch_only">Wear OS</string>
     <string name="state_incompatible">Not compatible</string>
     <string name="state_installed_version">Installed %1$s</string>
+    <string name="updates_from_play">Updates through Google Play</string>
     <string name="state_update_from_to">%1$s → %2$s</string>
 
     <string name="filter_all">All</string>

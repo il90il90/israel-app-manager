@@ -9,10 +9,21 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import com.il90.appmanager.App
+import com.il90.appmanager.data.CatalogApp
 import com.il90.appmanager.data.Compatibility
-import com.il90.appmanager.data.isNewerThan
+import com.il90.appmanager.data.InstalledInfo
+import com.il90.appmanager.data.Variant
+import com.il90.appmanager.data.isUpdateFor
 import com.il90.appmanager.data.pickVariant
 import java.util.concurrent.TimeUnit
+
+/** The apps the notification is about: installed here, and with an update to offer. */
+fun updatesToNotify(
+    candidates: List<Pair<CatalogApp, Variant>>,
+    installed: Map<String, InstalledInfo>,
+): List<Pair<CatalogApp, Variant>> = candidates.filter { (_, variant) ->
+    installed[variant.packageName]?.let { variant.isUpdateFor(it) } == true
+}
 
 /** Looks for new versions in the background and tells the user once per set of updates. */
 class UpdateCheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
@@ -27,10 +38,7 @@ class UpdateCheckWorker(context: Context, params: WorkerParameters) : CoroutineW
             (pickVariant(entry, app.device) as? Compatibility.Ok)?.let { entry to it.variant }
         }
         val installed = app.installed.snapshot(candidates.map { it.second.packageName }.toSet())
-        val updates = candidates.filter { (_, variant) ->
-            val have = installed[variant.packageName] ?: return@filter false
-            variant.isNewerThan(have)
-        }
+        val updates = updatesToNotify(candidates, installed)
         val signature = updates.joinToString(",") { (_, v) -> "${v.packageName}:${if (v.live) v.versionName else v.versionCode.toString()}" }
         if (updates.isEmpty()) {
             app.notifier.cancelUpdates()

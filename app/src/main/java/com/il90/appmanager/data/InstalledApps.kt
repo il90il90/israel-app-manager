@@ -19,7 +19,12 @@ data class InstalledInfo(
     val versionName: String,
     val versionCode: Long,
     val installer: String?,
-)
+) {
+    /** Google Play installed this copy, so Google Play updates it. */
+    val fromGooglePlay: Boolean get() = installer == GOOGLE_PLAY
+}
+
+private const val GOOGLE_PLAY = "com.android.vending"
 
 /** Tracks which catalog packages are installed, and keeps up with installs and removals. */
 class InstalledApps(private val context: Context, private val scope: CoroutineScope) {

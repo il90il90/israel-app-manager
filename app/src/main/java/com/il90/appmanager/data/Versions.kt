@@ -23,5 +23,12 @@ fun compareVersionNames(a: String, b: String): Int {
 fun Variant.isNewerThan(have: InstalledInfo): Boolean =
     if (live) compareVersionNames(versionName, have.versionName) > 0 else versionCode > have.versionCode
 
+/**
+ * Should this file be offered as an update to the installed copy? Everything that offers updates
+ * (the list, the app's page, the notification) asks here. A copy from Google Play is left to
+ * Google Play, however new this file is.
+ */
+fun Variant.isUpdateFor(have: InstalledInfo): Boolean = !have.fromGooglePlay && isNewerThan(have)
+
 fun Variant.isOlderThan(have: InstalledInfo): Boolean =
     if (live) compareVersionNames(versionName, have.versionName) < 0 else versionCode < have.versionCode
