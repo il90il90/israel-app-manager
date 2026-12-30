@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-29T19:21:23Z",
+ "generatedAt": "2026-12-30T00:54:50Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.191",
-     "versionCode": 291,
+     "versionName": "3.10.192",
+     "versionCode": 292,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.191.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.191/onedial-3.10.191.apk",
-     "size": 58863146,
-     "sha256": "ad47e26eae83cbbd8f52bb116ab2055fd33053a55cd30bce703355c0fffaafdc",
-     "assetId": 965959431,
-     "assetUpdatedAt": "2026-12-29T15:44:55Z"
+     "fileName": "onedial-3.10.192.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.192/onedial-3.10.192.apk",
+     "size": 58871338,
+     "sha256": "2acfee4e8fcdd92c4c72598b4c913fb0f501ba9ab73307cbecdf15278e316363",
+     "assetId": 967864638,
+     "assetUpdatedAt": "2026-12-29T22:27:12Z"
     }
    ],
    "release": {
-    "tag": "v3.10.191",
-    "name": "OneDial 3.10.191",
-    "notes": "- Call window: its seconds after the call pass with the screen off too\n\nPatched on top of 3.10.190. Same release key as 3.10.5.\n\n<!-- source: 7c1fa966ed11199f5ce72c4916e422f95b0b0f65 -->",
-    "publishedAt": "2026-12-29T15:44:56Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.191"
+    "tag": "v3.10.192",
+    "name": "OneDial 3.10.192",
+    "notes": "- Call recording: a call stays one recording when the app is cleared during it\n\nPatched on top of 3.10.191. Same release key as 3.10.5.\n\n<!-- source: e224739e1a9262c3b3160120872e98edfb257c74 -->",
+    "publishedAt": "2026-12-29T22:27:13Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.192"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.73.0",
-     "versionCode": 17300,
+     "versionName": "1.75.0",
+     "versionCode": 17500,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.73.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.73.0/TouchDesk-1.73.0.apk",
-     "size": 3834862,
-     "sha256": "0c8d72b599ca9b60244752c4b139ea55af3da23c5332e110f8235b4e52a37575",
-     "assetId": 966943532,
-     "assetUpdatedAt": "2026-12-29T19:06:52Z"
+     "fileName": "TouchDesk-1.75.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.75.0/TouchDesk-1.75.0.apk",
+     "size": 3838818,
+     "sha256": "30e637422a5a60c7be5286822a4ed572682c44c6397f981f995f46ab40e3543e",
+     "assetId": 968393195,
+     "assetUpdatedAt": "2026-12-30T00:29:20Z"
     }
    ],
    "release": {
-    "tag": "v1.73.0",
-    "name": "TouchDesk 1.73.0",
-    "notes": "- **Always allow a device.** When somebody asks to connect, hold **Allow** for two seconds: the button fills up, a message at the bottom says the device is always allowed, and from then on it connects without a question. A short press still allows it once. Works on Android, Android TV (hold OK on the remote) and Windows.\n- **Take it back at any time** in Settings, Security, \"Always allowed devices\". A device you block is taken off that list too.\n- An always allowed device also connects without the permanent password. Browsers are always asked about.",
-    "publishedAt": "2026-12-29T19:07:35Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.73.0"
+    "tag": "v1.75.0",
+    "name": "TouchDesk 1.75.0",
+    "notes": "- **Unlock is always there** while the other device is locked. Closing the note leaves a small Unlock button, and it is in the menu too.\n- **Save the code once, then one press.** The note says when a code is saved. A computer that cannot be unlocked yet now shows what to turn on, step by step.\n- **Windows is asked whether it is locked**, so the lock is noticed also when Windows did not announce it.\n- Clearer words about working remotely.",
+    "publishedAt": "2026-12-30T00:30:11Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.75.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
