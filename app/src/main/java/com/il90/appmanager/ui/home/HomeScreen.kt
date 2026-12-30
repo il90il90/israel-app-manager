@@ -465,8 +465,11 @@ fun StatusLine(row: AppRow, modifier: Modifier = Modifier) {
                 AppStatus.UP_TO_DATE -> {
                     Icon(Icons.Rounded.CheckCircle, null, Modifier.size(14.dp), tint = MaterialTheme.colorScheme.tertiary)
                     Text(
-                        stringResource(R.string.state_installed_version, ltr(row.installed?.versionName.orEmpty())),
-                        style = small, color = MaterialTheme.colorScheme.tertiary, maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        dotJoin(
+                            stringResource(R.string.state_installed_version, ltr(row.installed?.versionName.orEmpty())),
+                            if (row.installed?.fromGooglePlay == true) stringResource(R.string.updates_from_play) else null,
+                        ),
+                        style = small, color = MaterialTheme.colorScheme.tertiary, maxLines = 2, overflow = TextOverflow.Ellipsis,
                     )
                 }
                 AppStatus.NOT_INSTALLED -> Text(

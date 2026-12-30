@@ -1,0 +1,1 @@
+- **Apps from Google Play are left to Google Play.** The manager no longer offers an update, or sends a notification about one, for an app that was installed from Google Play. It says "Updates through Google Play" instead. Apps installed any other way keep getting updates here as before.

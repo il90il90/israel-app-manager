@@ -15,7 +15,7 @@ import com.il90.appmanager.data.ThemeMode
 import com.il90.appmanager.data.UserSettings
 import com.il90.appmanager.data.Variant
 import com.il90.appmanager.data.iconUrl
-import com.il90.appmanager.data.isNewerThan
+import com.il90.appmanager.data.isUpdateFor
 import com.il90.appmanager.data.pickVariant
 import com.il90.appmanager.install.InstallEvent
 import com.il90.appmanager.install.Task
@@ -28,6 +28,14 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 enum class AppStatus { NOT_INSTALLED, UP_TO_DATE, UPDATE_AVAILABLE, UNAVAILABLE }
+
+/** @param variant the build for this device, @param have the copy installed on it. */
+fun appStatus(variant: Variant?, have: InstalledInfo?): AppStatus = when {
+    variant == null -> AppStatus.UNAVAILABLE
+    have == null -> AppStatus.NOT_INSTALLED
+    variant.isUpdateFor(have) -> AppStatus.UPDATE_AVAILABLE
+    else -> AppStatus.UP_TO_DATE
+}
 
 enum class Filter { ALL, INSTALLED, UPDATES }
 
@@ -98,12 +106,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
                 isSelf && variant.packageName == ownPackage -> InstalledInfo(BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE.toLong(), null)
                 else -> installed[variant.packageName]
             }
-            val status = when {
-                variant == null -> AppStatus.UNAVAILABLE
-                have == null -> AppStatus.NOT_INSTALLED
-                variant.isNewerThan(have) -> AppStatus.UPDATE_AVAILABLE
-                else -> AppStatus.UP_TO_DATE
-            }
+            val status = appStatus(variant, have)
             val row = AppRow(
                 app = entry,
                 compatibility = compatibility,
@@ -114,7 +117,8 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
                     .distinctBy { it.formFactor to it.abis },
                 installed = have,
                 status = status,
-                task = tasks[entry.id],
+                // A failed download is not worth retrying once Google Play has installed the app.
+                task = tasks[entry.id]?.takeUnless { it.state is TaskState.Failed && have?.fromGooglePlay == true },
                 iconUrl = entry.iconUrl(catalog.baseUrl),
             )
             if (isSelf) {

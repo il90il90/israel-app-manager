@@ -434,6 +434,7 @@ private fun Notices(row: AppRow) {
         is Compatibility.Ok -> {
             val have = row.installed
             when {
+                have?.fromGooglePlay == true -> stringResource(R.string.updates_from_play)
                 have != null && c.variant.isOlderThan(have) -> stringResource(R.string.newer_installed)
                 c.foreign -> when (c.variant.formFactor) {
                     FormFactor.TV -> stringResource(R.string.foreign_tv_build)
