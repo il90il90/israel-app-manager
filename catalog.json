@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-31T16:47:16Z",
+ "generatedAt": "2026-12-31T20:35:36Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -969,26 +969,26 @@
       "x86_64"
      ],
      "packageName": "com.touchdesk.remote",
-     "versionName": "2.2.1",
-     "versionCode": 20201,
+     "versionName": "2.4.1",
+     "versionCode": 20401,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-2.2.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.2.1/TouchDesk-2.2.1.apk",
-     "size": 10331270,
-     "sha256": "a32854d43f8aa2921360de1cd98c5d8694e59ad55be180d4c7a1156251ba2794",
-     "assetId": 978725060,
-     "assetUpdatedAt": "2026-12-31T15:18:32Z"
+     "fileName": "TouchDesk-2.4.1.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.4.1/TouchDesk-2.4.1.apk",
+     "size": 10335026,
+     "sha256": "6f7027dd0d009d93c2b1892e1df7c7ec3931c2242b78e15f36f1979eb915104f",
+     "assetId": 980064229,
+     "assetUpdatedAt": "2026-12-31T20:27:12Z"
     }
    ],
    "release": {
-    "tag": "v2.2.1",
-    "name": "TouchDesk 2.2.1",
-    "notes": "On a phone, Back closes a computer's screen and leaves it, instead of opening the menu. \"Close connection\" in the menu is no longer covered by the phone's own buttons.",
-    "publishedAt": "2026-12-31T15:19:09Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.2.1"
+    "tag": "v2.4.1",
+    "name": "TouchDesk 2.4.1",
+    "notes": "The levels of picture quality have new names: Ultra, Quality, Balanced, Performance and Data Saver. Only the names and descriptions changed; each level, and Automatic, works as before.",
+    "publishedAt": "2026-12-31T20:29:06Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.4.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
@@ -1031,29 +1031,30 @@
      "abis": [
       "arm64-v8a",
       "armeabi-v7a",
+      "x86",
       "x86_64"
      ],
      "packageName": "com.touchless.studio.anyfile",
-     "versionName": "1.4",
-     "versionCode": 1029,
+     "versionName": "2.0",
+     "versionCode": 1042,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
-     "label": "AnyFile",
-     "fileName": "anyfile-1.4.apk",
-     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v1.4-b1029/anyfile-1.4.apk",
-     "size": 19958077,
-     "sha256": "dde30512bf4037da53cc8e6bae30a28079cb54cec97b19832d026b9dbcddd50b",
-     "assetId": 979118258,
-     "assetUpdatedAt": "2026-12-31T16:43:18Z"
+     "label": "AnyFile Advanced",
+     "fileName": "anyfile-2.0.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.0-b1042/anyfile-2.0.apk",
+     "size": 22930462,
+     "sha256": "69389f59e66bc77f7098533a3560e5be6ca8cee18bfbbf0fab34303ba814f351",
+     "assetId": 980093711,
+     "assetUpdatedAt": "2026-12-31T20:34:21Z"
     }
    ],
    "release": {
-    "tag": "v1.4-b1029",
-    "name": "AnyFile 1.4",
-    "notes": "AnyFile 1.4 • פתיחת קובצי PDF מוגנים בסיסמה ב־Android 15 ומעלה, חלון סיסמה נגיש עם כפתור עין קבוע מימין, שיפור פתיחת קבצים מהמייל, שימוש חוזר בחתימות, הזזה ועריכה של פריטים ומעבר מהיר בין תצוגה בהירה לכהה.\n\nPassword-protected PDFs on Android 15+, improved email attachments, reusable signatures, editable annotations and a quick theme toggle.",
-    "publishedAt": "2026-12-31T16:43:20Z",
-    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v1.4-b1029"
+    "tag": "v2.0-b1042",
+    "name": "AnyFile 2.0",
+    "notes": "AnyFile Advanced 2.0\n\nחדש: אזור Locked PDF עם פיצוח סיסמאות מהיר ל-PDF נעולים (ניחוש מספרים על ריבוי ליבות).\nהניחוש ממשיך ברקע עם התראה, רוטט כשנמצאת הסיסמה ושומר אותה.\nאפשרות הורדת קובץ הסיסמאות ישירות לטלפון.\nצילום מסך ב-VOL+POWER עובד בכל האפליקציה.",
+    "publishedAt": "2026-12-31T20:34:23Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.0-b1042"
    },
    "iconStyle": "adaptive",
    "icon": "icon-anyfile-037d9bed.png",
