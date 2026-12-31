@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-31T20:53:50Z",
+ "generatedAt": "2026-12-31T22:50:17Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -969,26 +969,26 @@
       "x86_64"
      ],
      "packageName": "com.touchdesk.remote",
-     "versionName": "2.4.1",
-     "versionCode": 20401,
+     "versionName": "2.7.2",
+     "versionCode": 20702,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-2.4.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.4.1/TouchDesk-2.4.1.apk",
-     "size": 10335026,
-     "sha256": "6f7027dd0d009d93c2b1892e1df7c7ec3931c2242b78e15f36f1979eb915104f",
-     "assetId": 980064229,
-     "assetUpdatedAt": "2026-12-31T20:27:12Z"
+     "fileName": "TouchDesk-2.7.2.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.7.2/TouchDesk-2.7.2.apk",
+     "size": 10348522,
+     "sha256": "c59b61de6d262c85334170091c8794648424a681e6336cf5e6970d8bf729550e",
+     "assetId": 980576999,
+     "assetUpdatedAt": "2026-12-31T22:41:47Z"
     }
    ],
    "release": {
-    "tag": "v2.4.1",
-    "name": "TouchDesk 2.4.1",
-    "notes": "The levels of picture quality have new names: Ultra, Quality, Balanced, Performance and Data Saver. Only the names and descriptions changed; each level, and Automatic, works as before.",
-    "publishedAt": "2026-12-31T20:29:06Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.4.1"
+    "tag": "v2.7.2",
+    "name": "TouchDesk 2.7.2",
+    "notes": "\"Devices\" on a phone, tablet or TV is now called \"Camera & USB\", with a picture of a camera: its camera, microphone and speaker, and what is plugged into it by USB.",
+    "publishedAt": "2026-12-31T22:42:33Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.7.2"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
