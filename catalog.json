@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-30T21:42:47Z",
+ "generatedAt": "2026-12-31T01:59:49Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -965,26 +965,26 @@
      "formFactor": "phone",
      "abis": [],
      "packageName": "com.touchdesk.remote",
-     "versionName": "1.85.0",
-     "versionCode": 18500,
+     "versionName": "1.94.0",
+     "versionCode": 19400,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-1.85.0.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.85.0/TouchDesk-1.85.0.apk",
-     "size": 10145077,
-     "sha256": "b430b267d6969f206dbd19407956281c258ae5711ddc1ddc1d4e024a06731283",
-     "assetId": 974219879,
-     "assetUpdatedAt": "2026-12-30T21:38:03Z"
+     "fileName": "TouchDesk-1.94.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v1.94.0/TouchDesk-1.94.0.apk",
+     "size": 10148725,
+     "sha256": "b94edb7949a7c0fd7235b6c32b3dcf46ae4daf61d466aecd2873ab0008cb2388",
+     "assetId": 975218817,
+     "assetUpdatedAt": "2026-12-31T01:30:17Z"
     }
    ],
    "release": {
-    "tag": "v1.85.0",
-    "name": "TouchDesk 1.85.0",
-    "notes": "- **USB drives of a computer, on your phone.** Press \"USB\" under a computer of yours, then \"Open\" next to a USB stick or an external disk: its files open on the phone, to see, download and add to. The drive stays plugged into its computer, and nothing has to be installed. It works from a browser too.\n- A drive with several parts shows a button for each one.\n- Update both the computer the drive is plugged into and the phone.",
-    "publishedAt": "2026-12-30T21:39:04Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.85.0"
+    "tag": "v1.94.0",
+    "name": "TouchDesk 1.94.0",
+    "notes": "A line for each device that is being updated, with how far it got and what has finished.\n\nGiving back a USB drive no longer leaves an empty drive or an error window in Windows.",
+    "publishedAt": "2026-12-31T01:30:57Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v1.94.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
