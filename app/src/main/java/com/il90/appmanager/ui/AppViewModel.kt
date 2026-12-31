@@ -72,7 +72,22 @@ data class HomeState(
     /** The catalog's category registry, for category names. */
     val categories: List<CategoryDef> = emptyList(),
 ) {
-    val updates: List<AppRow> get() = rows.filter { it.status == AppStatus.UPDATE_AVAILABLE }
+    /**
+     * Everything the Updates tab lists, counts and updates. This app comes last: its own update
+     * closes it, so the others have to be done by then.
+     */
+    val updates: List<AppRow> get() = (rows + listOfNotNull(selfUpdate)).filter { it.status == AppStatus.UPDATE_AVAILABLE }
+
+    /** This app's update as a banner of its own in the All tab, unless the updates card there already names it. */
+    val selfBanner: AppRow? get() = selfUpdate?.takeUnless { own -> updates.size > 1 && updates.any { it.id == own.id } }
+
+    /** The apps a tab lists, in order: updates first, then the catalog's order. */
+    fun listed(filter: Filter): List<AppRow> = when (filter) {
+        Filter.ALL -> rows
+        Filter.INSTALLED -> rows.filter { it.installed != null }
+        Filter.UPDATES -> updates
+    }.sortedWith(compareBy({ it.id == selfUpdate?.id }, { it.status != AppStatus.UPDATE_AVAILABLE }, { it.app.order }))
+
     val installedCount: Int get() = rows.count { it.installed != null }
 }
 

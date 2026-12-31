@@ -1,0 +1,2 @@
+- **Update all in the Updates tab.** The button used to be only in the All tab. Now it is also where the updates are listed, which is where the update notification takes you.
+- **The manager's own update is in the Updates tab too**, and it is counted with the others. "Update all" includes it and installs it last, because updating the manager closes it.

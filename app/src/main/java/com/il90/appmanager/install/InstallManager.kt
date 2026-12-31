@@ -29,6 +29,7 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.job
 import kotlinx.coroutines.launch
@@ -65,6 +66,11 @@ sealed interface TaskState {
 enum class FailReason { NETWORK, STORAGE, CORRUPT, CONFLICT, INCOMPATIBLE, BLOCKED, INVALID, DOWNGRADE, GENERIC }
 
 data class Task(val appId: String, val name: String, val variant: Variant, val state: TaskState)
+
+/** Waits until no app but [appId] is being downloaded or installed. */
+suspend fun StateFlow<Map<String, Task>>.awaitOthers(appId: String) {
+    first { tasks -> tasks.values.none { it.appId != appId && it.state.isActive } }
+}
 
 sealed interface InstallEvent {
     data class Installed(val appId: String, val name: String) : InstallEvent
@@ -166,6 +172,11 @@ class InstallManager(
             }
             set(TaskState.Verifying)
             verify(file, variant)
+            if (variant.packageName == context.packageName) {
+                // Updating this app closes it, and would cut off whatever else is still running.
+                set(TaskState.Queued)
+                tasks.awaitOthers(app.id)
+            }
             installs.withLock {
                 set(TaskState.Installing)
                 when (val outcome = install(app, file, variant)) {

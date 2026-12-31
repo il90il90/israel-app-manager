@@ -157,16 +157,9 @@ fun HomeScreen(
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
 
     val categories = state.categories
-    val visible = remember(state.rows, filter, query, language, categories) {
+    val visible = remember(state.rows, state.selfUpdate, filter, query, language, categories) {
         val needle = query.trim().lowercase()
-        state.rows.asSequence()
-            .filter { row ->
-                when (filter) {
-                    Filter.ALL -> true
-                    Filter.INSTALLED -> row.installed != null
-                    Filter.UPDATES -> row.status == AppStatus.UPDATE_AVAILABLE
-                }
-            }
+        state.listed(filter)
             .filter { row ->
                 needle.isEmpty() || row.app.name.lowercase().contains(needle) ||
                     row.app.tagline.localized(language).lowercase().contains(needle) ||
@@ -174,8 +167,6 @@ fun HomeScreen(
                     row.app.developer.lowercase().contains(needle) ||
                     row.app.variants.any { it.packageName.lowercase().contains(needle) || it.label.lowercase().contains(needle) }
             }
-            .sortedWith(compareBy({ if (it.status == AppStatus.UPDATE_AVAILABLE) 0 else 1 }, { it.app.order }))
-            .toList()
     }
     val browsing = query.isBlank() && filter == Filter.ALL
 
@@ -255,7 +246,7 @@ fun HomeScreen(
                     else -> {
                         if (state.offline) fullWidth("offline") { OfflineBanner() }
                         if (state.incompatible) fullWidth("incompatible") { OfflineBanner(R.string.catalog_needs_update) }
-                        val self = state.selfUpdate
+                        val self = state.selfBanner
                         if (self != null && browsing) fullWidth("self") { SelfUpdateBanner(self, onAction = { onAction(self) }) }
                         val note = state.announcement
                         if (note != null && browsing) {
@@ -269,8 +260,11 @@ fun HomeScreen(
                             }
                         }
                         val updates = state.updates
-                        if (updates.isNotEmpty() && browsing) {
-                            fullWidth("updates") { UpdatesCard(updates, onUpdateAll, onShow = { onFilter(Filter.UPDATES) }) }
+                        // In the All tab the banner above already offers this app's update when it is the only one.
+                        val onlySelf = self != null && updates.all { it.id == self.id }
+                        if (updates.isNotEmpty() && query.isBlank() && (filter == Filter.UPDATES || (browsing && !onlySelf))) {
+                            val onShow = if (browsing) ({ onFilter(Filter.UPDATES) }) else null
+                            fullWidth("updates") { UpdatesCard(updates, onUpdateAll, onShow) }
                         }
                         fullWidth("filters") {
                             FilterRow(filter, onFilter, state.rows.size, state.installedCount, updates.size)
@@ -500,39 +494,42 @@ fun StatusLine(row: AppRow, modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun UpdatesCard(updates: List<AppRow>, onUpdateAll: () -> Unit, onShow: () -> Unit) {
-    Surface(
-        onClick = onShow,
-        shape = MaterialTheme.shapes.large,
-        color = MaterialTheme.colorScheme.primaryContainer,
-        modifier = Modifier.focusRing(MaterialTheme.shapes.large).fillMaxWidth(),
-    ) {
-        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.width((36 + 22 * (minOf(updates.size, 3) - 1)).dp)) {
-                updates.take(3).forEachIndexed { i, row ->
-                    AppIcon(row.iconUrl, row.app.name, row.app.accent, 36.dp, Modifier.offset(x = (22 * i).dp))
-                }
+private fun UpdatesCard(updates: List<AppRow>, onUpdateAll: () -> Unit, onShow: (() -> Unit)?) {
+    val shape = MaterialTheme.shapes.large
+    val color = MaterialTheme.colorScheme.primaryContainer
+    val content: @Composable () -> Unit = { UpdatesCardContent(updates, onUpdateAll) }
+    // In the Updates tab there is nowhere to go: only the button takes a click (and a remote's focus).
+    if (onShow == null) Surface(shape = shape, color = color, modifier = Modifier.fillMaxWidth(), content = content)
+    else Surface(onClick = onShow, shape = shape, color = color, modifier = Modifier.focusRing(shape).fillMaxWidth(), content = content)
+}
+
+@Composable
+private fun UpdatesCardContent(updates: List<AppRow>, onUpdateAll: () -> Unit) {
+    Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.width((36 + 22 * (minOf(updates.size, 3) - 1)).dp)) {
+            updates.take(3).forEachIndexed { i, row ->
+                AppIcon(row.iconUrl, row.app.name, row.app.accent, 36.dp, Modifier.offset(x = (22 * i).dp))
             }
-            Spacer(Modifier.width(12.dp))
-            Column(Modifier.weight(1f)) {
-                Text(
-                    pluralStringResource(R.plurals.updates_available, updates.size, updates.size),
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
-                )
-                Text(
-                    updates.joinToString(", ") { isolate(it.app.name) },
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.75f),
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-            }
-            Spacer(Modifier.width(8.dp))
-            val allBusy = updates.all { it.isBusy }
-            Button(onClick = onUpdateAll, enabled = !allBusy, contentPadding = PaddingValues(horizontal = 16.dp), modifier = Modifier.focusRing(RoundedCornerShape(50))) {
-                Text(stringResource(R.string.action_update_all), maxLines = 1)
-            }
+        }
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)) {
+            Text(
+                pluralStringResource(R.plurals.updates_available, updates.size, updates.size),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onPrimaryContainer,
+            )
+            Text(
+                updates.joinToString(", ") { isolate(it.app.name) },
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.75f),
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+        Spacer(Modifier.width(8.dp))
+        val allBusy = updates.all { it.isBusy }
+        Button(onClick = onUpdateAll, enabled = !allBusy, contentPadding = PaddingValues(horizontal = 16.dp), modifier = Modifier.focusRing(RoundedCornerShape(50))) {
+            Text(stringResource(R.string.action_update_all), maxLines = 1)
         }
     }
 }
