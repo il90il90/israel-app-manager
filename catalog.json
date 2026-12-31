@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-31T09:11:31Z",
+ "generatedAt": "2026-12-31T09:16:25Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -1260,8 +1260,8 @@
     "he": "שומר הילד מזכיר לבדוק את המושב האחורי בסיום הנסיעה"
    },
    "description": {
-    "en": "Select your car’s Bluetooth system. When your phone disconnects, a pop-up reminds you to check the back seats. Confirm with your fingerprint after checking. Supports Hebrew and English. This app does not detect children. Always check every seat, even if no reminder appears.",
-    "he": "שומר הילד מציג חלון תזכורת כשהטלפון מתנתק ממערכת ה־Bluetooth שבחרתם ברכב. אחרי שבודקים את המושבים, מאשרים בטביעת אצבע. הממשק זמין בעברית ובאנגלית. האפליקציה אינה מזהה ילדים ברכב. בדקו תמיד את כל המושבים, גם אם לא הופיעה תזכורת."
+    "en": "Select your car’s Bluetooth system. When your phone disconnects, a pop-up reminds you to check the back seats. Confirm with your fingerprint after checking. Supports Hebrew and English. Optional local parking history lets you delete stops or navigate with Waze or Google Maps. This app does not detect children. Always check every seat, even if no reminder appears.",
+    "he": "שומר הילד מציג חלון תזכורת כשהטלפון מתנתק ממערכת ה־Bluetooth שבחרתם ברכב. אחרי שבודקים את המושבים, מאשרים בטביעת אצבע. הממשק זמין בעברית ובאנגלית. אפשר להפעיל שמירת חניות במכשיר, למחוק חניות ולנווט אליהן ב־Waze או ב־Google Maps. האפליקציה אינה מזהה ילדים ברכב. בדקו תמיד את כל המושבים, גם אם לא הופיעה תזכורת."
    },
    "category": "tools",
    "categories": [
@@ -1271,7 +1271,7 @@
    "website": null,
    "storeUrl": null,
    "repoUrl": null,
-   "latestUrl": "https://raw.githubusercontent.com/il90il90/israel-app-manager/09acb45952f18cfa139752a99ad75df53e5f968e/apps/child-guardian/ChildGuardian-1.0-17.apk",
+   "latestUrl": "https://raw.githubusercontent.com/il90il90/israel-app-manager/964c468fd16e2f27b2f5803af33ebeeef9d7e40b/apps/child-guardian/ChildGuardian-1.0-27.apk",
    "source": null,
    "featured": false,
    "license": null,
@@ -1284,16 +1284,16 @@
      "abis": [],
      "packageName": "com.touchless.studio.app684068",
      "versionName": "1.0",
-     "versionCode": 17,
+     "versionCode": 27,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
      "label": "Child Guardian",
-     "fileName": "ChildGuardian-1.0-17.apk",
-     "url": "https://raw.githubusercontent.com/il90il90/israel-app-manager/09acb45952f18cfa139752a99ad75df53e5f968e/apps/child-guardian/ChildGuardian-1.0-17.apk",
-     "size": 108731,
-     "sha256": "bbdf93fc5f18aa28cbcd42a5a41fb89d6f6cf1051f8d479db7026b36849c4c54",
-     "assetId": "url:\"e3091e26387f92edeb936e1db3db97a53445870ae26bf5fd4e7c9126f22310c1\"||108731"
+     "fileName": "ChildGuardian-1.0-27.apk",
+     "url": "https://raw.githubusercontent.com/il90il90/israel-app-manager/964c468fd16e2f27b2f5803af33ebeeef9d7e40b/apps/child-guardian/ChildGuardian-1.0-27.apk",
+     "size": 125187,
+     "sha256": "7a0ffa3525f547743c3dc0c196e1b578ca1c07b32440a778ed6ea1d7111a8b6c",
+     "assetId": "url:\"408f5141520519e9a20eb02eecfd2f8b6bc55265375357c7930224568cceaa72\"||125187"
     }
    ],
    "release": {
