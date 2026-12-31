@@ -408,7 +408,7 @@ private fun AppContent(viewModel: AppViewModel, requestedFilter: MutableStateFlo
                     onOpenApp = { openApp(row) },
                     onUninstall = { uninstall(row) },
                     onAppInfo = { appInfo(row) },
-                    onShare = { sharing = row.id },
+                    onShare = { sharing = if (row.id == state.self?.id) SHARE_SELF else row.id },
                     onOpenUrl = ::openUrl,
                     onDownloadVariant = { downloadVariant(row, it) },
                     snackbar = snackbar,
