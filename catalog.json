@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2026-12-31T20:35:36Z",
+ "generatedAt": "2026-12-31T20:53:50Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -1035,26 +1035,26 @@
       "x86_64"
      ],
      "packageName": "com.touchless.studio.anyfile",
-     "versionName": "2.0",
-     "versionCode": 1042,
+     "versionName": "2.1",
+     "versionCode": 1043,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
      "label": "AnyFile Advanced",
-     "fileName": "anyfile-2.0.apk",
-     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.0-b1042/anyfile-2.0.apk",
+     "fileName": "anyfile-2.1.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.1-b1043/anyfile-2.1.apk",
      "size": 22930462,
-     "sha256": "69389f59e66bc77f7098533a3560e5be6ca8cee18bfbbf0fab34303ba814f351",
-     "assetId": 980093711,
-     "assetUpdatedAt": "2026-12-31T20:34:21Z"
+     "sha256": "cde4b58c1bb78b3e82701afb05e48cbc2f3861811a775689df3a706614f522fd",
+     "assetId": 980166576,
+     "assetUpdatedAt": "2026-12-31T20:52:39Z"
     }
    ],
    "release": {
-    "tag": "v2.0-b1042",
-    "name": "AnyFile 2.0",
-    "notes": "AnyFile Advanced 2.0\n\nחדש: אזור Locked PDF עם פיצוח סיסמאות מהיר ל-PDF נעולים (ניחוש מספרים על ריבוי ליבות).\nהניחוש ממשיך ברקע עם התראה, רוטט כשנמצאת הסיסמה ושומר אותה.\nאפשרות הורדת קובץ הסיסמאות ישירות לטלפון.\nצילום מסך ב-VOL+POWER עובד בכל האפליקציה.",
-    "publishedAt": "2026-12-31T20:34:23Z",
-    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.0-b1042"
+    "tag": "v2.1-b1043",
+    "name": "AnyFile 2.1",
+    "notes": "גרסה 2.1 · אזור ה-PDF הנעול\n\n• ניחוש הסיסמה רץ עכשיו ישירות בחלון עם התקדמות חיה. הכפתור \"חפש ברקע\" הוא היחיד שמעביר אותו לרקע עם התראה.\n• כשנמצאת הסיסמה אפשר לפתוח את הקובץ בלחיצה או להעתיק את הקוד — גם מתוך ההתראה (כפתורי \"פתח קובץ\" ו\"העתק סיסמה\").",
+    "publishedAt": "2026-12-31T20:52:41Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.1-b1043"
    },
    "iconStyle": "adaptive",
    "icon": "icon-anyfile-037d9bed.png",
