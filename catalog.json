@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2027-01-01T10:23:27Z",
+ "generatedAt": "2027-01-01T10:32:36Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -1035,26 +1035,26 @@
       "x86_64"
      ],
      "packageName": "com.touchless.studio.anyfile",
-     "versionName": "2.2",
-     "versionCode": 1044,
+     "versionName": "2.3",
+     "versionCode": 1045,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
      "label": "AnyFile Advanced",
-     "fileName": "anyfile-2.2.apk",
-     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.2-b1044/anyfile-2.2.apk",
+     "fileName": "anyfile-2.3.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.3-b1045/anyfile-2.3.apk",
      "size": 22934558,
-     "sha256": "b8c068dfd022e25f841e291e413d15f8723046c3078560bb975d32fcf16cf1c0",
-     "assetId": 983114840,
-     "assetUpdatedAt": "2027-01-01T10:21:58Z"
+     "sha256": "5a3007f6668bcaf58b172674d862ad08392233c32a74eb522a382af2a24ec973",
+     "assetId": 983153642,
+     "assetUpdatedAt": "2027-01-01T10:31:25Z"
     }
    ],
    "release": {
-    "tag": "v2.2-b1044",
-    "name": "AnyFile 2.2",
-    "notes": "Hack the Password: removed the empty gap in the dialog — no idle progress bar and no blank status rows; the result box now sits directly under the buttons.",
-    "publishedAt": "2027-01-01T10:22:00Z",
-    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.2-b1044"
+    "tag": "v2.3-b1045",
+    "name": "AnyFile 2.3",
+    "notes": "Hack the Password: once the password is found the 'Work in background' button is hidden (it's pointless then) and the on-screen keyboard closes automatically when a search starts.",
+    "publishedAt": "2027-01-01T10:31:27Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.3-b1045"
    },
    "iconStyle": "adaptive",
    "icon": "icon-anyfile-037d9bed.png",
