@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2027-01-01T10:39:09Z",
+ "generatedAt": "2027-01-01T19:13:10Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -442,26 +442,26 @@
       "arm64-v8a"
      ],
      "packageName": "com.app360brains.exDialer.mod",
-     "versionName": "3.10.192",
-     "versionCode": 292,
+     "versionName": "3.10.194",
+     "versionCode": 294,
      "minSdk": 32,
      "targetSdk": 36,
      "tvCapable": false,
      "label": "OneDial",
-     "fileName": "onedial-3.10.192.apk",
-     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.192/onedial-3.10.192.apk",
-     "size": 58871338,
-     "sha256": "2acfee4e8fcdd92c4c72598b4c913fb0f501ba9ab73307cbecdf15278e316363",
-     "assetId": 967864638,
-     "assetUpdatedAt": "2026-12-29T22:27:12Z"
+     "fileName": "onedial-3.10.194.apk",
+     "url": "https://github.com/il90il90/OneDial-releases/releases/download/v3.10.194/onedial-3.10.194.apk",
+     "size": 58879530,
+     "sha256": "4e9e7030db1ad602795bc17c6e1ced810bf56775a8abeb778cb4bfcf6737972c",
+     "assetId": 984011602,
+     "assetUpdatedAt": "2027-01-01T13:55:04Z"
     }
    ],
    "release": {
-    "tag": "v3.10.192",
-    "name": "OneDial 3.10.192",
-    "notes": "- Call recording: a call stays one recording when the app is cleared during it\n\nPatched on top of 3.10.191. Same release key as 3.10.5.\n\n<!-- source: e224739e1a9262c3b3160120872e98edfb257c74 -->",
-    "publishedAt": "2026-12-29T22:27:13Z",
-    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.192"
+    "tag": "v3.10.194",
+    "name": "OneDial 3.10.194",
+    "notes": "- Floating windows: the transcript fits the screen when the phone is folded or turned\n\nPatched on top of 3.10.192. Same release key as 3.10.5.\n\n<!-- source: 6d5b26790f02e535749bbde9ddf2b448e2b082b5 -->",
+    "publishedAt": "2027-01-01T13:55:05Z",
+    "url": "https://github.com/il90il90/OneDial-releases/releases/tag/v3.10.194"
    },
    "iconStyle": "adaptive",
    "icon": "icon-onedial-f291d671.png",
