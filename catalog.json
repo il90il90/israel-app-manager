@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2027-01-01T10:32:36Z",
+ "generatedAt": "2027-01-01T10:39:09Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -1035,26 +1035,26 @@
       "x86_64"
      ],
      "packageName": "com.touchless.studio.anyfile",
-     "versionName": "2.3",
-     "versionCode": 1045,
+     "versionName": "2.4",
+     "versionCode": 1046,
      "minSdk": 26,
      "targetSdk": 35,
      "tvCapable": false,
      "label": "AnyFile Advanced",
-     "fileName": "anyfile-2.3.apk",
-     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.3-b1045/anyfile-2.3.apk",
+     "fileName": "anyfile-2.4.apk",
+     "url": "https://github.com/il90il90/anyfile-releases/releases/download/v2.4-b1046/anyfile-2.4.apk",
      "size": 22934558,
-     "sha256": "5a3007f6668bcaf58b172674d862ad08392233c32a74eb522a382af2a24ec973",
-     "assetId": 983153642,
-     "assetUpdatedAt": "2027-01-01T10:31:25Z"
+     "sha256": "4ec09c12d0a07ee2725340c6ec8787c30a27743930e3b9ca17e74ca2905d444a",
+     "assetId": 983179675,
+     "assetUpdatedAt": "2027-01-01T10:37:52Z"
     }
    ],
    "release": {
-    "tag": "v2.3-b1045",
-    "name": "AnyFile 2.3",
-    "notes": "Hack the Password: once the password is found the 'Work in background' button is hidden (it's pointless then) and the on-screen keyboard closes automatically when a search starts.",
-    "publishedAt": "2027-01-01T10:31:27Z",
-    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.3-b1045"
+    "tag": "v2.4-b1046",
+    "name": "AnyFile 2.4",
+    "notes": "Locked PDF: the 'Unable to display this file' pill no longer flashes behind the password dialog for a protected PDF — it is shown only for files that are genuinely unreadable.",
+    "publishedAt": "2027-01-01T10:37:54Z",
+    "url": "https://github.com/il90il90/anyfile-releases/releases/tag/v2.4-b1046"
    },
    "iconStyle": "adaptive",
    "icon": "icon-anyfile-037d9bed.png",
