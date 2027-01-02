@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2027-01-02T07:22:30Z",
+ "generatedAt": "2027-01-02T14:44:48Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -508,26 +508,26 @@
       "x86_64"
      ],
      "packageName": "com.il90.gallerywall",
-     "versionName": "3.5.0",
-     "versionCode": 184,
+     "versionName": "3.6.0",
+     "versionCode": 186,
      "minSdk": 26,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "Gallery Wall",
-     "fileName": "GalleryWall-3.5.0.apk",
-     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.5.0/GalleryWall-3.5.0.apk",
-     "size": 4457141,
-     "sha256": "ecbdadbd6ec67458371389a093e0664def20e9ea7baec7d95202a6b586ce43aa",
-     "assetId": 973536536,
-     "assetUpdatedAt": "2026-12-30T19:06:31Z"
+     "fileName": "GalleryWall-3.6.0.apk",
+     "url": "https://github.com/il90il90/GalleryWall-releases/releases/download/v3.6.0/GalleryWall-3.6.0.apk",
+     "size": 4708377,
+     "sha256": "147744a307c8ebd57c68dff5f5720d1d78bed3f2eebbf759432c22a9617fb76d",
+     "assetId": 989605245,
+     "assetUpdatedAt": "2027-01-02T12:39:03Z"
     }
    ],
    "release": {
-    "tag": "v3.5.0",
-    "name": "v3.5.0",
-    "notes": "## What's new\n\nNothing changes in this version of the app: everything stays open and free here, as before.\n\nThe Google Play edition of Gallery Wall now offers a one-time purchase that opens the phone remote. Showing pictures on a TV or tablet stays free there.",
-    "publishedAt": "2026-12-30T19:06:32Z",
-    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.5.0"
+    "tag": "v3.6.0",
+    "name": "v3.6.0",
+    "notes": "## What's new\n\nSetting up your wall is now one short, guided path:\n\n- The phone finds your TV or tablet by itself, then helps you choose photos, a frame, how long each photo stays and when the screen rests at night. Five short steps, and you can skip or go back.\n- Each frame you tap shows on the screen right away, with your own photo, before you choose it.\n- If the screen isn't found, the phone tells you what to check and can put the app on the TV for you.\n- On a TV or a tablet, one button turns it into a frame. It then shows a code that gets the app on your phone.\n- Want the guide again? Open Settings on the phone and tap the setup guide.\n\nAlready set up? Nothing changes on your wall.",
+    "publishedAt": "2027-01-02T12:39:04Z",
+    "url": "https://github.com/il90il90/GalleryWall-releases/releases/tag/v3.6.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-gallerywall-2b8dab03.png",
@@ -969,26 +969,26 @@
       "x86_64"
      ],
      "packageName": "com.touchdesk.remote",
-     "versionName": "2.13.2",
-     "versionCode": 21302,
+     "versionName": "2.15.0",
+     "versionCode": 21500,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-2.13.2.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.13.2/TouchDesk-2.13.2.apk",
-     "size": 10527310,
-     "sha256": "98d48ba41633b49f19e882e4b6190a19620deeed377c43e4ed2a0cec60e71b45",
-     "assetId": 988078706,
-     "assetUpdatedAt": "2027-01-02T06:31:19Z"
+     "fileName": "TouchDesk-2.15.0.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.15.0/TouchDesk-2.15.0.apk",
+     "size": 10533602,
+     "sha256": "b71bfc85385ffc2edcbe1ac74b31565080bcdf880f83ae9e43f718121e03c77d",
+     "assetId": 989835973,
+     "assetUpdatedAt": "2027-01-02T13:30:13Z"
     }
    ],
    "release": {
-    "tag": "v2.13.2",
-    "name": "TouchDesk 2.13.2",
-    "notes": "- Back in the phone app after the connection ended in the background, it asks whether to connect again, and connects only after you press Yes",
-    "publishedAt": "2027-01-02T06:32:33Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.13.2"
+    "tag": "v2.15.0",
+    "name": "TouchDesk 2.15.0",
+    "notes": "- The keyboard opens by itself when you press a place for text on the other device, and closes when you leave it\r\n- Connecting is about twice as fast, and the picture answers quicker (update both devices)\r\n- Drawing tools at the side in View only, a Recent group of shortcuts, and hold a button to see what it does",
+    "publishedAt": "2027-01-02T13:30:39Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.15.0"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
