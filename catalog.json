@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "schema": 2,
- "generatedAt": "2027-01-01T19:13:10Z",
+ "generatedAt": "2027-01-02T00:49:04Z",
  "baseUrl": "https://github.com/il90il90/israel-app-manager/releases/download/catalog/",
  "dashboardUrl": "https://il90il90.github.io/israel-app-manager/",
  "announcement": null,
@@ -969,26 +969,26 @@
       "x86_64"
      ],
      "packageName": "com.touchdesk.remote",
-     "versionName": "2.10.1",
-     "versionCode": 21001,
+     "versionName": "2.12.1",
+     "versionCode": 21201,
      "minSdk": 29,
      "targetSdk": 36,
      "tvCapable": true,
      "label": "TouchDesk",
-     "fileName": "TouchDesk-2.10.1.apk",
-     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.10.1/TouchDesk-2.10.1.apk",
-     "size": 10474790,
-     "sha256": "e8233b36c493cd1a52df24794fccfc773515df9fc9e67d2052163568ab03e99b",
-     "assetId": 982462666,
-     "assetUpdatedAt": "2027-01-01T07:32:10Z"
+     "fileName": "TouchDesk-2.12.1.apk",
+     "url": "https://github.com/il90il90/touchdesk-releases/releases/download/v2.12.1/TouchDesk-2.12.1.apk",
+     "size": 10518698,
+     "sha256": "dfee48d6a47d77f8822dfd80747c9d34efa48776f5bc64ef55f522b20c799030",
+     "assetId": 986581248,
+     "assetUpdatedAt": "2027-01-01T23:58:00Z"
     }
    ],
    "release": {
-    "tag": "v2.10.1",
-    "name": "TouchDesk 2.10.1",
-    "notes": "- The small widget on a phone's home screen looks like an app's icon now: its own colour for each thing, and the name below it\n- The larger widgets have the same look, and names that fit narrow home screens",
-    "publishedAt": "2027-01-01T07:32:49Z",
-    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.10.1"
+    "tag": "v2.12.1",
+    "name": "TouchDesk 2.12.1",
+    "notes": "One name everywhere: TouchDesk. The shortcuts and the list of programs in Windows now say just that.",
+    "publishedAt": "2027-01-02T00:00:44Z",
+    "url": "https://github.com/il90il90/touchdesk-releases/releases/tag/v2.12.1"
    },
    "iconStyle": "adaptive",
    "icon": "icon-touchdesk-0fcf9674.png",
